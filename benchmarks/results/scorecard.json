@@ -1,0 +1,76 @@
+{
+  "A": {
+    "categories": {
+      "drawing": {
+        "weight": 20,
+        "contribution": null
+      },
+      "reliability": {
+        "weight": 20,
+        "contribution": null
+      },
+      "input": {
+        "weight": 15,
+        "contribution": null
+      },
+      "offline": {
+        "weight": 10,
+        "contribution": null
+      },
+      "compatibility": {
+        "weight": 10,
+        "contribution": null
+      },
+      "accessibility": {
+        "weight": 10,
+        "contribution": null
+      },
+      "maintainability": {
+        "weight": 10,
+        "contribution": null
+      },
+      "deployment": {
+        "weight": 5,
+        "contribution": null
+      }
+    },
+    "total": null
+  },
+  "B1": {
+    "categories": {
+      "drawing": {
+        "weight": 20,
+        "contribution": null
+      },
+      "reliability": {
+        "weight": 20,
+        "contribution": null
+      },
+      "input": {
+        "weight": 15,
+        "contribution": null
+      },
+      "offline": {
+        "weight": 10,
+        "contribution": null
+      },
+      "compatibility": {
+        "weight": 10,
+        "contribution": null
+      },
+      "accessibility": {
+        "weight": 10,
+        "contribution": null
+      },
+      "maintainability": {
+        "weight": 10,
+        "contribution": null
+      },
+      "deployment": {
+        "weight": 5,
+        "contribution": null
+      }
+    },
+    "total": null
+  }
+}

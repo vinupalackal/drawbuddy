@@ -1,0 +1,30 @@
+{
+  "files": {
+    "builds.json": "fb0289b5261dbcc2d6752fb1578fc65032820ffa2c73a2380aa8d1857a6fb309",
+    "chrome-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "chrome-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "environment.json": "bc44c43ea1df7b1460c2a4f74cf24d7527801cdb3d560829895d943544e4d9bd",
+    "fixtures/backup-malformed.json": "700b49bc9894ec619e61783ae4cd703494a2a8ce961e5577673723559d6c5b68",
+    "fixtures/backup-unsupported.json": "7b7253fbff6b544514894c549f311a46d5bf457a6f26005fe4ce373532553f08",
+    "fixtures/backup-valid.json": "0e7b01b3b3dfebe3add797a5941dcd99467d700e1ab5d37a3ea6284d04c7d897",
+    "fixtures/ink-2048-100.json": "0e7b01b3b3dfebe3add797a5941dcd99467d700e1ab5d37a3ea6284d04c7d897",
+    "fixtures/ink-2048-1000.json": "a3ed067d318c0611ac8c6651ca9359ce263753c03af5656104907e1e14f3de1d",
+    "fixtures/ink-2048-500.json": "7090f630ac47682ef082e3a7c74c3bd61cd1dc0a536fa627dcdb38b7545e3a9b",
+    "fixtures/ink-4096-10000.json": "3bf566a6f4c208711acfbd5859d2cd87ecf75ac0f05d3757dd3a3e4c282580ad",
+    "fixtures/manifest.json": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff",
+    "fixtures/reference-erase.json": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+    "http-assets.json": "f4fc2643957b405acf890cb328a5dbd403b45e26d0f49de9c08131b2b8a2f427",
+    "local-smoke.json": "29feaaa187616c475438253de3e4381d1690800c848c30cbc128d7592c454182",
+    "safari-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "safari-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "server.json": "924fcf55d873f4d63e5edc9af1f1092a3f860077d1378c3217225cb48d964229",
+    "server.log": "7b93a7bb4b321704eacf97d09925a0d81999e5cca9de0373416504331ce6ddb1",
+    "smoke-attempts.jsonl": "86dc1e92ddf1ec574110aaf9fd509db018261db58a7ee4135b934ce0a4645c98",
+    "smoke.log": "29feaaa187616c475438253de3e4381d1690800c848c30cbc128d7592c454182",
+    "validation-20261204T030826263636Z/manifest.json": "d8a20070b7830f46cccc1d17cbe62ad5435d80dc230ee08efb36fc33bd7f5bbb",
+    "validation-20261204T030826263636Z/validation.json": "8c123630538d5414bbe9661bbcd2558e0e6040c986f2a84e29971ca8d744dd99",
+    "validation-20261204T031100737930Z/validation.json": "8c123630538d5414bbe9661bbcd2558e0e6040c986f2a84e29971ca8d744dd99"
+  },
+  "session": "session-20261204T030826263636Z",
+  "validation": "8c123630538d5414bbe9661bbcd2558e0e6040c986f2a84e29971ca8d744dd99"
+}

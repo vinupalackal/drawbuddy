@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-12T15:24:44.247Z",
+  "options": {
+    "platform": "ios",
+    "device": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+    "preflight": false,
+    "selected": [
+      "N05"
+    ]
+  },
+  "environment": {
+    "ios": {
+      "flutter": {
+        "code": 0,
+        "stdout": "{\n  \"frameworkVersion\": \"3.47.9\",\n  \"channel\": \"stable\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"c197ca5199e9ee5661e865596c9c07294dfab51c\",\n  \"frameworkCommitDate\": \"2026-10-29 10:10:20 -0400\",\n  \"engineRevision\": \"89c39edfdfae2949f6806e4a315c0c08522238b7\",\n  \"engineCommitDate\": \"2026-10-27 19:51:20.000Z\",\n  \"engineContentHash\": \"9e025265bef30b838c0c1b68cad19decf97048f2\",\n  \"engineBuildDate\": \"2026-10-27 13:22:45.983\",\n  \"dartSdkVersion\": \"3.13.7\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.9\",\n  \"flutterRoot\": \"/opt/homebrew/share/flutter\"\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "xcode": {
+        "code": 0,
+        "stdout": "Xcode 27.2\nBuild version 27B52\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "simulator": {
+        "code": 0,
+        "stdout": "{\n  \"devices\" : {\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2\" : [\n      {\n        \"dataPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Developer\\/CoreSimulator\\/Devices\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\\/data\",\n        \"dataPathSize\" : 4168409088,\n        \"logPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Logs\\/CoreSimulator\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"udid\" : \"6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"lastUsedAt\" : \"2026-12-12T15:24:27Z\",\n        \"isAvailable\" : true,\n        \"logPathSize\" : 749568,\n        \"deviceTypeIdentifier\" : \"com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro\",\n        \"state\" : \"Booted\",\n        \"name\" : \"iPhone 18 Pro\"\n      }\n    ],\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4\" : [\n\n    ]\n  }\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "devices": [
+        {
+          "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+          "name": "iPhone 18 Pro",
+          "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+          "virtual": true,
+          "ready": true
+        }
+      ],
+      "selectedDevice": {
+        "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+        "name": "iPhone 18 Pro",
+        "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+        "virtual": true,
+        "ready": true
+      },
+      "testIdentity": "app.drawbuddy.acceptance.rcab9318e8a0f",
+      "cleanup": [
+        {
+          "code": 0,
+          "stdout": "",
+          "stderr": "",
+          "timedOut": false
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "platform": "ios",
+      "id": "N01",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N02",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N03",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N04",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N05",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N05",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.rcab9318e8a0f",
+        "projectId": "0f3404471f025cbd407fd2c7c1d0ba06",
+        "strokeCount": 1
+      },
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N05.log",
+      "timedOut": false,
+      "binarySha256": "2683a255533a0133d1755ff81cc8ff6dee439123b27aea39965aafac3206d970"
+    },
+    {
+      "platform": "ios",
+      "id": "N06",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N07",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N08",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N09",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N10",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N11",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N12",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N13",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N14",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N15",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N16",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N17",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N18",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N19",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N20",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N21",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N22",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N23",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N24",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N25",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N26",
+      "selected": false,
+      "status": "NOT_RUN"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "candidate": "a",
+  "document": {
+    "height": 2048,
+    "schema": 1,
+    "strokes": [
+      {
+        "color": "#243d8f",
+        "points": [
+          [
+            1024,
+            1024,
+            50,
+            0
+          ]
+        ],
+        "tool": "ink",
+        "width": 40
+      },
+      {
+        "color": "#243d8f",
+        "points": [
+          [
+            1024,
+            1024,
+            50,
+            8
+          ]
+        ],
+        "tool": "erase",
+        "width": 16
+      }
+    ],
+    "width": 2048
+  },
+  "revision": 1,
+  "dpr": 1,
+  "viewport": [
+    1200,
+    900
+  ],
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-VvbIyPaI.js": "ce60592434db2c4d2999767decdefd42fdbd5876fa2431afa4ca2758b06e98d5",
+      "index.html": "a128f644553c7a832da817b608eec6b88ca234b8f7ce532b068c75fdfe4b2e18"
+    },
+    "shared": {
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-04-v3-bounds"
+  }
+}

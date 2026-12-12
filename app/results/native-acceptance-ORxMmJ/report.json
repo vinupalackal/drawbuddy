@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-12T15:40:09.855Z",
+  "options": {
+    "platform": "ios",
+    "device": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+    "preflight": false,
+    "batch": true,
+    "selected": [
+      "N08"
+    ]
+  },
+  "environment": {
+    "ios": {
+      "flutter": {
+        "code": 1,
+        "stdout": "",
+        "stderr": "/opt/homebrew/share/flutter/bin/internal/update_engine_version.sh: line 71: /opt/homebrew/share/flutter/bin/cache/engine.stamp.tmp.1473: Operation not permitted\n/opt/homebrew/share/flutter/bin/internal/update_engine_version.sh: line 78: /opt/homebrew/share/flutter/bin/cache/engine.realm: Operation not permitted\n",
+        "timedOut": false
+      },
+      "xcode": {
+        "code": 0,
+        "stdout": "Xcode 27.2\nBuild version 27B52\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "simulator": {
+        "code": 1,
+        "stdout": "",
+        "stderr": "2026-12-12 10:40:10.079 simctl[1498:47885784] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.\n2026-12-12 10:40:10.166 simctl[1498:47885784] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1f02c2080> { count = 1, transaction: 0, voucher = 0x0, contents =\n\t\"XPCErrorDescription\" => <string: 0x1f02c21c0> { string cache = 0x0, length = 18, contents = \"Connection invalid\" }\n}>\n2026-12-12 10:40:10.166 simctl[1498:47885784] Error opening log file (/Users/vinupalackal/Library/Logs/CoreSimulator/CoreSimulator.com.apple.CoreSimulator.simctl.log): Operation not permitted\n[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 \"Software caused connection abort\" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimDiskImageManager _onQueue_checkConnection:]:270] ERROR : simdiskimaged connection is currently unavailable because connection became invalid\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=409 \"Cannot talk to the service used to manage runtime disk images (simdiskimaged) because its launchd job is not registered or was unloaded\" UserInfo={NSLocalizedDescription=Cannot talk to the service used to manage runtime disk images (simdiskimaged) because its launchd job is not registered or was unloaded}\n[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({\n    request = \"notification_subscription\";\n    \"set_path\" = \"/Users/vinupalackal/Library/Developer/CoreSimulator/Devices\";\n}) because we are not connected to CoreSimulatorService.\n2026-12-12 10:40:10.166 simctl[1498:47885781] Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}\nUnable to locate device set: Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedFailureReason=Failed to subscribe to notifications from CoreSimulatorService., NSLocalizedDescription=Failed to initialize simulator device set., NSUnderlyingError=0x772ed06f0 {Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}}}\n",
+        "timedOut": false
+      }
+    }
+  },
+  "results": [
+    {
+      "platform": "ios",
+      "id": "N08",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    }
+  ],
+  "sourceSha256": "a978547dc2812cbd46707ffd48f22c8f51e0edfb18f397a270400ac2925e44b2"
+}

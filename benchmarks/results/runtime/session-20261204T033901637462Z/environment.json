@@ -1,0 +1,77 @@
+{
+  "automaticallyObserved": {
+    "architecture": "arm64",
+    "freeBytes": 113182035968,
+    "gpuDisplay": [
+      {
+        "displays": [
+          {
+            "_spdisplays_pixels": "3024 x 1964",
+            "_spdisplays_resolution": "1512 x 982 @ 120.00Hz"
+          }
+        ],
+        "gpu": "Apple M5"
+      }
+    ],
+    "hardware": {
+      "hw.memsize": {
+        "status": 0,
+        "stderr": "",
+        "stdout": "34359738368\n"
+      },
+      "hw.model": {
+        "status": 0,
+        "stderr": "",
+        "stdout": "Mac17,2\n"
+      },
+      "machdep.cpu.brand_string": {
+        "status": 0,
+        "stderr": "",
+        "stdout": "Apple M5\n"
+      }
+    },
+    "installedBrowsers": {
+      "chrome": {
+        "status": 0,
+        "stderr": "",
+        "stdout": "158.0.8127.108\n"
+      },
+      "safari": {
+        "status": 0,
+        "stderr": "",
+        "stdout": "26.6.2\n"
+      }
+    },
+    "os": {
+      "status": 0,
+      "stderr": "",
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83\n"
+    },
+    "powerSettings": {
+      "status": 0,
+      "stderr": "",
+      "stdout": "Battery Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              1\n ttyskeepawake        1\n hibernatemode        3\n powernap             1\n hibernatefile        /var/vm/sleepimage\n displaysleep         30\n womp                 0\n networkoversleep     0\n sleep                1\n lessbright           1\n tcpkeepalive         1\n disksleep            10\nAC Power:\n Sleep On Power Button 1\n lowpowermode         0\n standby              1\n ttyskeepawake        1\n hibernatemode        3\n powernap             1\n hibernatefile        /var/vm/sleepimage\n displaysleep         60\n womp                 1\n networkoversleep     0\n sleep                1\n tcpkeepalive         1\n disksleep            10\n"
+    },
+    "powerSource": {
+      "status": 0,
+      "stderr": "",
+      "stdout": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22872163)\t99%; finishing charge; 0:05 remaining present: true\n"
+    }
+  },
+  "fixtureManifestSha256": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff",
+  "manualRequired": [
+    "exact device role",
+    "refresh rate if absent",
+    "thermal conditions",
+    "input accessories",
+    "actual browser identity",
+    "device pixel ratio",
+    "instrument details"
+  ],
+  "protocol": "v1",
+  "runnerConfiguration": {
+    "host": "127.0.0.1",
+    "network": "unshaped loopback",
+    "port": 8765
+  }
+}

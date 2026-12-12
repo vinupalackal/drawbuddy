@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="native-acceptance" tests="1" failures="0" skipped="1">
+  <testcase classname="ios" name="N18"><skipped message="BLOCKED_ENVIRONMENT: ENOENT: no such file or directory, open &apos;/Users/vinupalackal/Library/Developer/CoreSimulator/Devices/6E81BFF0-034D-48E3-A4FE-4F233166C534/data/Containers/Data/Application/01048F58-A292-4B6E-AD2A-49F4B6E4EB23/Library/Application Support/draw-buddy-projects/c0f2c51d813e290d1a14e1c51bbefdf5.project&apos;"/></testcase></testsuite>

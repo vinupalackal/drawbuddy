@@ -1,0 +1,47 @@
+{
+  "cells": {
+    "chrome-a": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "chrome-b": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "safari-a": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "safari-b": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    }
+  },
+  "pairs": {},
+  "sessionMetadata": {},
+  "stage": "runtime prerequisites"
+}

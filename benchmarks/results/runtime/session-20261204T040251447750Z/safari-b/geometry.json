@@ -1,0 +1,29 @@
+{
+  "layout": "borderless calibration-only 512 CSS px at origin",
+  "css": {
+    "y": 0,
+    "source": "Flutter drawing RenderBox",
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "deviceCrop": [
+    0,
+    0,
+    1024,
+    1024
+  ],
+  "dpr": 2,
+  "logical": [
+    2048,
+    2048
+  ],
+  "logicalToCss": [
+    0.25,
+    0.25
+  ],
+  "cssToScreenshot": 2,
+  "visualViewportScale": 1,
+  "backingStore": null,
+  "reason": "Flutter engine does not expose the drawing backing store through RenderBox"
+}

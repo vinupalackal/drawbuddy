@@ -1,0 +1,12 @@
+{
+  "cropPixels": [
+    0,
+    0,
+    512,
+    512
+  ],
+  "original": "flat-viewport.png",
+  "resampled": false,
+  "sha256": "2137f99cbc9f187b3d29c49378509708c6bfeef1d3369d516ec6a09d330631dc",
+  "sourceColorChunks": {}
+}

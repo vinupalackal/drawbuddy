@@ -1,0 +1,3519 @@
+{
+  "mode": "full",
+  "stages": [
+    {
+      "name": "release-bundle-validation",
+      "status": "PASS"
+    },
+    {
+      "name": "local-server-startup",
+      "status": "PASS"
+    },
+    {
+      "name": "http-entry-point",
+      "status": "PASS"
+    },
+    {
+      "name": "required-assets",
+      "status": "PASS"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "tests": [
+        {
+          "name": "startup-theme",
+          "status": "PASS",
+          "detail": true
+        },
+        {
+          "name": "draw-save",
+          "status": "PASS",
+          "detail": {
+            "id": "5569346489bab7560ea66c00396e5c4d",
+            "revision": 1
+          }
+        },
+        {
+          "name": "tools-history-layers",
+          "status": "PASS"
+        },
+        {
+          "name": "save-failure-retry",
+          "status": "PASS"
+        },
+        {
+          "name": "image-exports",
+          "status": "PASS"
+        },
+        {
+          "name": "reload-reopens",
+          "status": "PASS",
+          "detail": {
+            "id": "5569346489bab7560ea66c00396e5c4d",
+            "revision": 9,
+            "editorMatches": true
+          }
+        },
+        {
+          "name": "competing-tab",
+          "status": "PASS",
+          "detail": {
+            "before": 9,
+            "after": 10,
+            "firstOwner": {
+              "observedAt": 1796782376715,
+              "owner": "a2cc424750708d03350936c0b95f5d7725f857010fbfd011102394d384679e4e",
+              "expiresAt": 1796782405752,
+              "active": true
+            },
+            "nextOwner": {
+              "observedAt": 1796782378284,
+              "owner": "88712cf85faecc6e12d11d549b281f46e9232e21be4ac300803f2cd6970c626d",
+              "expiresAt": 1796782408124,
+              "active": true
+            }
+          }
+        },
+        {
+          "name": "project-management",
+          "status": "PASS"
+        },
+        {
+          "name": "editable-backup-import",
+          "status": "FAIL",
+          "error": {
+            "name": "Error",
+            "message": "Timed out: captured download application/json",
+            "stack": "Error: Timed out: captured download application/json\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:67:9)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:539:31\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:205:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:534:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:645:36"
+          }
+        },
+        {
+          "name": "predecessor-recovery",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "responsive",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        }
+      ],
+      "stages": [
+        {
+          "name": "browser-launch",
+          "status": "PASS"
+        },
+        {
+          "name": "browser-session",
+          "status": "PASS"
+        },
+        {
+          "name": "page-navigation",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        },
+        {
+          "name": "theme-switching",
+          "status": "PASS"
+        },
+        {
+          "name": "document-reload",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        }
+      ],
+      "diagnostics": [
+        {
+          "type": "launch-request",
+          "options": {
+            "executablePath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "headless": false,
+            "timeout": 30000
+          }
+        },
+        {
+          "type": "browser-launched",
+          "version": "158.0.8127.108"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55594/",
+          "status": 200
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Settings",
+          "at": "2026-12-09T02:12:19.731Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Settings",
+          "x": 1180,
+          "y": 28,
+          "target": {
+            "name": "Settings",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1160,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1180,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:19.735Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Settings",
+          "at": "2026-12-09T02:12:19.752Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Dark theme",
+          "at": "2026-12-09T02:12:19.964Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Dark theme",
+          "x": 666,
+          "y": 196,
+          "target": {
+            "name": "Dark theme",
+            "role": "radio",
+            "tag": "flt-semantics",
+            "left": 132.62725830078125,
+            "top": 172,
+            "width": 1160,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 666,
+            "y": 196
+          },
+          "at": "2026-12-09T02:12:19.965Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Dark theme",
+          "at": "2026-12-09T02:12:19.967Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Light theme",
+          "at": "2026-12-09T02:12:20.158Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Light theme",
+          "x": 605,
+          "y": 148,
+          "target": {
+            "name": "Light theme",
+            "role": "radio",
+            "tag": "flt-semantics",
+            "left": 25.95708656311035,
+            "top": 124,
+            "width": 1160,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 605,
+            "y": 148
+          },
+          "at": "2026-12-09T02:12:20.159Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Light theme",
+          "at": "2026-12-09T02:12:20.160Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "System theme",
+          "at": "2026-12-09T02:12:20.357Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "System theme",
+          "x": 600,
+          "y": 100,
+          "target": {
+            "name": "System theme",
+            "role": "radio",
+            "tag": "flt-semantics",
+            "left": 20,
+            "top": 76,
+            "width": 1160,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 100
+          },
+          "at": "2026-12-09T02:12:20.358Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "System theme",
+          "at": "2026-12-09T02:12:20.359Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:12:20.364Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "target": {
+            "name": "Back",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 28,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:20.365Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:12:20.367Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T02:12:21.040Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Free Drawing Studio",
+          "x": 600,
+          "y": 156,
+          "target": {
+            "name": "Free Drawing Studio",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 180,
+            "top": 132,
+            "width": 840,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 156
+          },
+          "at": "2026-12-09T02:12:21.043Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T02:12:21.048Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Undo",
+          "at": "2026-12-09T02:12:21.656Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Undo",
+          "x": 200,
+          "y": 76,
+          "target": {
+            "name": "Undo",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 180.60977172851562,
+            "top": 56,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 200,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:21.658Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Undo",
+          "at": "2026-12-09T02:12:21.659Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Redo",
+          "at": "2026-12-09T02:12:21.972Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Redo",
+          "x": 240,
+          "y": 76,
+          "target": {
+            "name": "Redo",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 220.60977172851562,
+            "top": 56,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 240,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:21.975Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Redo",
+          "at": "2026-12-09T02:12:21.978Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Layers",
+          "at": "2026-12-09T02:12:22.289Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Layers",
+          "x": 293,
+          "y": 76,
+          "target": {
+            "name": "Layers",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 260.6097717285156,
+            "top": 60,
+            "width": 65.546875,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 293,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:22.292Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Layers",
+          "at": "2026-12-09T02:12:22.296Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Add layer",
+          "at": "2026-12-09T02:12:22.296Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Add layer",
+          "x": 337,
+          "y": 888,
+          "target": {
+            "name": "Add layer",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 296,
+            "top": 876.267333984375,
+            "width": 82.8828125,
+            "height": 23.7265625,
+            "rejection": null,
+            "match": true,
+            "x": 337,
+            "y": 888
+          },
+          "at": "2026-12-09T02:12:22.452Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Add layer",
+          "at": "2026-12-09T02:12:22.456Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T02:12:22.781Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Hide Layer 2",
+          "x": 860,
+          "y": 760,
+          "target": {
+            "name": "Hide Layer 2",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 840,
+            "top": 740,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 860,
+            "y": 760
+          },
+          "at": "2026-12-09T02:12:22.784Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T02:12:22.787Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T02:12:23.109Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Show Layer 2",
+          "x": 860,
+          "y": 760,
+          "target": {
+            "name": "Show Layer 2",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 840,
+            "top": 740,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 860,
+            "y": 760
+          },
+          "at": "2026-12-09T02:12:23.112Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T02:12:23.114Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Zoom in",
+          "at": "2026-12-09T02:12:23.752Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Zoom in",
+          "x": 364,
+          "y": 76,
+          "target": {
+            "name": "Zoom in",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 326.16387939453125,
+            "top": 60,
+            "width": 75.7578125,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 364,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:23.755Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Zoom in",
+          "at": "2026-12-09T02:12:23.757Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Pan left",
+          "at": "2026-12-09T02:12:23.757Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Pan left",
+          "x": 523,
+          "y": 76,
+          "target": {
+            "name": "Pan left",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 486.94610595703125,
+            "top": 60,
+            "width": 72.609375,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 523,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:23.760Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Pan left",
+          "at": "2026-12-09T02:12:23.768Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Eraser",
+          "at": "2026-12-09T02:12:23.768Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Eraser",
+          "x": 143,
+          "y": 76,
+          "target": {
+            "name": "Eraser",
+            "role": "checkbox",
+            "tag": "flt-semantics",
+            "left": 106.6005859375,
+            "top": 59,
+            "width": 74.0078125,
+            "height": 34,
+            "rejection": null,
+            "match": true,
+            "x": 143,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:23.775Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Eraser",
+          "at": "2026-12-09T02:12:23.777Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Brush",
+          "at": "2026-12-09T02:12:24.204Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Brush",
+          "x": 43,
+          "y": 76,
+          "target": {
+            "name": "Brush",
+            "role": "checkbox",
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 59,
+            "width": 70.59375,
+            "height": 34,
+            "rejection": null,
+            "match": true,
+            "x": 43,
+            "y": 76
+          },
+          "at": "2026-12-09T02:12:24.206Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Brush",
+          "at": "2026-12-09T02:12:24.207Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Charcoal",
+          "at": "2026-12-09T02:12:24.207Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Charcoal",
+          "x": 56,
+          "y": 120,
+          "target": {
+            "name": "Charcoal",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 12,
+            "top": 96,
+            "width": 88.4765625,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 56,
+            "y": 120
+          },
+          "at": "2026-12-09T02:12:24.217Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Charcoal",
+          "at": "2026-12-09T02:12:24.223Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Teal",
+          "at": "2026-12-09T02:12:24.223Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Teal",
+          "x": 64,
+          "y": 168,
+          "target": {
+            "name": "Teal",
+            "role": "menuitem",
+            "tag": "flt-semantics",
+            "left": 0,
+            "top": 144,
+            "width": 128.4765625,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 64,
+            "y": 168
+          },
+          "at": "2026-12-09T02:12:24.530Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Teal",
+          "at": "2026-12-09T02:12:24.532Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Retry save",
+          "at": "2026-12-09T02:12:25.685Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Retry save",
+          "x": 1155,
+          "y": 28,
+          "target": {
+            "name": "Retry save",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1110.5986328125,
+            "top": 12,
+            "width": 89.3984375,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 1155,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:25.687Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Retry save",
+          "at": "2026-12-09T02:12:25.689Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T02:12:25.899Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "target": {
+            "name": "Export image",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1140,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:25.901Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T02:12:25.905Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export PNG",
+          "at": "2026-12-09T02:12:25.905Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export PNG",
+          "x": 1104,
+          "y": 40,
+          "target": {
+            "name": "Export PNG",
+            "role": "menuitem",
+            "tag": "flt-semantics",
+            "left": 1048,
+            "top": 16,
+            "width": 112,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 1104,
+            "y": 40
+          },
+          "at": "2026-12-09T02:12:26.060Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export PNG",
+          "at": "2026-12-09T02:12:26.243Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T02:12:26.243Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 496,
+          "target": {
+            "name": "Download image",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 562.2767333984375,
+            "top": 480,
+            "width": 153.71875,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 639,
+            "y": 496
+          },
+          "at": "2026-12-09T02:12:26.405Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T02:12:26.411Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T02:12:26.433Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "target": {
+            "name": "Export image",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1140,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:26.591Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T02:12:26.593Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export JPEG",
+          "at": "2026-12-09T02:12:26.593Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export JPEG",
+          "x": 1104,
+          "y": 88,
+          "target": {
+            "name": "Export JPEG",
+            "role": "menuitem",
+            "tag": "flt-semantics",
+            "left": 1048,
+            "top": 64,
+            "width": 112,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 1104,
+            "y": 88
+          },
+          "at": "2026-12-09T02:12:26.906Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export JPEG",
+          "at": "2026-12-09T02:12:27.065Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T02:12:27.065Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 496,
+          "target": {
+            "name": "Download image",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 562.2767333984375,
+            "top": 480,
+            "width": 153.71875,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 639,
+            "y": 496
+          },
+          "at": "2026-12-09T02:12:27.223Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T02:12:27.226Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "reload-started",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "reload-completed",
+          "url": "http://127.0.0.1:55594/",
+          "status": 200
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "My Projects",
+          "at": "2026-12-09T02:12:27.669Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "My Projects",
+          "x": 600,
+          "y": 348,
+          "target": {
+            "name": "My Projects",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 180,
+            "top": 324,
+            "width": 840,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 348
+          },
+          "at": "2026-12-09T02:12:27.670Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "My Projects",
+          "at": "2026-12-09T02:12:27.673Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:27.890Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 664,
+          "y": 180,
+          "target": {
+            "name": "Untitled Saved revision 9 · Dec 8, 2026",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 129.7000732421875,
+            "top": 148,
+            "width": 1168,
+            "height": 64,
+            "rejection": null,
+            "match": true,
+            "x": 664,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:27.891Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:27.893Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export editable backup",
+          "at": "2026-12-09T02:12:28.056Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export editable backup",
+          "x": 1196,
+          "y": 28,
+          "target": {
+            "name": "Export editable backup",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1192.6630859375,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1196,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:28.211Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export editable backup",
+          "at": "2026-12-09T02:12:28.214Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:12:28.265Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 41,
+          "y": 28,
+          "target": {
+            "name": "Back",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 21.128070831298828,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 41,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:28.267Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:12:28.269Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:28.734Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 600,
+          "y": 180,
+          "target": {
+            "name": "Untitled Saved revision 9 · Dec 8, 2026",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 16,
+            "top": 148,
+            "width": 1168,
+            "height": 64,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:28.736Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:28.738Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:12:28.935Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 209,
+          "y": 28,
+          "target": {
+            "name": "Back",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 189.6417999267578,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 209,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:28.939Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:12:28.941Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:55.725Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 600,
+          "y": 180,
+          "target": {
+            "name": "Untitled Saved revision 9 · Dec 8, 2026",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 16,
+            "top": 148,
+            "width": 1168,
+            "height": 64,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:55.729Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:55.734Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55594/",
+          "status": 200
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "My Projects",
+          "at": "2026-12-09T02:12:56.376Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "My Projects",
+          "x": 600,
+          "y": 348,
+          "target": {
+            "name": "My Projects",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 180,
+            "top": 324,
+            "width": 840,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 348
+          },
+          "at": "2026-12-09T02:12:56.377Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "My Projects",
+          "at": "2026-12-09T02:12:56.385Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:56.551Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 721,
+          "y": 180,
+          "target": {
+            "name": "Untitled Saved revision 9 · Dec 8, 2026",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 243.13612365722656,
+            "top": 148,
+            "width": 1168,
+            "height": 64,
+            "rejection": null,
+            "match": true,
+            "x": 721,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:56.554Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:56.556Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:12:56.809Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "target": {
+            "name": "Back",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 28,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:56.812Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:12:56.819Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:12:57.452Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "target": {
+            "name": "Back",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 28,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:57.457Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:12:57.462Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:58.101Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 600,
+          "y": 180,
+          "target": {
+            "name": "Untitled Saved revision 9 · Dec 8, 2026",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 16,
+            "top": 148,
+            "width": 1168,
+            "height": 64,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:58.103Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:12:58.106Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:12:58.706Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "target": {
+            "name": "Back",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 8,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 28,
+            "y": 28
+          },
+          "at": "2026-12-09T02:12:58.708Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:12:58.710Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Manage Untitled",
+          "at": "2026-12-09T02:12:59.368Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Manage Untitled",
+          "x": 1140,
+          "y": 180,
+          "target": {
+            "name": "Manage Untitled",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 160,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1140,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:59.369Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Manage Untitled",
+          "at": "2026-12-09T02:12:59.371Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Rename",
+          "at": "2026-12-09T02:12:59.371Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Rename",
+          "x": 1048,
+          "y": 192,
+          "target": {
+            "name": "Rename",
+            "role": "menuitem",
+            "tag": "flt-semantics",
+            "left": 936,
+            "top": 168,
+            "width": 224,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 1048,
+            "y": 192
+          },
+          "at": "2026-12-09T02:12:59.526Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Rename",
+          "at": "2026-12-09T02:12:59.531Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Project name",
+          "at": "2026-12-09T02:12:59.531Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Project name",
+          "x": 604,
+          "y": 449,
+          "target": {
+            "name": "Project name",
+            "role": null,
+            "tag": "input",
+            "left": 484,
+            "top": 412,
+            "width": 240,
+            "height": 74,
+            "rejection": null,
+            "match": true,
+            "x": 604,
+            "y": 449
+          },
+          "at": "2026-12-09T02:12:59.685Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Project name",
+          "at": "2026-12-09T02:12:59.689Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Continue",
+          "at": "2026-12-09T02:12:59.690Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Continue",
+          "x": 675,
+          "y": 520,
+          "target": {
+            "name": "Continue",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 635.5486450195312,
+            "top": 504,
+            "width": 80.4453125,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 675,
+            "y": 520
+          },
+          "at": "2026-12-09T02:12:59.692Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Continue",
+          "at": "2026-12-09T02:12:59.694Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Manage Untitled web",
+          "at": "2026-12-09T02:12:59.861Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Manage Untitled web",
+          "x": 1140,
+          "y": 180,
+          "target": {
+            "name": "Manage Untitled web",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 160,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1140,
+            "y": 180
+          },
+          "at": "2026-12-09T02:12:59.862Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Manage Untitled web",
+          "at": "2026-12-09T02:12:59.864Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Duplicate",
+          "at": "2026-12-09T02:12:59.864Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Duplicate",
+          "x": 1048,
+          "y": 240,
+          "target": {
+            "name": "Duplicate",
+            "role": "menuitem",
+            "tag": "flt-semantics",
+            "left": 936,
+            "top": 216,
+            "width": 224,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 1048,
+            "y": 240
+          },
+          "at": "2026-12-09T02:13:00.020Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Duplicate",
+          "at": "2026-12-09T02:13:00.022Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Manage Untitled web copy",
+          "at": "2026-12-09T02:13:00.187Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Manage Untitled web copy",
+          "x": 1140,
+          "y": 180,
+          "target": {
+            "name": "Manage Untitled web copy",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 160,
+            "width": 40,
+            "height": 40,
+            "rejection": null,
+            "match": true,
+            "x": 1140,
+            "y": 180
+          },
+          "at": "2026-12-09T02:13:00.189Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Manage Untitled web copy",
+          "at": "2026-12-09T02:13:00.191Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Delete",
+          "at": "2026-12-09T02:13:00.191Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Delete",
+          "x": 1048,
+          "y": 336,
+          "target": {
+            "name": "Delete",
+            "role": "menuitem",
+            "tag": "flt-semantics",
+            "left": 936,
+            "top": 312,
+            "width": 224,
+            "height": 48,
+            "rejection": null,
+            "match": true,
+            "x": 1048,
+            "y": 336
+          },
+          "at": "2026-12-09T02:13:00.498Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Delete",
+          "at": "2026-12-09T02:13:00.500Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Delete project",
+          "at": "2026-12-09T02:13:00.500Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Delete project",
+          "x": 825,
+          "y": 496,
+          "target": {
+            "name": "Delete project",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 770.1673583984375,
+            "top": 480,
+            "width": 111.3671875,
+            "height": 32,
+            "rejection": null,
+            "match": true,
+            "x": 825,
+            "y": 496
+          },
+          "at": "2026-12-09T02:13:00.517Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Delete project",
+          "at": "2026-12-09T02:13:00.520Z",
+          "test": "project-management"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled web",
+          "at": "2026-12-09T02:13:00.719Z",
+          "test": "editable-backup-import"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled web",
+          "x": 600,
+          "y": 180,
+          "target": {
+            "name": "Untitled web Saved revision 11 · Dec 8, 2026",
+            "role": "button",
+            "tag": "flt-semantics",
+            "left": 16,
+            "top": 148,
+            "width": 1168,
+            "height": 64,
+            "rejection": null,
+            "match": true,
+            "x": 600,
+            "y": 180
+          },
+          "at": "2026-12-09T02:13:00.873Z",
+          "test": "editable-backup-import"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled web",
+          "at": "2026-12-09T02:13:00.875Z",
+          "test": "editable-backup-import"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export editable backup",
+          "at": "2026-12-09T02:13:01.047Z",
+          "test": "editable-backup-import"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export editable backup",
+          "x": 744,
+          "y": 28,
+          "target": {
+            "name": "BackUntitled webExport imageExport editable backup",
+            "role": null,
+            "tag": "flt-semantics",
+            "left": 288.21148681640625,
+            "top": 0,
+            "width": 1200,
+            "height": 56,
+            "rejection": null,
+            "match": true,
+            "x": 744,
+            "y": 28
+          },
+          "at": "2026-12-09T02:13:01.048Z",
+          "test": "editable-backup-import"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export editable backup",
+          "at": "2026-12-09T02:13:01.049Z",
+          "test": "editable-backup-import"
+        },
+        {
+          "type": "cleanup-started"
+        },
+        {
+          "type": "page-closed",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "page-closed",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "context-closed",
+          "at": "2026-12-09T02:13:19.156Z"
+        },
+        {
+          "type": "browser-disconnected"
+        }
+      ],
+      "identity": {
+        "name": "chrome",
+        "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "engine": "Blink",
+        "isolation": "Playwright browser context",
+        "version": "158.0.8127.108",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+      },
+      "failureScope": "functional-or-dependent-setup",
+      "failure": {
+        "name": "Error",
+        "message": "Timed out: captured download application/json",
+        "stack": "Error: Timed out: captured download application/json\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:67:9)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:539:31\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:205:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:534:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:645:36"
+      },
+      "currentUrl": "http://127.0.0.1:55594/"
+    },
+    "safari": {
+      "tests": [
+        {
+          "name": "startup-theme",
+          "status": "PASS",
+          "detail": true
+        },
+        {
+          "name": "draw-save",
+          "status": "PASS",
+          "detail": {
+            "id": "ad1592ad11e3202b501e5b61ba3d6f3f",
+            "revision": 1
+          }
+        },
+        {
+          "name": "tools-history-layers",
+          "status": "PASS"
+        },
+        {
+          "name": "save-failure-retry",
+          "status": "PASS"
+        },
+        {
+          "name": "image-exports",
+          "status": "PASS"
+        },
+        {
+          "name": "reload-reopens",
+          "status": "PASS",
+          "detail": {
+            "id": "ad1592ad11e3202b501e5b61ba3d6f3f",
+            "revision": 9,
+            "editorMatches": true
+          }
+        },
+        {
+          "name": "competing-tab",
+          "status": "FAIL",
+          "error": {
+            "name": "Error",
+            "message": "Timed out: visible semantics: Recent projects",
+            "stack": "Error: Timed out: visible semantics: Recent projects\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:67:9)\n    at async visible (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:77:12)\n    at async backToGallery (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:367:7)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:472:9\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:205:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:469:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:645:36"
+          }
+        },
+        {
+          "name": "project-management",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "editable-backup-import",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "predecessor-recovery",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "responsive",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        }
+      ],
+      "stages": [
+        {
+          "name": "browser-launch",
+          "status": "PASS"
+        },
+        {
+          "name": "browser-session",
+          "status": "PASS"
+        },
+        {
+          "name": "page-navigation",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        },
+        {
+          "name": "theme-switching",
+          "status": "PASS"
+        },
+        {
+          "name": "document-reload",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        }
+      ],
+      "diagnostics": [
+        {
+          "type": "driver-started",
+          "pid": 26786
+        },
+        {
+          "type": "webdriver-command-failed",
+          "at": "2026-12-09T02:13:19.190Z",
+          "command": "GET /status",
+          "message": "fetch failed"
+        },
+        {
+          "type": "window-observed",
+          "handle": "page-00984090-4741-41FC-8EB6-CA2BA67106DB",
+          "stage": "session-created"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55594/",
+          "status": null
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Settings",
+          "at": "2026-12-09T02:13:20.380Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Settings",
+          "x": 1180,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 1180,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1160,
+            "top": 8,
+            "match": true,
+            "name": "Settings"
+          },
+          "at": "2026-12-09T02:13:20.382Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Settings",
+          "at": "2026-12-09T02:13:20.409Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Dark theme",
+          "at": "2026-12-09T02:13:20.626Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Dark theme",
+          "x": 689,
+          "y": 196,
+          "target": {
+            "height": 48,
+            "x": 689,
+            "y": 196,
+            "role": "radio",
+            "width": 1160,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 178.7397003173828,
+            "top": 172,
+            "match": true,
+            "name": "Dark theme"
+          },
+          "at": "2026-12-09T02:13:20.629Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Dark theme",
+          "at": "2026-12-09T02:13:20.646Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Light theme",
+          "at": "2026-12-09T02:13:20.729Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Light theme",
+          "x": 627,
+          "y": 148,
+          "target": {
+            "height": 48,
+            "x": 627,
+            "y": 148,
+            "role": "radio",
+            "width": 1160,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 54.40129852294922,
+            "top": 124,
+            "match": true,
+            "name": "Light theme"
+          },
+          "at": "2026-12-09T02:13:20.732Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Light theme",
+          "at": "2026-12-09T02:13:20.745Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "System theme",
+          "at": "2026-12-09T02:13:20.995Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "System theme",
+          "x": 600,
+          "y": 100,
+          "target": {
+            "height": 48,
+            "x": 600,
+            "y": 100,
+            "role": "radio",
+            "width": 1160,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 20,
+            "top": 76,
+            "match": true,
+            "name": "System theme"
+          },
+          "at": "2026-12-09T02:13:21.000Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "System theme",
+          "at": "2026-12-09T02:13:21.021Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:13:21.179Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 28,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 8,
+            "match": true,
+            "name": "Back"
+          },
+          "at": "2026-12-09T02:13:21.187Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:13:21.210Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T02:13:21.874Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Free Drawing Studio",
+          "x": 600,
+          "y": 156,
+          "target": {
+            "height": 48,
+            "x": 600,
+            "y": 156,
+            "role": "button",
+            "width": 840,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 180,
+            "top": 132,
+            "match": true,
+            "name": "Free Drawing Studio"
+          },
+          "at": "2026-12-09T02:13:21.877Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T02:13:21.892Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Undo",
+          "at": "2026-12-09T02:13:22.609Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Undo",
+          "x": 200,
+          "y": 76,
+          "target": {
+            "height": 40,
+            "x": 200,
+            "y": 76,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 180.60977172851562,
+            "top": 56,
+            "match": true,
+            "name": "Undo"
+          },
+          "at": "2026-12-09T02:13:22.612Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Undo",
+          "at": "2026-12-09T02:13:22.626Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Redo",
+          "at": "2026-12-09T02:13:22.938Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Redo",
+          "x": 240,
+          "y": 76,
+          "target": {
+            "height": 40,
+            "x": 240,
+            "y": 76,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 220.60977172851562,
+            "top": 56,
+            "match": true,
+            "name": "Redo"
+          },
+          "at": "2026-12-09T02:13:22.941Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Redo",
+          "at": "2026-12-09T02:13:22.965Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Layers",
+          "at": "2026-12-09T02:13:23.279Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Layers",
+          "x": 293,
+          "y": 76,
+          "target": {
+            "height": 32,
+            "x": 293,
+            "y": 76,
+            "role": "button",
+            "width": 65.546875,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 260.6097717285156,
+            "top": 60,
+            "match": true,
+            "name": "Layers"
+          },
+          "at": "2026-12-09T02:13:23.283Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Layers",
+          "at": "2026-12-09T02:13:23.314Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Add layer",
+          "at": "2026-12-09T02:13:23.314Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Add layer",
+          "x": 337,
+          "y": 834,
+          "target": {
+            "height": 27.671875,
+            "x": 337,
+            "y": 834,
+            "role": "button",
+            "width": 82.875,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 296,
+            "top": 820.3226318359375,
+            "match": true,
+            "name": "Add layer"
+          },
+          "at": "2026-12-09T02:13:23.474Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Add layer",
+          "at": "2026-12-09T02:13:23.495Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T02:13:23.811Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Hide Layer 2",
+          "x": 860,
+          "y": 708,
+          "target": {
+            "height": 40,
+            "x": 860,
+            "y": 708,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 840,
+            "top": 688,
+            "match": true,
+            "name": "Hide Layer 2"
+          },
+          "at": "2026-12-09T02:13:23.815Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T02:13:23.834Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T02:13:24.159Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Show Layer 2",
+          "x": 860,
+          "y": 708,
+          "target": {
+            "height": 40,
+            "x": 860,
+            "y": 708,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 840,
+            "top": 688,
+            "match": true,
+            "name": "Show Layer 2"
+          },
+          "at": "2026-12-09T02:13:24.163Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T02:13:24.175Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Zoom in",
+          "at": "2026-12-09T02:13:24.828Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Zoom in",
+          "x": 364,
+          "y": 76,
+          "target": {
+            "height": 32,
+            "x": 364,
+            "y": 76,
+            "role": "button",
+            "width": 75.75,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 326.16387939453125,
+            "top": 60,
+            "match": true,
+            "name": "Zoom in"
+          },
+          "at": "2026-12-09T02:13:24.831Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Zoom in",
+          "at": "2026-12-09T02:13:24.844Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Pan left",
+          "at": "2026-12-09T02:13:24.844Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Pan left",
+          "x": 523,
+          "y": 76,
+          "target": {
+            "height": 32,
+            "x": 523,
+            "y": 76,
+            "role": "button",
+            "width": 72.609375,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 486.94610595703125,
+            "top": 60,
+            "match": true,
+            "name": "Pan left"
+          },
+          "at": "2026-12-09T02:13:24.847Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Pan left",
+          "at": "2026-12-09T02:13:24.865Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Eraser",
+          "at": "2026-12-09T02:13:24.865Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Eraser",
+          "x": 143,
+          "y": 76,
+          "target": {
+            "height": 34,
+            "x": 143,
+            "y": 76,
+            "role": "checkbox",
+            "width": 74,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 106.6005859375,
+            "top": 59,
+            "match": true,
+            "name": "Eraser"
+          },
+          "at": "2026-12-09T02:13:24.868Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Eraser",
+          "at": "2026-12-09T02:13:24.892Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Brush",
+          "at": "2026-12-09T02:13:25.394Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Brush",
+          "x": 43,
+          "y": 76,
+          "target": {
+            "height": 34,
+            "x": 43,
+            "y": 76,
+            "role": "checkbox",
+            "width": 70.59375,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 8,
+            "top": 59,
+            "match": true,
+            "name": "Brush"
+          },
+          "at": "2026-12-09T02:13:25.397Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Brush",
+          "at": "2026-12-09T02:13:25.414Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Charcoal",
+          "at": "2026-12-09T02:13:25.414Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Charcoal",
+          "x": 56,
+          "y": 120,
+          "target": {
+            "height": 48,
+            "x": 56,
+            "y": 120,
+            "role": "button",
+            "width": 88.46875,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 12,
+            "top": 96,
+            "match": true,
+            "name": "Charcoal"
+          },
+          "at": "2026-12-09T02:13:25.418Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Charcoal",
+          "at": "2026-12-09T02:13:25.446Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Teal",
+          "at": "2026-12-09T02:13:25.446Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Teal",
+          "x": 64,
+          "y": 168,
+          "target": {
+            "height": 48,
+            "x": 64,
+            "y": 168,
+            "role": "menuitem",
+            "width": 128.46875,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 0,
+            "top": 144,
+            "match": true,
+            "name": "Teal"
+          },
+          "at": "2026-12-09T02:13:25.760Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Teal",
+          "at": "2026-12-09T02:13:25.778Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Retry save",
+          "at": "2026-12-09T02:13:27.346Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Retry save",
+          "x": 1155,
+          "y": 28,
+          "target": {
+            "height": 32,
+            "x": 1155,
+            "y": 28,
+            "role": "button",
+            "width": 89.390625,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1110.5986328125,
+            "top": 12,
+            "match": true,
+            "name": "Retry save"
+          },
+          "at": "2026-12-09T02:13:27.349Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Retry save",
+          "at": "2026-12-09T02:13:27.366Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T02:13:27.448Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 1140,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 8,
+            "match": true,
+            "name": "Export image"
+          },
+          "at": "2026-12-09T02:13:27.452Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T02:13:27.476Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export PNG",
+          "at": "2026-12-09T02:13:27.476Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export PNG",
+          "x": 1104,
+          "y": 40,
+          "target": {
+            "height": 48,
+            "x": 1104,
+            "y": 40,
+            "role": "menuitem",
+            "width": 112,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1048,
+            "top": 16,
+            "match": true,
+            "name": "Export PNG"
+          },
+          "at": "2026-12-09T02:13:27.635Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export PNG",
+          "at": "2026-12-09T02:13:27.836Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T02:13:27.836Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 470,
+          "target": {
+            "height": 32,
+            "x": 639,
+            "y": 470,
+            "role": "button",
+            "width": 153.71875,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 562.2767333984375,
+            "top": 454,
+            "match": true,
+            "name": "Download image"
+          },
+          "at": "2026-12-09T02:13:28.000Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T02:13:28.030Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T02:13:28.062Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 1140,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1120,
+            "top": 8,
+            "match": true,
+            "name": "Export image"
+          },
+          "at": "2026-12-09T02:13:28.231Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T02:13:28.268Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export JPEG",
+          "at": "2026-12-09T02:13:28.269Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export JPEG",
+          "x": 1104,
+          "y": 88,
+          "target": {
+            "height": 48,
+            "x": 1104,
+            "y": 88,
+            "role": "menuitem",
+            "width": 112,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1048,
+            "top": 64,
+            "match": true,
+            "name": "Export JPEG"
+          },
+          "at": "2026-12-09T02:13:28.589Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export JPEG",
+          "at": "2026-12-09T02:13:28.758Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T02:13:28.758Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 470,
+          "target": {
+            "height": 32,
+            "x": 639,
+            "y": 470,
+            "role": "button",
+            "width": 153.71875,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 562.2767333984375,
+            "top": 454,
+            "match": true,
+            "name": "Download image"
+          },
+          "at": "2026-12-09T02:13:28.958Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T02:13:28.983Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "reload-started",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "reload-completed",
+          "url": "http://127.0.0.1:55594/"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "My Projects",
+          "at": "2026-12-09T02:13:29.597Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "My Projects",
+          "x": 600,
+          "y": 348,
+          "target": {
+            "height": 48,
+            "x": 600,
+            "y": 348,
+            "role": "button",
+            "width": 840,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 180,
+            "top": 324,
+            "match": true,
+            "name": "My Projects"
+          },
+          "at": "2026-12-09T02:13:29.599Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "My Projects",
+          "at": "2026-12-09T02:13:29.616Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:13:29.828Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 673,
+          "y": 180,
+          "target": {
+            "height": 64,
+            "x": 673,
+            "y": 180,
+            "role": "button",
+            "width": 1168,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 146.68150329589844,
+            "top": 148,
+            "match": true,
+            "name": "Untitled Saved revision 9 · Dec 8, 2026"
+          },
+          "at": "2026-12-09T02:13:29.831Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:13:29.868Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export editable backup",
+          "at": "2026-12-09T02:13:30.051Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export editable backup",
+          "x": 1189,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 1189,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 1178.8138427734375,
+            "top": 8,
+            "match": true,
+            "name": "Export editable backup"
+          },
+          "at": "2026-12-09T02:13:30.220Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export editable backup",
+          "at": "2026-12-09T02:13:30.247Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:13:30.327Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 30,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 30,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 10.309765815734863,
+            "top": 8,
+            "match": true,
+            "name": "Back"
+          },
+          "at": "2026-12-09T02:13:30.332Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:13:30.351Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T02:13:30.990Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 600,
+          "y": 180,
+          "target": {
+            "height": 64,
+            "x": 600,
+            "y": 180,
+            "role": "button",
+            "width": 1168,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 16,
+            "top": 148,
+            "match": true,
+            "name": "Untitled Saved revision 9 · Dec 8, 2026"
+          },
+          "at": "2026-12-09T02:13:30.994Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T02:13:31.009Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T02:13:31.230Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 156,
+          "y": 28,
+          "target": {
+            "height": 40,
+            "x": 156,
+            "y": 28,
+            "role": "button",
+            "width": 40,
+            "rejection": null,
+            "tag": "flt-semantics",
+            "left": 136.3193817138672,
+            "top": 8,
+            "match": true,
+            "name": "Back"
+          },
+          "at": "2026-12-09T02:13:31.233Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T02:13:31.260Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "last-semantic-inventory",
+          "label": "Recent projects",
+          "viewport": {
+            "width": 1200,
+            "dpr": 2,
+            "height": 848
+          },
+          "controls": [
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 56,
+              "x": 600,
+              "y": 28,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backup"
+            },
+            {
+              "height": 40,
+              "x": 28,
+              "y": 28,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 8,
+              "top": 8,
+              "match": false,
+              "name": "Back"
+            },
+            {
+              "height": 40,
+              "x": 1140,
+              "y": 28,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 1120,
+              "top": 8,
+              "match": false,
+              "name": "Export image"
+            },
+            {
+              "height": 40,
+              "x": 1180,
+              "y": 28,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 1160,
+              "top": 8,
+              "match": false,
+              "name": "Export editable backup"
+            },
+            {
+              "height": 40,
+              "x": 600,
+              "y": 76,
+              "role": "group",
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 56,
+              "match": false,
+              "name": "UndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset view"
+            },
+            {
+              "height": 34,
+              "x": 53,
+              "y": 76,
+              "role": "checkbox",
+              "width": 90.59375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 8,
+              "top": 59,
+              "match": false,
+              "name": "Brush"
+            },
+            {
+              "height": 34,
+              "x": 143,
+              "y": 76,
+              "role": "checkbox",
+              "width": 74,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 106.6005859375,
+              "top": 59,
+              "match": false,
+              "name": "Eraser"
+            },
+            {
+              "height": 40,
+              "x": 200,
+              "y": 76,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 180.60977172851562,
+              "top": 56,
+              "match": false,
+              "name": "Undo"
+            },
+            {
+              "height": 40,
+              "x": 240,
+              "y": 76,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 220.60977172851562,
+              "top": 56,
+              "match": false,
+              "name": "Redo"
+            },
+            {
+              "height": 32,
+              "x": 293,
+              "y": 76,
+              "role": "button",
+              "width": 65.546875,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 260.6097717285156,
+              "top": 60,
+              "match": false,
+              "name": "Layers"
+            },
+            {
+              "height": 32,
+              "x": 364,
+              "y": 76,
+              "role": "button",
+              "width": 75.75,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 326.16387939453125,
+              "top": 60,
+              "match": false,
+              "name": "Zoom in"
+            },
+            {
+              "height": 32,
+              "x": 444,
+              "y": 76,
+              "role": "button",
+              "width": 85.015625,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 401.9283142089844,
+              "top": 60,
+              "match": false,
+              "name": "Zoom out"
+            },
+            {
+              "height": 32,
+              "x": 523,
+              "y": 76,
+              "role": "button",
+              "width": 72.609375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 486.94610595703125,
+              "top": 60,
+              "match": false,
+              "name": "Pan left"
+            },
+            {
+              "height": 32,
+              "x": 599,
+              "y": 76,
+              "role": "button",
+              "width": 80.734375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 559.556640625,
+              "top": 60,
+              "match": false,
+              "name": "Pan right"
+            },
+            {
+              "height": 32,
+              "x": 674,
+              "y": 76,
+              "role": "button",
+              "width": 67.734375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 640.2926025390625,
+              "top": 60,
+              "match": false,
+              "name": "Pan up"
+            },
+            {
+              "height": 32,
+              "x": 751,
+              "y": 76,
+              "role": "button",
+              "width": 86.484375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 708.02734375,
+              "top": 60,
+              "match": false,
+              "name": "Pan down"
+            },
+            {
+              "height": 32,
+              "x": 840,
+              "y": 76,
+              "role": "button",
+              "width": 91.828125,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 794.5148315429688,
+              "top": 60,
+              "match": false,
+              "name": "Reset view"
+            },
+            {
+              "height": 48,
+              "x": 56,
+              "y": 120,
+              "role": "button",
+              "width": 88.46875,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 12,
+              "top": 96,
+              "match": false,
+              "name": "Charcoal"
+            },
+            {
+              "height": 48,
+              "x": 193,
+              "y": 120,
+              "role": null,
+              "width": 155.00001525878906,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 116.48124694824219,
+              "top": 96,
+              "match": false,
+              "name": "Brush width 18"
+            },
+            {
+              "height": 48,
+              "x": 157,
+              "y": 120,
+              "role": null,
+              "width": 48,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 133.9506378173828,
+              "top": 96,
+              "match": false,
+              "name": "Brush width 18"
+            },
+            {
+              "height": 48,
+              "x": 364,
+              "y": 120,
+              "role": null,
+              "width": 155,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 287.48126220703125,
+              "top": 96,
+              "match": false,
+              "name": "Brush opacity 100 percent"
+            },
+            {
+              "height": 48,
+              "x": 418,
+              "y": 120,
+              "role": null,
+              "width": 48,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 394.48126220703125,
+              "top": 96,
+              "match": false,
+              "name": "Brush opacity 100 percent"
+            },
+            {
+              "height": 20,
+              "x": 600,
+              "y": 154,
+              "role": null,
+              "width": 1176,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 12,
+              "top": 144,
+              "match": false,
+              "name": "Layer 1 · Read only"
+            },
+            {
+              "height": 660,
+              "x": 600,
+              "y": 506,
+              "role": null,
+              "width": 1176,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 12,
+              "top": 176,
+              "match": false,
+              "name": "Drawing canvas"
+            }
+          ],
+          "target": null,
+          "at": "2026-12-09T02:13:49.351Z",
+          "test": "competing-tab"
+        },
+        {
+          "type": "cleanup-started"
+        },
+        {
+          "type": "driver-exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "identity": {
+        "name": "Safari",
+        "executable": "/usr/bin/safaridriver",
+        "engine": "WebKit",
+        "isolation": "SafariDriver automation session",
+        "installedVersion": "26.6.2",
+        "version": "26.6.2",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+      },
+      "failureScope": "functional-or-dependent-setup",
+      "failure": {
+        "name": "Error",
+        "message": "Timed out: visible semantics: Recent projects",
+        "stack": "Error: Timed out: visible semantics: Recent projects\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:67:9)\n    at async visible (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:77:12)\n    at async backToGallery (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:367:7)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:472:9\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:205:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:469:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:645:36"
+      },
+      "currentUrl": "http://127.0.0.1:55594/"
+    }
+  },
+  "files": {
+    ".last_build_id": "0528c8bd7103b02ae6d5bea97f63c0ffb5ef6650e5e23116b0d679ac051dda96",
+    "assets/AssetManifest.bin": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842",
+    "assets/AssetManifest.bin.json": "937f7ce783516c54a2bd2007cf32b7dd921c477ddac5ffe8112c6131e43d80a3",
+    "assets/FontManifest.json": "fc9ee87dd76174c0937f58e64b881d8a2c46968a386f9f9be60bc18b8a0bb0c6",
+    "assets/NOTICES": "fc597e092fece9d76805b1f845b08b2a9ddea19053f865285588423b1defee34",
+    "assets/fonts/MaterialIcons-Regular.otf": "5b4e8e9fc14afd8561313c781f0424156236b72db152d1c69dad1cd3e0ce201e",
+    "assets/fonts/fallback/Roboto-Regular.ttf": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+    "assets/shaders/ink_sparkle.frag": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+    "assets/shaders/stretch_effect.frag": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+    "canvaskit/canvaskit.js": "bb559f6080c7d312ac2a912b4abec9f68ff3d3022d4a603c7796b9b31460642b",
+    "canvaskit/canvaskit.js.symbols": "384f80b392972c83fd4f262527e3d06215a297d33ed59732c726721e9d9311bd",
+    "canvaskit/canvaskit.wasm": "fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3",
+    "canvaskit/chromium/canvaskit.js": "6018b12bd8ed37e6952eee72d59c1cf7ad707ccdb74a0a45190010f77edd9068",
+    "canvaskit/chromium/canvaskit.js.symbols": "31c86fac6042dd8b756150832c1d15495d0d07742e2718f75dbdde5a5a91455e",
+    "canvaskit/chromium/canvaskit.wasm": "ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf",
+    "canvaskit/skwasm.js": "71d7d3e34bf71b52bdba3b588b103bba8148ba28de5754083e01b3398e7a6e1c",
+    "canvaskit/skwasm.js.symbols": "9137f1a3ae744dea575043abfc6e063a047e910e6dab1ee53e496c975d1c033e",
+    "canvaskit/skwasm.wasm": "e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1",
+    "canvaskit/skwasm_heavy.js": "cec554b46ddcf4c0e63d799e0556d546f42d2c3f69316fb4f67ed776f6104558",
+    "canvaskit/skwasm_heavy.js.symbols": "b6b79ed497e11d4cd13cc46724f9e289eacc744d2d185e31c72d595cdf62772b",
+    "canvaskit/skwasm_heavy.wasm": "565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635",
+    "canvaskit/webparagraph/canvaskit.js": "3110e3e4d9b7b5657d336f253aaca8acca5777cde9319fb69ac302d6ff5a8b23",
+    "canvaskit/webparagraph/canvaskit.js.symbols": "44d6c47919106235cf32252252490cdf798d907ee874ba343ab53dc94bc2a9dc",
+    "canvaskit/webparagraph/canvaskit.wasm": "0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254",
+    "canvaskit/wimp.js": "8fd8a47480c6eb0a374d159912d0b3fb15661b41f5c113ecdd39c2f01f2bee46",
+    "canvaskit/wimp.js.symbols": "b4907ebd33131302a8cd99f7c55f52357bdfde04f421b605a616ba8764ae1de4",
+    "canvaskit/wimp.wasm": "e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c",
+    "favicon.png": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+    "flutter.js": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe",
+    "flutter_bootstrap.js": "c1d09d875a43e97e7e60aa5f88e2dddaef8ed57c00335223a3776c5df4d91307",
+    "flutter_service_worker.js": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+    "icons/Icon-192.png": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+    "icons/Icon-512.png": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+    "icons/Icon-maskable-192.png": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+    "icons/Icon-maskable-512.png": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+    "image_export.js": "a30407411d65aa90f0cacc6beb434f443cb3406d9e0adcee5e971c60d492b137",
+    "index.html": "6699f5449a5716fae0ed03e5beaa77f7e80d9ea18f7d561f20131f0269db29ac",
+    "main.dart.js": "712484026733009125e7148bf98477aa3211dedf6a5ff58613e32910b732ad84",
+    "manifest.json": "11d597c33ae81632ea13d055bab6898ad2b22e029996ced029fd6642e3bb8109",
+    "project_store.js": "8e216db2414e83dd224b06ad708b51ec702bbaad1efd810c13557260bb7d3338",
+    "version.json": "8a3d888a0a0e855e84a9599eef956bd9758100296bfde7b9858c582d2530437c"
+  },
+  "release": "492c2d394ab63ca67328f9ade1f154424ef1111bdcc005e4f093759f8aed9cc3",
+  "entryPoint": {
+    "name": "index.html",
+    "status": 200,
+    "contentType": "text/html"
+  },
+  "assets": [
+    {
+      "name": "flutter_bootstrap.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "main.dart.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "project_store.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "image_export.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/canvaskit.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/canvaskit.wasm",
+      "status": 200,
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "canvaskit/chromium/canvaskit.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/chromium/canvaskit.wasm",
+      "status": 200,
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "assets/fonts/fallback/Roboto-Regular.ttf",
+      "status": 200,
+      "contentType": "font/ttf"
+    },
+    {
+      "name": "assets/fonts/MaterialIcons-Regular.otf",
+      "status": 200,
+      "contentType": "font/otf"
+    },
+    {
+      "name": "assets/FontManifest.json",
+      "status": 200,
+      "contentType": "application/json"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "schema": 1,
+  "generated": "2026-12-04T03:10:21.420Z",
+  "evidence": "supplementary automation",
+  "platform": "darwin",
+  "arch": "arm64",
+  "attempts": [
+    {
+      "candidate": "a",
+      "result": "PASS",
+      "sharedPersistence": "PASS",
+      "workerRegistered": true,
+      "checks": [
+        {
+          "id": "initial-writer",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "before": {
+            "revision": 0,
+            "ownerRecorded": false,
+            "matchesInitialOwner": null
+          },
+          "after": {
+            "revision": 0,
+            "ownerRecorded": true,
+            "matchesInitialOwner": null
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "secondary-read-only",
+          "candidate": "a",
+          "expected": false,
+          "actual": false,
+          "before": {
+            "revision": 0,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 0,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "commit-revision",
+          "candidate": "a",
+          "expected": 1,
+          "actual": 1,
+          "before": {
+            "revision": 0,
+            "ownerRecorded": false,
+            "matchesInitialOwner": null
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "quota-rejected",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "quota-head-preserved",
+          "candidate": "a",
+          "expected": 1,
+          "actual": 1,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "abort-rejected",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "abort-head-preserved",
+          "candidate": "a",
+          "expected": 1,
+          "actual": 1,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "writer-handoff",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "before": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "old lock request settled; secondary acquire resolved"
+        },
+        {
+          "id": "ownership-changed",
+          "candidate": "a",
+          "expected": false,
+          "actual": false,
+          "before": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "handoff-revision-preserved",
+          "candidate": "a",
+          "expected": 1,
+          "actual": 1,
+          "before": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "stale-writer-rejected",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "stale-base-rejected",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "final-revision-preserved",
+          "candidate": "a",
+          "expected": 1,
+          "actual": 1,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "model-preserved",
+          "candidate": "a",
+          "expected": true,
+          "actual": true,
+          "completion": "operation resolved"
+        }
+      ],
+      "offlineReload": true,
+      "diagnostics": {
+        "console": [],
+        "failedRequests": [],
+        "rendererAssetResponses": []
+      }
+    },
+    {
+      "candidate": "b",
+      "result": "PASS",
+      "sharedPersistence": "PASS",
+      "workerRegistered": true,
+      "checks": [
+        {
+          "id": "initial-writer",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "before": {
+            "revision": 0,
+            "ownerRecorded": false,
+            "matchesInitialOwner": null
+          },
+          "after": {
+            "revision": 0,
+            "ownerRecorded": true,
+            "matchesInitialOwner": null
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "secondary-read-only",
+          "candidate": "b",
+          "expected": false,
+          "actual": false,
+          "before": {
+            "revision": 0,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 0,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "commit-revision",
+          "candidate": "b",
+          "expected": 1,
+          "actual": 1,
+          "before": {
+            "revision": 0,
+            "ownerRecorded": false,
+            "matchesInitialOwner": null
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "quota-rejected",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "quota-head-preserved",
+          "candidate": "b",
+          "expected": 1,
+          "actual": 1,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "abort-rejected",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "abort-head-preserved",
+          "candidate": "b",
+          "expected": 1,
+          "actual": 1,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "writer-handoff",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "before": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "old lock request settled; secondary acquire resolved"
+        },
+        {
+          "id": "ownership-changed",
+          "candidate": "b",
+          "expected": false,
+          "actual": false,
+          "before": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "handoff-revision-preserved",
+          "candidate": "b",
+          "expected": 1,
+          "actual": 1,
+          "before": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": true
+          },
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "stale-writer-rejected",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "stale-base-rejected",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "final-revision-preserved",
+          "candidate": "b",
+          "expected": 1,
+          "actual": 1,
+          "after": {
+            "revision": 1,
+            "ownerRecorded": true,
+            "matchesInitialOwner": false
+          },
+          "completion": "operation resolved"
+        },
+        {
+          "id": "model-preserved",
+          "candidate": "b",
+          "expected": true,
+          "actual": true,
+          "completion": "operation resolved"
+        }
+      ],
+      "offlineReload": true,
+      "diagnostics": {
+        "console": [
+          "[.WebGL-0x1240044c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "[.WebGL-0x1240044c800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+          "[.WebGL-0x12400446200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+        ],
+        "failedRequests": [],
+        "rendererAssetResponses": [
+          {
+            "url": "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm",
+            "status": 200
+          },
+          {
+            "url": "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js",
+            "status": 200
+          },
+          {
+            "url": "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm",
+            "status": 200
+          },
+          {
+            "url": "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js",
+            "status": 200
+          }
+        ]
+      }
+    }
+  ],
+  "browser": "156.0.8078.4"
+}

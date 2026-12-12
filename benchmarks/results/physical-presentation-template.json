@@ -1,0 +1,22 @@
+{
+  "schema": "drawbuddy-physical-presentation-v1",
+  "role": "DB-DEV-02",
+  "browser": "Safari",
+  "browserVersion": "26.6.2",
+  "candidate": "A",
+  "release": "2026-12-07-v5-safari-offset",
+  "camera": "",
+  "resolution": [1920, 1080],
+  "nominalFps": 240,
+  "verifiedTimebase": false,
+  "timebaseEvidence": "",
+  "displayHz": 120,
+  "input": "mouse",
+  "position": "",
+  "lighting": "",
+  "actuationDefinition": "First visible physical switch actuation supported by the observed setup",
+  "inkDefinition": "First visible new ink at the corresponding drawing location",
+  "extraUncertaintyMs": 0,
+  "uncertaintyBasis": "",
+  "samples": []
+}

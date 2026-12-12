@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Draw Buddy physical device preflight</title>
+<style>
+body{font:1rem system-ui;max-width:38rem;margin:2rem auto;padding:0 1rem}
+label{display:block;margin:.8rem 0}
+input,select,button{font:inherit;padding:.4rem;max-width:100%;box-sizing:border-box}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f3f6;padding:1rem}
+</style>
+<h1>Physical device preflight</h1>
+<p>Export a local inventory for DB-D19. Feature detection records available APIs. Physical access and functional behavior require separate evidence.</p>
+<form id="inventory">
+  <label>Reference role
+    <select name="role" required>
+      <option value="">Choose your device</option>
+      <option value="DB-DEV-05">Physical iPad · Safari</option>
+      <option value="DB-DEV-06">Physical Android · Chrome</option>
+      <option value="DB-DEV-07">Physical iPhone · Safari</option>
+    </select>
+  </label>
+  <p>Supply known settings only. Omit names, serial numbers, account details and credentials.</p>
+  <label>Manufacturer <input name="manufacturer" maxlength="100"></label>
+  <label>Exact model <input name="model" maxlength="100"></label>
+  <label>OS version and build <input name="osVersion" maxlength="100"></label>
+  <label>Browser version <input name="browserVersion" maxlength="100"></label>
+  <label>Display refresh rate (Hz) <input name="refreshHz" type="number" min="1" max="1000"></label>
+  <label>Input accessories <input name="inputAccessories" maxlength="100" placeholder="Touch, Apple Pencil, or external keyboard"></label>
+  <label id="pencil" hidden>Apple Pencil availability
+    <select name="applePencil">
+      <option>UNVERIFIED</option><option>AVAILABLE</option><option>UNAVAILABLE</option>
+    </select>
+  </label>
+  <button>Collect and download JSON</button>
+</form>
+<pre id="preview" hidden aria-live="polite"></pre>
+<script type="module">
+const form = document.querySelector('#inventory');
+const preview = document.querySelector('#preview');
+const roles = {
+  'DB-DEV-05': ['iPadOS','Safari'],
+  'DB-DEV-06': ['Android','Chrome'],
+  'DB-DEV-07': ['iOS','Safari'],
+};
+form.elements.role.addEventListener('change', () => {
+  document.querySelector('#pencil').hidden = form.elements.role.value !== 'DB-DEV-05';
+});
+function contextAvailable(type) {
+  try { return !!document.createElement('canvas').getContext(type); }
+  catch { return false; }
+}
+function hasApi(object, key) {
+  try { return object[key] != null; }
+  catch { return false; }
+}
+function reportedVersion(ua, browser) {
+  if (browser === 'Chrome' && !/Edg|OPR|SamsungBrowser/.test(ua)) {
+    return /Chrome\/([\d.]+)/.exec(ua)?.[1] ?? null;
+  }
+  if (browser === 'Safari' && /Safari\//.test(ua) && !/Chrome|Chromium|CriOS|FxiOS|EdgiOS/.test(ua)) {
+    return /Version\/([\d.]+)/.exec(ua)?.[1] ?? null;
+  }
+  return null;
+}
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const ownerProvided = Object.fromEntries([...new FormData(form)].filter(([,value]) => value.trim())
+    .map(([key,value]) => [key,value.trim()]));
+  const role = ownerProvided.role;
+  delete ownerProvided.role;
+  if (role !== 'DB-DEV-05') delete ownerProvided.applePencil;
+  if (ownerProvided.refreshHz) ownerProvided.refreshHz = Number(ownerProvided.refreshHz);
+  const [platform,browser] = roles[role];
+  const observed = {
+    userAgent:navigator.userAgent,
+    viewport:[innerWidth,innerHeight], screen:[screen.width,screen.height],
+    devicePixelRatio, maxTouchPoints:navigator.maxTouchPoints ?? null,
+    coarsePointer:matchMedia('(any-pointer: coarse)').matches,
+    finePointer:matchMedia('(any-pointer: fine)').matches,
+    hover:matchMedia('(any-hover: hover)').matches,
+    canvas2d:contextAvailable('2d'), webgl:contextAvailable('webgl'), webgl2:contextAvailable('webgl2'),
+    wasm:hasApi(window,'WebAssembly'), indexedDB:hasApi(window,'indexedDB'),
+    serviceWorker:hasApi(navigator,'serviceWorker'), webLocks:hasApi(navigator,'locks'),
+    secureContext:isSecureContext, storageEstimate:hasApi(navigator.storage ?? {},'estimate'),
+    persistentStorageApi:hasApi(navigator.storage ?? {},'persist'), webgpu:hasApi(navigator,'gpu'),
+  };
+  const browserIdentities = {[browser]:reportedVersion(observed.userAgent,browser)};
+  const missing = Object.entries(observed).filter(([,value]) => value == null || value === '')
+    .map(([key]) => `observed.${key}`);
+  if (!browserIdentities[browser]) missing.push(`browserIdentities.${browser}`);
+  for (const key of ['manufacturer','model','osVersion','browserVersion','refreshHz','inputAccessories']) {
+    if (!ownerProvided[key]) missing.push(`ownerProvided.${key}`);
+  }
+  if (role === 'DB-DEV-05' && ownerProvided.applePencil === 'UNVERIFIED') missing.push('ownerProvided.applePencil');
+  const blockers = ['PHYSICAL_ACCESS_REVIEW_REQUIRED','FUNCTIONAL_VERIFICATION_NOT_RUN'];
+  if (!observed.secureContext) blockers.push('SECURE_CONTEXT_NOT_OBSERVED');
+  const record = {schema:'drawbuddy-device-inventory-v1',decision:'DB-D19',role,platform,
+    collectedAt:new Date().toISOString(),source:'browser-capability-page',
+    physicalAccess:'UNVERIFIED',observed,browserIdentities,ownerProvided,missing:missing.sort(),blockers};
+  const text = JSON.stringify(record,null,2);
+  preview.hidden = false;
+  preview.textContent = text;
+  const url = URL.createObjectURL(new Blob([text],{type:'application/json'}));
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = `drawbuddy-device-${role}.json`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url),30000);
+});
+</script>
+</html>

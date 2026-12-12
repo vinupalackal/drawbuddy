@@ -1,0 +1,30 @@
+{
+  "layout": "borderless calibration-only 512 CSS px",
+  "profile": "safari-offset-v2",
+  "css": {
+    "y": 64,
+    "source": "Flutter drawing RenderBox",
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "deviceCrop": [
+    0,
+    128,
+    1024,
+    1152
+  ],
+  "dpr": 2,
+  "logical": [
+    2048,
+    2048
+  ],
+  "logicalToCss": [
+    0.25,
+    0.25
+  ],
+  "cssToScreenshot": 2,
+  "visualViewportScale": 1,
+  "backingStore": null,
+  "reason": "Flutter engine does not expose the drawing backing store through RenderBox"
+}

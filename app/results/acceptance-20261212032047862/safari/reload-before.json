@@ -1,0 +1,196 @@
+{
+  "inventory": {
+    "viewport": {
+      "width": 1200,
+      "dpr": 2,
+      "height": 848
+    },
+    "controls": [
+      {
+        "height": 25,
+        "x": 997,
+        "y": 835,
+        "role": "status",
+        "width": 405.390625,
+        "rejection": null,
+        "tag": "output",
+        "left": 794.609375,
+        "top": 823,
+        "match": false,
+        "name": "Save your work and reopen Draw Buddy to use offline mode."
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": null,
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload imageDismiss"
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": null,
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload imageDismiss"
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": null,
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image"
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": null,
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image"
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": null,
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image"
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": "alertdialog",
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image"
+      },
+      {
+        "height": 32,
+        "x": 600,
+        "y": 378,
+        "role": null,
+        "width": 232,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 362,
+        "match": false,
+        "name": "JPEG export ready"
+      },
+      {
+        "height": 20,
+        "x": 600,
+        "y": 420,
+        "role": null,
+        "width": 232,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 410,
+        "match": false,
+        "name": "2048 × 2048 pixels"
+      },
+      {
+        "height": 20,
+        "x": 600,
+        "y": 420,
+        "role": null,
+        "width": 232,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 410,
+        "match": false,
+        "name": "2048 × 2048 pixels"
+      },
+      {
+        "height": 32,
+        "x": 520,
+        "y": 470,
+        "role": "button",
+        "width": 67.1875,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 487.08203125,
+        "top": 454,
+        "match": false,
+        "name": "Cancel"
+      },
+      {
+        "height": 32,
+        "x": 639,
+        "y": 470,
+        "role": "button",
+        "width": 153.71875,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 562.2767333984375,
+        "top": 454,
+        "match": false,
+        "name": "Download image"
+      },
+      {
+        "height": 848,
+        "x": 600,
+        "y": 424,
+        "role": null,
+        "width": 1200,
+        "rejection": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "match": false,
+        "name": "Dismiss"
+      }
+    ],
+    "target": null
+  },
+  "row": {
+    "revision": 9,
+    "id": "c934e20c36de2b99f3108dde495aa980",
+    "previous": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"c934e20c36de2b99f3108dde495aa980\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T03:22:03.657Z\\\",\\\"modified\\\":\\\"2026-12-12T03:22:08.506Z\\\",\\\"revision\\\":8,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"a49bb0781beba78889c39d14d86f5481\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"d5e7276dc3305c8a17b6bfe7c8b1498c\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[727159143,992969697],[835765204,1070545455]]}]},{\\\"id\\\":\\\"d60db15922b0762a1e73293aca0b41fd\\\",\\\"name\\\":\\\"Layer 2\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"795088e4482db114e16e21aadd104986\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":true,\\\"points\\\":[[1056271515,999175758],[1143156364,1061236364]]},{\\\"id\\\":\\\"df9f069e17fc521a5e08c602ebb08801\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1056271515,999175758],[1143156364,1061236364]]}]}]}\",\"crc32\":\"53e8a050\"}",
+    "name": "Untitled",
+    "modified": "2026-12-12T03:22:09.147Z",
+    "text": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"c934e20c36de2b99f3108dde495aa980\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T03:22:03.657Z\\\",\\\"modified\\\":\\\"2026-12-12T03:22:09.147Z\\\",\\\"revision\\\":9,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"a49bb0781beba78889c39d14d86f5481\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"d5e7276dc3305c8a17b6bfe7c8b1498c\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[727159143,992969697],[835765204,1070545455]]}]},{\\\"id\\\":\\\"d60db15922b0762a1e73293aca0b41fd\\\",\\\"name\\\":\\\"Layer 2\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"795088e4482db114e16e21aadd104986\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":true,\\\"points\\\":[[1056271515,999175758],[1143156364,1061236364]]},{\\\"id\\\":\\\"df9f069e17fc521a5e08c602ebb08801\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1056271515,999175758],[1143156364,1061236364]]},{\\\"id\\\":\\\"3ea3bea7cb700600ae893363815ce5d0\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1056271515,999175758],[1143156364,1061236364]]}]}]}\",\"crc32\":\"d1641422\"}"
+  },
+  "originalTimeOrigin": 1797045721493,
+  "writer": {
+    "observedAt": 1797045731265,
+    "owner": "ef9e2eeb60e30ba754d3b4e98cf79e468d294cd2b5cb5d8c1a45d1c917316518",
+    "expiresAt": 1797045759148,
+    "active": true
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "calls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    }
+  ],
+  "ready": [
+    {
+      "startTime": 29,
+      "duration": 0
+    }
+  ],
+  "applicationProcessing": "not separately instrumented in the approved release builds",
+  "candidate": "a",
+  "paints": [
+    {
+      "timeOrigin": 1796703032958,
+      "operation": null,
+      "monotonicMs": 238.00000000000003
+    },
+    {
+      "timeOrigin": 1796703032958,
+      "operation": null,
+      "monotonicMs": 318
+    },
+    {
+      "timeOrigin": 1796703032958,
+      "operation": null,
+      "monotonicMs": 388
+    }
+  ],
+  "presentation": "unverified; automated pointer, frame callbacks and render submission are not physical display measurements",
+  "timeOrigin": 1796703032958,
+  "rendererResources": [],
+  "frames": [
+    138,
+    155,
+    204,
+    205,
+    221,
+    238,
+    255,
+    271,
+    317,
+    318,
+    321,
+    338,
+    372,
+    373,
+    388,
+    405
+  ],
+  "started": 138,
+  "submissions": [
+    {
+      "startTime": 238.00000000000003,
+      "duration": 0
+    },
+    {
+      "startTime": 318,
+      "duration": 0
+    },
+    {
+      "startTime": 388,
+      "duration": 0
+    }
+  ],
+  "autosave": [],
+  "inputs": [],
+  "errors": [],
+  "inputClock": [],
+  "geometry": {
+    "layout": "borderless calibration-only 512 CSS px",
+    "profile": "safari-offset-v2",
+    "css": {
+      "y": 64,
+      "x": 0,
+      "width": 512,
+      "height": 512
+    },
+    "deviceCrop": [
+      0,
+      128,
+      1024,
+      1152
+    ],
+    "dpr": 2,
+    "logical": [
+      2048,
+      2048
+    ],
+    "logicalToCss": [
+      0.25,
+      0.25
+    ],
+    "cssToScreenshot": 2,
+    "context": {
+      "willReadFrequently": false,
+      "desynchronized": false,
+      "colorSpace": "srgb"
+    },
+    "backingStore": [
+      1024,
+      1024
+    ],
+    "visualViewportScale": 1
+  },
+  "rendererBufferObservations": [],
+  "correlations": [
+    {
+      "operation": 1,
+      "status": "INVALID_OR_MISSING",
+      "reason": "Incomplete or ambiguous gesture"
+    },
+    {
+      "operation": 2,
+      "status": "INVALID_OR_MISSING",
+      "reason": "Incomplete or ambiguous gesture"
+    },
+    {
+      "operation": 3,
+      "status": "INVALID_OR_MISSING",
+      "reason": "Incomplete or ambiguous gesture"
+    }
+  ],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "rasterBounds": {
+    "y": 64,
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "httpStatus": null,
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-DZdxHpru.js": "858bf3193968b421229dcc56a2b96089912735ac61c29d4d979985ddc4511412",
+      "index.html": "841ec7e3a8f672b90d71eb68f58d28cc04c3f384f50e4b4b6300cfad4ce0ded5"
+    },
+    "shared": {
+      "calibration.js": "ed40c0de989b837e20fb884b04150762e60dbd6155d86e9f7ec0a116c79329cf",
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-07-v5-safari-offset"
+  },
+  "dpr": 2,
+  "viewport": [
+    1200,
+    848
+  ],
+  "diagnostics": [],
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED",
+  "fallbackEvidence": {
+    "profile": "A Canvas 2D",
+    "alternateConfigured": false,
+    "alternateExercised": false,
+    "status": "PRIMARY_OBSERVATION_ONLY",
+    "diagnostics": [],
+    "resources": []
+  }
+}

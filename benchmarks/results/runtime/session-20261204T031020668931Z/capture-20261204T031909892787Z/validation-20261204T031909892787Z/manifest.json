@@ -1,0 +1,23 @@
+{
+  "files": {
+    "builds.json": "fb0289b5261dbcc2d6752fb1578fc65032820ffa2c73a2380aa8d1857a6fb309",
+    "chrome-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "chrome-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "environment.json": "0bb3664caf76f109bb71ef6ee7b89a0119d9fbae931907a1a131824f6c94efe1",
+    "fixtures/manifest.json": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff",
+    "fixtures/reference-erase.json": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+    "http-assets.json": "f4fc2643957b405acf890cb328a5dbd403b45e26d0f49de9c08131b2b8a2f427",
+    "safari-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "safari-a/failure.json": "c586785eba2c9cde752b322cb27eeccd758d9eb394d4aea4c4973d4388c88531",
+    "safari-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "safari-b/failure.json": "3f4d6c26d2cac17aa4b3c80fa9206baaf0bbc0d6ecd07d937cf7d4600f15c5c7",
+    "safari-capture.json": "0fa1ac9075ecd30bea82f64f36b1ddf15333b120addadd977388d6fececb5309",
+    "safari-driver.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "safari-process.json": "03b56cd8abf87a44371ce664970b5937ef89d06ecf71e9249dd8a9768867b488",
+    "server.json": "194f88f9d57c44b159051904de4465201a02d11bf3340a608d5ac0d8af550440",
+    "server.log": "49809be1014b61b4e2612da91e4561ed2da356da8398c40175661fdc1b09ec49",
+    "validation-20261204T031909892787Z/validation.json": "5a9bc6dd85d73a6fc11535517bf48df74d74bb7d5abfc29cf07277741d33873f"
+  },
+  "session": "capture-20261204T031909892787Z",
+  "validation": "5a9bc6dd85d73a6fc11535517bf48df74d74bb7d5abfc29cf07277741d33873f"
+}

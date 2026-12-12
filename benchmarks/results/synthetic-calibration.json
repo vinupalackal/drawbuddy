@@ -1,0 +1,161 @@
+{
+  "kind": "synthetic-only",
+  "reference": "16x16 opaque ink square with protected guide probe",
+  "startingTolerance": {
+    "interiorChannelLevels": 2,
+    "edgePixels": 1,
+    "outsidePixels": 0
+  },
+  "cases": [
+    {
+      "case": "identical",
+      "expected": true,
+      "actual": true,
+      "classificationCorrect": true,
+      "reasons": [],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 0,
+        "maxInteriorDelta": 0
+      }
+    },
+    {
+      "case": "edge-antialias",
+      "expected": true,
+      "actual": true,
+      "classificationCorrect": true,
+      "reasons": [],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 0,
+        "maxInteriorDelta": 0
+      }
+    },
+    {
+      "case": "edge-variation",
+      "expected": true,
+      "actual": true,
+      "classificationCorrect": true,
+      "reasons": [],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 0,
+        "maxInteriorDelta": 0
+      }
+    },
+    {
+      "case": "interior-plus-two",
+      "expected": true,
+      "actual": true,
+      "classificationCorrect": true,
+      "reasons": [],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 0,
+        "maxInteriorDelta": 2
+      }
+    },
+    {
+      "case": "missing-object",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "missing interior"
+      ],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 25,
+        "maxInteriorDelta": 0
+      }
+    },
+    {
+      "case": "additional-object",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "semantic mismatch"
+      ],
+      "deviations": {}
+    },
+    {
+      "case": "incorrect-semantics",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "semantic mismatch"
+      ],
+      "deviations": {}
+    },
+    {
+      "case": "wrong-color",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "interior channel deviation"
+      ],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 0,
+        "maxInteriorDelta": 3
+      }
+    },
+    {
+      "case": "unerased-guide",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "interior channel deviation"
+      ],
+      "deviations": {
+        "outside": 0,
+        "missingInterior": 0,
+        "maxInteriorDelta": 181
+      }
+    },
+    {
+      "case": "wrong-width",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "dimensions"
+      ],
+      "deviations": {}
+    },
+    {
+      "case": "outside-pixel",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "outside edge mask"
+      ],
+      "deviations": {
+        "outside": 1,
+        "missingInterior": 0,
+        "maxInteriorDelta": 0
+      }
+    },
+    {
+      "case": "displaced-stroke",
+      "expected": false,
+      "actual": false,
+      "classificationCorrect": true,
+      "reasons": [
+        "outside edge mask",
+        "missing interior",
+        "interior channel deviation"
+      ],
+      "deviations": {
+        "outside": 7,
+        "missingInterior": 5,
+        "maxInteriorDelta": 181
+      }
+    }
+  ]
+}

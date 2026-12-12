@@ -1,0 +1,1398 @@
+{
+  "session-20261208T034822374247Z": {
+    "safari-a": {
+      "revision": "rp-v1",
+      "original": {
+        "background": {
+          "exact": 665088,
+          "controlExplained": 0,
+          "unexplained": 378720,
+          "beyondTwo": 320,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "FAIL",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "FAIL",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 0,
+          "beyondTwo": 176,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            512.0000758117249,
+            512.0005956635675
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 255.06629834254264,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 2928,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "FAIL"
+      },
+      "normalized": {
+        "background": {
+          "exact": 694769,
+          "controlExplained": 0,
+          "unexplained": 349359,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "FAIL",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "FAIL",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 176,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            512.0001577452945,
+            512.0002839415295
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 262.67955801104915,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 2346,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "FAIL"
+      },
+      "colorQualification": {
+        "status": "COLOR_QUALIFICATION_FAILED",
+        "violations": [
+          4
+        ]
+      },
+      "blankControlQualification": "NOT_COLLECTED",
+      "exactWhite": true,
+      "flatSamples": [
+        {
+          "index": 0,
+          "pixel": [
+            128,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 1,
+          "pixel": [
+            384,
+            170
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 2,
+          "pixel": [
+            640,
+            170
+          ],
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 3,
+          "pixel": [
+            896,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 4,
+          "pixel": [
+            128,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "observed": [
+            3,
+            255,
+            0,
+            255
+          ],
+          "maxChannelDelta": 3,
+          "controlledComposite": false
+        },
+        {
+          "index": 5,
+          "pixel": [
+            384,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 6,
+          "pixel": [
+            640,
+            512
+          ],
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "observed": [
+            37,
+            61,
+            143,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 7,
+          "pixel": [
+            896,
+            512
+          ],
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 8,
+          "pixel": [
+            128,
+            853
+          ],
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 9,
+          "pixel": [
+            384,
+            853
+          ],
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "observed": [
+            24,
+            134,
+            109,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 10,
+          "pixel": [
+            640,
+            853
+          ],
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "observed": [
+            230,
+            152,
+            58,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 11,
+          "pixel": [
+            896,
+            853
+          ],
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": true
+        }
+      ],
+      "independentCssSamples": [],
+      "globalRasterAcceptance": "DEFERRED",
+      "perFixtureAcceptance": "FAIL"
+    },
+    "safari-b": {
+      "revision": "rp-v1",
+      "original": {
+        "background": {
+          "exact": 942080,
+          "controlExplained": 0,
+          "unexplained": 102048,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "FAIL",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "FAIL",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 0,
+          "beyondTwo": 176,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            511.99999999999824,
+            511.9999999999989
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 254.67403314917237,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 4272,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "FAIL"
+      },
+      "normalized": {
+        "background": {
+          "exact": 1044128,
+          "controlExplained": 0,
+          "unexplained": 0,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "PASS",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "PASS",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 176,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            512.0000000000007,
+            512.0000000000003
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 262.07734806629776,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 2172,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "PASS"
+      },
+      "colorQualification": {
+        "status": "COLOR_QUALIFICATION_FAILED",
+        "violations": [
+          4
+        ]
+      },
+      "blankControlQualification": "NOT_COLLECTED",
+      "exactWhite": true,
+      "flatSamples": [
+        {
+          "index": 0,
+          "pixel": [
+            128,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 1,
+          "pixel": [
+            384,
+            170
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 2,
+          "pixel": [
+            640,
+            170
+          ],
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 3,
+          "pixel": [
+            896,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 4,
+          "pixel": [
+            128,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "observed": [
+            3,
+            255,
+            0,
+            255
+          ],
+          "maxChannelDelta": 3,
+          "controlledComposite": false
+        },
+        {
+          "index": 5,
+          "pixel": [
+            384,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 6,
+          "pixel": [
+            640,
+            512
+          ],
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "observed": [
+            37,
+            61,
+            143,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 7,
+          "pixel": [
+            896,
+            512
+          ],
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 8,
+          "pixel": [
+            128,
+            853
+          ],
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 9,
+          "pixel": [
+            384,
+            853
+          ],
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "observed": [
+            24,
+            134,
+            109,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 10,
+          "pixel": [
+            640,
+            853
+          ],
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "observed": [
+            231,
+            153,
+            57,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 11,
+          "pixel": [
+            896,
+            853
+          ],
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            0,
+            127,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": true
+        }
+      ],
+      "independentCssSamples": [],
+      "globalRasterAcceptance": "DEFERRED",
+      "perFixtureAcceptance": "FAIL"
+    }
+  },
+  "session-20261208T034903552095Z": {
+    "safari-a": {
+      "revision": "rp-v1",
+      "original": {
+        "background": {
+          "exact": 665088,
+          "controlExplained": 0,
+          "unexplained": 378720,
+          "beyondTwo": 320,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "FAIL",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "FAIL",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 0,
+          "beyondTwo": 176,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            512.0000758117249,
+            512.0005956635675
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 255.06629834254264,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 2928,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "FAIL"
+      },
+      "normalized": {
+        "background": {
+          "exact": 694769,
+          "controlExplained": 0,
+          "unexplained": 349359,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "FAIL",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "FAIL",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 176,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            512.0001577452945,
+            512.0002839415295
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 262.67955801104915,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 2346,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "FAIL"
+      },
+      "colorQualification": {
+        "status": "COLOR_QUALIFICATION_FAILED",
+        "violations": [
+          4
+        ]
+      },
+      "blankControlQualification": "NOT_COLLECTED",
+      "exactWhite": true,
+      "flatSamples": [
+        {
+          "index": 0,
+          "pixel": [
+            128,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 1,
+          "pixel": [
+            384,
+            170
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 2,
+          "pixel": [
+            640,
+            170
+          ],
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 3,
+          "pixel": [
+            896,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 4,
+          "pixel": [
+            128,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "observed": [
+            3,
+            255,
+            0,
+            255
+          ],
+          "maxChannelDelta": 3,
+          "controlledComposite": false
+        },
+        {
+          "index": 5,
+          "pixel": [
+            384,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 6,
+          "pixel": [
+            640,
+            512
+          ],
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "observed": [
+            37,
+            61,
+            143,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 7,
+          "pixel": [
+            896,
+            512
+          ],
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 8,
+          "pixel": [
+            128,
+            853
+          ],
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 9,
+          "pixel": [
+            384,
+            853
+          ],
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "observed": [
+            24,
+            134,
+            109,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 10,
+          "pixel": [
+            640,
+            853
+          ],
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "observed": [
+            230,
+            152,
+            58,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 11,
+          "pixel": [
+            896,
+            853
+          ],
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": true
+        }
+      ],
+      "independentCssSamples": [],
+      "globalRasterAcceptance": "DEFERRED",
+      "perFixtureAcceptance": "FAIL"
+    },
+    "safari-b": {
+      "revision": "rp-v1",
+      "original": {
+        "background": {
+          "exact": 942080,
+          "controlExplained": 0,
+          "unexplained": 102048,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "FAIL",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "FAIL",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 0,
+          "beyondTwo": 176,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            511.99999999999824,
+            511.9999999999989
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 254.67403314917237,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 4272,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "FAIL"
+      },
+      "normalized": {
+        "background": {
+          "exact": 1044128,
+          "controlExplained": 0,
+          "unexplained": 0,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "strictBackground": "PASS",
+        "control": "UNQUALIFIED",
+        "backgroundPolicy": "PASS",
+        "interior": {
+          "exact": 0,
+          "withinTwo": 176,
+          "beyondTwo": 0,
+          "alphaMismatch": 0
+        },
+        "alphaMismatches": 0,
+        "logicalContent": "PASS",
+        "geometry": {
+          "result": "REVIEW_REQUIRED",
+          "guideRows": [
+            461,
+            563
+          ],
+          "brushCentroid": [
+            512.0000000000007,
+            512.0000000000003
+          ],
+          "strongInkComponents": [
+            264
+          ],
+          "inkCoverage": 262.07734806629776,
+          "missingStrongInk": 0,
+          "additionalStrongInk": 0,
+          "edgeDifferences": 2172,
+          "remaining": "Coverage review required; edge-band membership does not grant acceptance"
+        },
+        "mandatoryContent": "PASS"
+      },
+      "colorQualification": {
+        "status": "COLOR_QUALIFICATION_FAILED",
+        "violations": [
+          4
+        ]
+      },
+      "blankControlQualification": "NOT_COLLECTED",
+      "exactWhite": true,
+      "flatSamples": [
+        {
+          "index": 0,
+          "pixel": [
+            128,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 1,
+          "pixel": [
+            384,
+            170
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 2,
+          "pixel": [
+            640,
+            170
+          ],
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 3,
+          "pixel": [
+            896,
+            170
+          ],
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 4,
+          "pixel": [
+            128,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "observed": [
+            3,
+            255,
+            0,
+            255
+          ],
+          "maxChannelDelta": 3,
+          "controlledComposite": false
+        },
+        {
+          "index": 5,
+          "pixel": [
+            384,
+            512
+          ],
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 6,
+          "pixel": [
+            640,
+            512
+          ],
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "observed": [
+            37,
+            61,
+            143,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 7,
+          "pixel": [
+            896,
+            512
+          ],
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 8,
+          "pixel": [
+            128,
+            853
+          ],
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "maxChannelDelta": 0,
+          "controlledComposite": false
+        },
+        {
+          "index": 9,
+          "pixel": [
+            384,
+            853
+          ],
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "observed": [
+            24,
+            134,
+            109,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 10,
+          "pixel": [
+            640,
+            853
+          ],
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "observed": [
+            231,
+            153,
+            57,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": false
+        },
+        {
+          "index": 11,
+          "pixel": [
+            896,
+            853
+          ],
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "observed": [
+            128,
+            0,
+            127,
+            255
+          ],
+          "maxChannelDelta": 1,
+          "controlledComposite": true
+        }
+      ],
+      "independentCssSamples": [],
+      "globalRasterAcceptance": "DEFERRED",
+      "perFixtureAcceptance": "FAIL"
+    }
+  }
+}

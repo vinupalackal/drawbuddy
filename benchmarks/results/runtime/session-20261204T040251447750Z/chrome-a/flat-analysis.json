@@ -1,0 +1,555 @@
+{
+  "directPathDeltas": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "paths": {
+    "flat-raster.png": {
+      "dimensions": [
+        512,
+        512
+      ],
+      "originalSamples": [
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "index": 0,
+          "maxChannelDelta": 0,
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "pixel": [
+            64,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "index": 1,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "pixel": [
+            192,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "index": 2,
+          "maxChannelDelta": 0,
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "pixel": [
+            320,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "index": 3,
+          "maxChannelDelta": 0,
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "pixel": [
+            448,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "index": 4,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "pixel": [
+            64,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "index": 5,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "pixel": [
+            192,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "index": 6,
+          "maxChannelDelta": 0,
+          "observed": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "pixel": [
+            320,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "index": 7,
+          "maxChannelDelta": 0,
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "pixel": [
+            448,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "index": 8,
+          "maxChannelDelta": 0,
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "pixel": [
+            64,
+            426
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "index": 9,
+          "maxChannelDelta": 0,
+          "observed": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "pixel": [
+            192,
+            426
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "index": 10,
+          "maxChannelDelta": 0,
+          "observed": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "pixel": [
+            320,
+            426
+          ]
+        },
+        {
+          "controlledComposite": true,
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "index": 11,
+          "maxChannelDelta": 0,
+          "observed": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "pixel": [
+            448,
+            426
+          ]
+        }
+      ],
+      "sha256": "100e519bc1ae3e0d8b3c0d19cfb2587e1a256b00b27f2f1db48735caa563c4c1",
+      "sourceColorChunks": {}
+    },
+    "flat-surface.png": {
+      "dimensions": [
+        512,
+        512
+      ],
+      "originalSamples": [
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "index": 0,
+          "maxChannelDelta": 0,
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "pixel": [
+            64,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "index": 1,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "pixel": [
+            192,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "index": 2,
+          "maxChannelDelta": 0,
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "pixel": [
+            320,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "index": 3,
+          "maxChannelDelta": 0,
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "pixel": [
+            448,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "index": 4,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "pixel": [
+            64,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "index": 5,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "pixel": [
+            192,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "index": 6,
+          "maxChannelDelta": 0,
+          "observed": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "pixel": [
+            320,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "index": 7,
+          "maxChannelDelta": 0,
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "pixel": [
+            448,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "index": 8,
+          "maxChannelDelta": 0,
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "pixel": [
+            64,
+            426
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "index": 9,
+          "maxChannelDelta": 0,
+          "observed": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "pixel": [
+            192,
+            426
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "index": 10,
+          "maxChannelDelta": 0,
+          "observed": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "pixel": [
+            320,
+            426
+          ]
+        },
+        {
+          "controlledComposite": true,
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "index": 11,
+          "maxChannelDelta": 0,
+          "observed": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "pixel": [
+            448,
+            426
+          ]
+        }
+      ],
+      "sha256": "2eea3bcde35e418e692804f394eb4cf4d7bc4e84db1fc6027b218f718ff639e6",
+      "sourceColorChunks": {}
+    }
+  },
+  "readback": {
+    "alpha": "canvas bitmap before CSS compositing",
+    "colorSpace": "srgb",
+    "dimensions": [
+      512,
+      512
+    ],
+    "mechanism": "visible HTMLCanvasElement.toDataURL PNG",
+    "pixelFormat": "rgba-unorm8",
+    "status": "CAPTURED"
+  },
+  "status": "DIAGNOSTIC_ONLY",
+  "targetVersion": "flat-v1"
+}

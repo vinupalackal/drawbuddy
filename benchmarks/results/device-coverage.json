@@ -1,0 +1,361 @@
+{
+  "schema": 1,
+  "pairs": [
+    {
+      "id": "DB-DEV-01",
+      "device": "Mac mini M4 Pro",
+      "browser": "Chrome",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-01",
+      "device": "Mac mini M4 Pro",
+      "browser": "Safari",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-02",
+      "device": "MacBook Pro",
+      "browser": "Chrome",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "OWNER_CAPTURE_VERIFIED",
+      "status": "PREREQUISITE_CAPTURE_ONLY",
+      "reason": "Actual owner-executed Chrome/Safari evidence; comparative workloads pending.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "evidence": "runtime/session-20261204T033901637462Z/",
+      "browserIdentityEvidence": "HISTORICAL_OWNER_CAPTURE",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "HISTORICAL_PRIMARY_ONLY",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-02",
+      "device": "MacBook Pro",
+      "browser": "Safari",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "OWNER_CAPTURE_VERIFIED",
+      "status": "PREREQUISITE_CAPTURE_ONLY",
+      "reason": "Actual owner-executed Chrome/Safari evidence; comparative workloads pending.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "evidence": "runtime/session-20261204T033901637462Z/",
+      "browserIdentityEvidence": "HISTORICAL_OWNER_CAPTURE",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "HISTORICAL_PRIMARY_ONLY",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-03",
+      "device": "Ubuntu PC",
+      "browser": "Chrome",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-03",
+      "device": "Ubuntu PC",
+      "browser": "Firefox",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-04",
+      "device": "Windows PC",
+      "browser": "Chrome",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-04",
+      "device": "Windows PC",
+      "browser": "Edge",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-05",
+      "device": "Physical iPad",
+      "browser": "Safari",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-06",
+      "device": "Physical Android device",
+      "browser": "Chrome",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    },
+    {
+      "id": "DB-DEV-07",
+      "device": "Physical iPhone",
+      "browser": "Safari",
+      "candidates": [
+        "A",
+        "B1"
+      ],
+      "access": "UNVERIFIED",
+      "status": "PENDING_RUNTIME_VERIFICATION",
+      "reason": "Owner indicated availability. Physical access and browser environment remain unverified.",
+      "measuredRepetitions": {
+        "A": 0,
+        "B1": 0
+      },
+      "browserIdentityEvidence": "UNVERIFIED",
+      "runtimeCapabilityPreflight": "NOT_COLLECTED",
+      "rendererEvidence": "UNVERIFIED",
+      "calibrationReadiness": "PENDING",
+      "comparativeCompletion": "NOT_RUN"
+    }
+  ],
+  "localInventory": {
+    "manufacturer": "Apple",
+    "model": "MacBook Pro Mac17,2",
+    "cpu": "Apple M5 (arm64, 10 cores)",
+    "gpu": "Apple M5 (10 cores)",
+    "memoryGiB": 32,
+    "os": "macOS 26.6.2 (25G83)",
+    "browser": {
+      "Safari": "26.6.2",
+      "Chrome": "158.0.8127.108"
+    },
+    "displayResolution": "3024 × 1964 pixels in historical owner capture",
+    "devicePixelRatio": {
+      "Chrome": 1,
+      "Safari": 2
+    },
+    "refreshHz": 120,
+    "inputAccessories": null,
+    "powerMode": null,
+    "thermalConditions": null,
+    "calibratedInstrumentation": null
+  },
+  "unverifiedFieldsMeaning": "Owner-indicated availability is recorded independently of runtime access. Historical MacBook Pro prerequisite evidence does not count as comparative execution.",
+  "decision": "DB-D19",
+  "availabilitySource": "Product owner, Draw Buddy — Record Reference Device Availability",
+  "requiredHostEvidence": [
+    "Manufacturer and exact hardware model, CPU, GPU and installed RAM",
+    "OS version and build",
+    "Installed version and identity of each approved browser",
+    "Display resolution and refresh rate, DPR and viewport for each browser",
+    "Actual input devices and accessories used, plus assistive technology where applicable",
+    "Power and thermal conditions and calibrated instrumentation"
+  ],
+  "hosts": {
+    "DB-DEV-01": {
+      "device": "Mac mini M4 Pro",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Chrome",
+        "Safari"
+      ],
+      "inputEvidenceRequired": "Mouse and keyboard",
+      "evidenceDisposition": "Verify physical access and collect all required host evidence before execution.",
+      "physicalAccessEvidence": "UNVERIFIED",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    },
+    "DB-DEV-02": {
+      "device": "MacBook Pro",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Chrome",
+        "Safari"
+      ],
+      "inputEvidenceRequired": "Trackpad, mouse and keyboard",
+      "evidenceDisposition": "Historical owner browser capture recorded. Confirm run-specific environment, input accessories, thermal state and measurement instrumentation.",
+      "physicalAccessEvidence": "HISTORICAL_OWNER_CAPTURE",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    },
+    "DB-DEV-03": {
+      "device": "Ubuntu PC",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Chrome",
+        "Firefox"
+      ],
+      "inputEvidenceRequired": "Mouse and keyboard",
+      "evidenceDisposition": "Verify physical access and collect all required host evidence before execution.",
+      "physicalAccessEvidence": "UNVERIFIED",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    },
+    "DB-DEV-04": {
+      "device": "Windows PC",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Chrome",
+        "Edge"
+      ],
+      "inputEvidenceRequired": "Mouse and keyboard",
+      "evidenceDisposition": "Verify physical access and collect all required host evidence before execution.",
+      "physicalAccessEvidence": "UNVERIFIED",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    },
+    "DB-DEV-05": {
+      "device": "Physical iPad",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Safari"
+      ],
+      "inputEvidenceRequired": "Touch, with Apple Pencil conditional",
+      "evidenceDisposition": "Verify physical access and collect all required host evidence before execution.",
+      "applePencilAvailability": "UNVERIFIED",
+      "physicalAccessEvidence": "UNVERIFIED",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    },
+    "DB-DEV-06": {
+      "device": "Physical Android device",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Chrome"
+      ],
+      "inputEvidenceRequired": "Touch",
+      "evidenceDisposition": "Verify physical access and collect all required host evidence before execution.",
+      "physicalAccessEvidence": "UNVERIFIED",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    },
+    "DB-DEV-07": {
+      "device": "Physical iPhone",
+      "ownerIndicatedAvailability": "AVAILABLE",
+      "approvedBrowsers": [
+        "Safari"
+      ],
+      "inputEvidenceRequired": "Touch",
+      "evidenceDisposition": "Verify physical access and collect all required host evidence before execution.",
+      "physicalAccessEvidence": "UNVERIFIED",
+      "portableHardwareInventory": "NOT_COLLECTED"
+    }
+  },
+  "portablePreflight": {
+    "schema": "drawbuddy-device-inventory-v1",
+    "artifactRoot": "device-inventory/<role>/<sha256>.json",
+    "status": "READY_FOR_OWNER_COLLECTION",
+    "protocol": "v1"
+  }
+}

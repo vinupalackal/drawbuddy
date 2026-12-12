@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-12T16:44:22.208Z",
+  "options": {
+    "platform": "ios",
+    "device": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+    "preflight": false,
+    "batch": true,
+    "selected": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N11",
+      "N12",
+      "N13",
+      "N14",
+      "N15",
+      "N16",
+      "N17",
+      "N18",
+      "N19",
+      "N20",
+      "N21",
+      "N22",
+      "N23",
+      "N24",
+      "N25",
+      "N26"
+    ]
+  },
+  "environment": {
+    "ios": {
+      "flutter": {
+        "code": 255,
+        "stdout": "",
+        "stderr": "\nUnhandled exception:\nFileSystemException: Failed to set file modification time, path = '/Users/vinupalackal/.dart-tool/dart-flutter-telemetry-session.json' (OS Error: Operation not permitted, errno = 1)\n#0      _File.setLastModifiedSync (dart:io/file_impl.dart:553:7)\n#1      ForwardingFile.setLastModifiedSync (package:file/src/forwarding/forwarding_file.dart:64:55)\n#2      UserProperty.getSessionId (package:unified_analytics/src/user_property.dart:74:19)\n#3      UserProperty._toMap (package:unified_analytics/src/user_property.dart:153:19)\n#4      UserProperty.preparePayload (package:unified_analytics/src/user_property.dart:90:27)\n#5      generateRequestBody (package:unified_analytics/src/utils.dart:108:35)\n#6      AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:633:18)\n#7      _handleToolErrorImpl (package:flutter_tools/runner.dart:249:23)\n#8      _handleToolError (package:flutter_tools/runner.dart:173:40)\n#9      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:120:18)\n<asynchronous suspension>\n#10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)\n<asynchronous suspension>\n#11     main (package:flutter_tools/executable.dart:103:3)\n<asynchronous suspension>\n",
+        "timedOut": false
+      },
+      "xcode": {
+        "code": 0,
+        "stdout": "Xcode 27.2\nBuild version 27B52\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "simulator": {
+        "code": 1,
+        "stdout": "",
+        "stderr": "2026-12-12 11:44:22.536 simctl[25993:48054967] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.\n2026-12-12 11:44:22.635 simctl[25993:48054967] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1f02c2080> { count = 1, transaction: 0, voucher = 0x0, contents =\n\t\"XPCErrorDescription\" => <string: 0x1f02c21c0> { string cache = 0x0, length = 18, contents = \"Connection invalid\" }\n}>\n2026-12-12 11:44:22.636 simctl[25993:48054968] Error opening log file (/Users/vinupalackal/Library/Logs/CoreSimulator/CoreSimulator.com.apple.CoreSimulator.simctl.log): Operation not permitted\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.\n[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 \"Software caused connection abort\" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=410 \"The service used to manage runtime disk images (simdiskimaged) crashed or is not responding\" UserInfo={NSLocalizedDescription=The service used to manage runtime disk images (simdiskimaged) crashed or is not responding}\n[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({\n    request = \"notification_subscription\";\n    \"set_path\" = \"/Users/vinupalackal/Library/Developer/CoreSimulator/Devices\";\n}) because we are not connected to CoreSimulatorService.\n2026-12-12 11:44:22.636 simctl[25993:48054963] Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}\nUnable to locate device set: Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedFailureReason=Failed to subscribe to notifications from CoreSimulatorService., NSLocalizedDescription=Failed to initialize simulator device set., NSUnderlyingError=0xb94ed0810 {Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}}}\n",
+        "timedOut": false
+      }
+    }
+  },
+  "results": [
+    {
+      "platform": "ios",
+      "id": "N01",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N02",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N03",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N04",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N05",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N06",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N07",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "PARTIAL",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N08",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N09",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "PARTIAL",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N10",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N11",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "PARTIAL",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N12",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N13",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N14",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N15",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "PARTIAL",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N16",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "PARTIAL",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N17",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N18",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N19",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N20",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N21",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N22",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "implementation": "UNIMPLEMENTED",
+      "attempted": false,
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "No executable acceptance driver for this platform and scenario."
+    },
+    {
+      "platform": "ios",
+      "id": "N23",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "implementation": "UNIMPLEMENTED",
+      "attempted": false,
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "No executable acceptance driver for this platform and scenario."
+    },
+    {
+      "platform": "ios",
+      "id": "N24",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "implementation": "UNIMPLEMENTED",
+      "attempted": false,
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "No executable acceptance driver for this platform and scenario."
+    },
+    {
+      "platform": "ios",
+      "id": "N25",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N26",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "implementation": "IMPLEMENTED",
+      "attempted": false,
+      "reason": "Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    }
+  ],
+  "sourceSha256": "1655b006017e9b0bd8e73c05a53d4d565a2cd1d8b38e126d6c084043de289e5d",
+  "summary": {
+    "canonical": 26,
+    "selected": 26,
+    "attempted": 0,
+    "verdicts": {
+      "PASS": 0,
+      "FAIL": 0,
+      "BLOCKED_UNSUPPORTED": 3,
+      "BLOCKED_ENVIRONMENT": 23,
+      "BLOCKED_UNAVAILABLE": 0,
+      "NOT_RUN": 0
+    }
+  },
+  "exitCode": 1
+}

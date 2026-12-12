@@ -1,0 +1,42 @@
+{
+  "revision": 1,
+  "dpr": 2,
+  "document": {
+    "height": 2048,
+    "schema": 1,
+    "width": 2048,
+    "strokes": []
+  },
+  "timeOrigin": 1796703033379,
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+  "css": {
+    "y": 64,
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "visualViewportScale": 1,
+  "cssBackground": "linear-gradient(rgb(255, 255, 255) 45%, rgb(217, 222, 240) 45%, rgb(217, 222, 240) 55%, rgb(255, 255, 255) 55%)",
+  "viewport": [
+    1200,
+    848
+  ],
+  "deviceCrop": [
+    0,
+    128,
+    1024,
+    1152
+  ],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "source": "independent-empty-project",
+  "projectId": "capture-1119d9c5-cc9a-4449-9ec6-bb22fdf75a2a-blank",
+  "viewportSha256": "84b343f9f2580eb3d8455d0ab3faae7133233a9a84f19576a9d9d24fd4580cdc"
+}

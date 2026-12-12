@@ -1,0 +1,51 @@
+{
+  "cells": {
+    "chrome-a": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "chrome-b": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "safari-a": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    },
+    "safari-b": {
+      "issues": [],
+      "missing": [
+        "capture.json",
+        "runtime.json",
+        "raster.png",
+        "renderer-evidence.txt"
+      ],
+      "status": "INCOMPLETE"
+    }
+  },
+  "pairs": {},
+  "sessionMetadata": {
+    "builds.json": "18fc76a6f7024b06bcfb8e5f5873ccc40c6b9039761b9f0e220c50975ab00557",
+    "environment.json": "5355b9b9c59649d89444e8b102cfb8f97d9599393ff325f5a27db97524174364",
+    "fixtures/manifest.json": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff"
+  },
+  "stage": "runtime prerequisites"
+}

@@ -1,0 +1,11 @@
+{
+  "cropPixels": [
+    24,
+    264,
+    1211,
+    1451
+  ],
+  "original": "viewport.png",
+  "resampled": false,
+  "sha256": "b181808b69cdbf62a26b2b0969bd6bdf2d10338daf488bf0e438179d3872c2af"
+}

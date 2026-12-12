@@ -1,0 +1,60 @@
+# Native acceptance
+
+23 BLOCKED_ENVIRONMENT · 3 BLOCKED_UNSUPPORTED
+
+Canonical: 26 · Selected: 26 · Attempted: 0
+- ios N01 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N02 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N03 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N04 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N05 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N06 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N07 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: PARTIAL. Attempted: no.
+- ios N08 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N09 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: PARTIAL. Attempted: no.
+- ios N10 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N11 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: PARTIAL. Attempted: no.
+- ios N12 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N13 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N14 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N15 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: PARTIAL. Attempted: no.
+- ios N16 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: PARTIAL. Attempted: no.
+- ios N17 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N18 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N19 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N20 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N21 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N22 BLOCKED_UNSUPPORTED — No executable acceptance driver for this platform and scenario.
+  - Implementation: UNIMPLEMENTED. Attempted: no.
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N23 BLOCKED_UNSUPPORTED — No executable acceptance driver for this platform and scenario.
+  - Implementation: UNIMPLEMENTED. Attempted: no.
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N24 BLOCKED_UNSUPPORTED — No executable acceptance driver for this platform and scenario.
+  - Implementation: UNIMPLEMENTED. Attempted: no.
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N25 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.
+- ios N26 BLOCKED_ENVIRONMENT — Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator.
+  - Implementation: IMPLEMENTED. Attempted: no.

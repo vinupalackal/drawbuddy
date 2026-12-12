@@ -1,0 +1,29 @@
+{
+  "fixtureManifestSha256": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff",
+  "observed": {
+    "architecture": "arm64",
+    "hardwareModel": {
+      "status": 0,
+      "stderr": "",
+      "stdout": "Mac17,2\n"
+    },
+    "os": {
+      "status": 0,
+      "stderr": "",
+      "stdout": "ProductName:\t\tmacOS\nProductVersion:\t\t26.6.2\nBuildVersion:\t\t25G83\n"
+    },
+    "powerSource": {
+      "status": 0,
+      "stderr": "",
+      "stdout": "Now drawing from 'AC Power'\n -InternalBattery-0 (id=22872163)\t95%; charging; 0:21 remaining present: true\n"
+    }
+  },
+  "priorEnvironment": "See parent environment.json; historical host metadata is not a new observation",
+  "protocol": "v1",
+  "runnerConfiguration": {
+    "host": "127.0.0.1",
+    "network": "unshaped loopback",
+    "port": 8765
+  },
+  "sourceSession": "session-20261204T031020668931Z"
+}

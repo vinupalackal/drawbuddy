@@ -1,0 +1,824 @@
+{
+  "candidate": "b",
+  "calls": [
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[671]:0x2e364\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10440]:0x49639e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "stack": "Error\n    at proto.<computed> [as drawElements] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at ac (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:158:174)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1351]:0x7523f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10092]:0x478573\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[5084]:0x2e928b\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c1419\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8312]:0x406869\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "stack": "Error\n    at proto.<computed> [as drawArrays] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at hc (http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js:157:263)\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[600]:0x2ab73\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[10089]:0x477e35\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[2345]:0xfe61e\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3683]:0x1c13ae\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[8107]:0x3f1f01\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3694]:0x1c69bb\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[3157]:0x17a56f\n    at http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm:wasm-function[1464]:0x83287",
+      "drawingBuffer": [
+        1200,
+        900
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "type": "pointerdown",
+      "eventMs": 241.5,
+      "receiptMs": 241.79999995231628,
+      "timeOrigin": 1796356974370.2,
+      "pointerType": "mouse",
+      "candidate": "b",
+      "operation": 1,
+      "id": 1
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 241.60000014305115,
+      "receiptMs": 242.20000004768372,
+      "timeOrigin": 1796356974370.2,
+      "pointerType": "mouse",
+      "candidate": "b",
+      "operation": 1,
+      "id": 2
+    },
+    {
+      "type": "pointerdown",
+      "eventMs": 298.40000009536743,
+      "receiptMs": 298.5,
+      "timeOrigin": 1796356974370.2,
+      "pointerType": "mouse",
+      "candidate": "b",
+      "operation": 2,
+      "id": 3
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 298.40000009536743,
+      "receiptMs": 298.7000000476837,
+      "timeOrigin": 1796356974370.2,
+      "pointerType": "mouse",
+      "candidate": "b",
+      "operation": 2,
+      "id": 4
+    },
+    {
+      "type": "pointerdown",
+      "eventMs": 351.40000009536743,
+      "receiptMs": 351.60000014305115,
+      "timeOrigin": 1796356974370.2,
+      "pointerType": "mouse",
+      "candidate": "b",
+      "operation": 3,
+      "id": 5
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 351.40000009536743,
+      "receiptMs": 351.7999999523163,
+      "timeOrigin": 1796356974370.2,
+      "pointerType": "mouse",
+      "candidate": "b",
+      "operation": 3,
+      "id": 6
+    }
+  ],
+  "frames": [
+    171.3,
+    179.6,
+    187.9,
+    196.2,
+    204.5,
+    212.2,
+    221.3,
+    229.6,
+    237.9,
+    245.8,
+    254.6,
+    262.9,
+    271.3,
+    279.5,
+    287.9,
+    296.2,
+    304.5,
+    312.9,
+    321,
+    329.5,
+    337.9,
+    346.2,
+    354.5,
+    362.8,
+    371.2,
+    379.5,
+    387.8,
+    396.2
+  ],
+  "errors": [],
+  "started": 163.60000014305115,
+  "timeOrigin": 1796356974370.2,
+  "paints": [
+    {
+      "operation": null,
+      "monotonicMs": 197.29999995231628,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": null,
+      "monotonicMs": 238.70000004768372,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": 1,
+      "monotonicMs": 246.40000009536743,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": 1,
+      "monotonicMs": 255.29999995231628,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": 2,
+      "monotonicMs": 305.10000014305115,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": 2,
+      "monotonicMs": 313.60000014305115,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": 3,
+      "monotonicMs": 355.2000000476837,
+      "timeOrigin": 1796356974370.2
+    },
+    {
+      "operation": 3,
+      "monotonicMs": 363.60000014305115,
+      "timeOrigin": 1796356974370.2
+    }
+  ],
+  "operation": null,
+  "ready": [
+    {
+      "startTime": 81.60000014305115,
+      "duration": 0
+    }
+  ],
+  "submissions": [
+    {
+      "startTime": 238.70000004768372,
+      "duration": 0
+    },
+    {
+      "startTime": 246.40000009536743,
+      "duration": 0
+    },
+    {
+      "startTime": 255.29999995231628,
+      "duration": 0
+    },
+    {
+      "startTime": 305.10000014305115,
+      "duration": 0
+    },
+    {
+      "startTime": 313.5,
+      "duration": 0
+    },
+    {
+      "startTime": 355.10000014305115,
+      "duration": 0
+    },
+    {
+      "startTime": 363.60000014305115,
+      "duration": 0
+    }
+  ],
+  "autosave": [
+    {
+      "startTime": 242.40000009536743,
+      "duration": 5.200000047683716
+    },
+    {
+      "startTime": 298.7000000476837,
+      "duration": 7.599999904632568
+    },
+    {
+      "startTime": 351.90000009536743,
+      "duration": 4.3999998569488525
+    }
+  ],
+  "rendererResources": [
+    "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js",
+    "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm"
+  ],
+  "applicationProcessing": "not separately instrumented in the approved release builds",
+  "presentation": "unverified; automated pointer, frame callbacks and render submission are not physical display measurements",
+  "inputClock": [
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK"
+  ],
+  "geometry": {
+    "layout": "borderless calibration-only 512 CSS px at origin",
+    "css": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "source": "Flutter drawing RenderBox"
+    },
+    "deviceCrop": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "dpr": 1,
+    "logical": [
+      2048,
+      2048
+    ],
+    "logicalToCss": [
+      0.25,
+      0.25
+    ],
+    "cssToScreenshot": 1,
+    "backingStore": null,
+    "reason": "Flutter engine does not expose the drawing backing store through RenderBox",
+    "visualViewportScale": 1
+  },
+  "rendererBufferObservations": [
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawElements",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    },
+    {
+      "api": "WebGL2RenderingContext.drawArrays",
+      "drawingBuffer": [
+        1200,
+        900
+      ],
+      "scope": "observed WebGL context; surface association unverified"
+    }
+  ],
+  "correlations": [
+    {
+      "operation": 1,
+      "status": "OBSERVED",
+      "inputId": 2,
+      "receiptMs": 242.20000004768372,
+      "submissionMs": 246.40000009536743,
+      "timeOrigin": 1796356974370.2,
+      "receiptToSubmissionMs": 4.200000047683716,
+      "boundary": "First application paint hook after release in isolated operation window"
+    },
+    {
+      "operation": 2,
+      "status": "OBSERVED",
+      "inputId": 4,
+      "receiptMs": 298.7000000476837,
+      "submissionMs": 305.10000014305115,
+      "timeOrigin": 1796356974370.2,
+      "receiptToSubmissionMs": 6.400000095367432,
+      "boundary": "First application paint hook after release in isolated operation window"
+    },
+    {
+      "operation": 3,
+      "status": "OBSERVED",
+      "inputId": 6,
+      "receiptMs": 351.7999999523163,
+      "submissionMs": 355.2000000476837,
+      "timeOrigin": 1796356974370.2,
+      "receiptToSubmissionMs": 3.4000000953674316,
+      "boundary": "First application paint hook after release in isolated operation window"
+    }
+  ],
+  "identity": {
+    "name": "chrome",
+    "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "version": "158.0.8127.108",
+    "engine": "Blink",
+    "isolation": "Playwright browser context",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "rasterBounds": {
+    "x": 0,
+    "y": 0,
+    "width": 512,
+    "height": 512,
+    "source": "Flutter drawing RenderBox"
+  },
+  "httpStatus": 200,
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      ".last_build_id": "f6a8ef61f96671c06785e0748fdb42b4609548f5cdae1a16af81f4a12f89efa0",
+      "assets/AssetManifest.bin": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842",
+      "assets/AssetManifest.bin.json": "937f7ce783516c54a2bd2007cf32b7dd921c477ddac5ffe8112c6131e43d80a3",
+      "assets/FontManifest.json": "fc9ee87dd76174c0937f58e64b881d8a2c46968a386f9f9be60bc18b8a0bb0c6",
+      "assets/NOTICES": "b277163068f14258fc28230f2f4dd7d0e6ab695f99859da4d91aa7341dd03164",
+      "assets/fonts/MaterialIcons-Regular.otf": "d9bad7f2677571a9c5586bb96a9fd3769a1c7742771f0165f3f9d088df89c1e1",
+      "assets/fonts/fallback/Roboto-Regular.ttf": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+      "assets/shaders/ink_sparkle.frag": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "assets/shaders/stretch_effect.frag": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "canvaskit/canvaskit.js": "bb559f6080c7d312ac2a912b4abec9f68ff3d3022d4a603c7796b9b31460642b",
+      "canvaskit/canvaskit.js.symbols": "384f80b392972c83fd4f262527e3d06215a297d33ed59732c726721e9d9311bd",
+      "canvaskit/canvaskit.wasm": "fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3",
+      "canvaskit/chromium/canvaskit.js": "6018b12bd8ed37e6952eee72d59c1cf7ad707ccdb74a0a45190010f77edd9068",
+      "canvaskit/chromium/canvaskit.js.symbols": "31c86fac6042dd8b756150832c1d15495d0d07742e2718f75dbdde5a5a91455e",
+      "canvaskit/chromium/canvaskit.wasm": "ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf",
+      "canvaskit/skwasm.js": "71d7d3e34bf71b52bdba3b588b103bba8148ba28de5754083e01b3398e7a6e1c",
+      "canvaskit/skwasm.js.symbols": "9137f1a3ae744dea575043abfc6e063a047e910e6dab1ee53e496c975d1c033e",
+      "canvaskit/skwasm.wasm": "e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1",
+      "canvaskit/skwasm_heavy.js": "cec554b46ddcf4c0e63d799e0556d546f42d2c3f69316fb4f67ed776f6104558",
+      "canvaskit/skwasm_heavy.js.symbols": "b6b79ed497e11d4cd13cc46724f9e289eacc744d2d185e31c72d595cdf62772b",
+      "canvaskit/skwasm_heavy.wasm": "565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635",
+      "canvaskit/webparagraph/canvaskit.js": "3110e3e4d9b7b5657d336f253aaca8acca5777cde9319fb69ac302d6ff5a8b23",
+      "canvaskit/webparagraph/canvaskit.js.symbols": "44d6c47919106235cf32252252490cdf798d907ee874ba343ab53dc94bc2a9dc",
+      "canvaskit/webparagraph/canvaskit.wasm": "0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254",
+      "canvaskit/wimp.js": "8fd8a47480c6eb0a374d159912d0b3fb15661b41f5c113ecdd39c2f01f2bee46",
+      "canvaskit/wimp.js.symbols": "b4907ebd33131302a8cd99f7c55f52357bdfde04f421b605a616ba8764ae1de4",
+      "canvaskit/wimp.wasm": "e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c",
+      "flutter.js": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe",
+      "flutter_bootstrap.js": "d2931a380a35621e5945ad7ad2fbf5469de3d7e29b449e2c27938f1a88182377",
+      "flutter_service_worker.js": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+      "index.html": "b4526a8c7070437a5c8fecc688b4f4dc5e28c62d46bba016d6bde58ec8884113",
+      "main.dart.js": "a4d20f87ff55d25ffb54ed21a190daa5d7fe9f58de44da1ae93bef41390861e4",
+      "version.json": "ef207bfaf1a419dffccf3aab821c4f2276bb23b64735fa3c4eb20b8240e53b98"
+    },
+    "shared": {
+      "calibration.js": "888b6fe975c3ff5af3443b41598ffd6f2c602796989c1a88287a950b858cd149",
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-04-v4-calibration"
+  },
+  "dpr": 1,
+  "viewport": [
+    1200,
+    900
+  ],
+  "diagnostics": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "renderer": "CanvasKit-linked WebGL draw observed",
+  "fallback": "UNVERIFIED",
+  "fallbackEvidence": {
+    "profile": "B1 JavaScript CanvasKit",
+    "alternateConfigured": false,
+    "alternateExercised": false,
+    "status": "PRIMARY_OBSERVATION_ONLY",
+    "diagnostics": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      }
+    ],
+    "resources": [
+      "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js",
+      "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm"
+    ]
+  }
+}

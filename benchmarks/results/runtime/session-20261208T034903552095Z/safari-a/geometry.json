@@ -1,0 +1,36 @@
+{
+  "layout": "borderless calibration-only 512 CSS px",
+  "profile": "safari-offset-v2",
+  "css": {
+    "y": 64,
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "deviceCrop": [
+    0,
+    128,
+    1024,
+    1152
+  ],
+  "dpr": 2,
+  "logical": [
+    2048,
+    2048
+  ],
+  "logicalToCss": [
+    0.25,
+    0.25
+  ],
+  "cssToScreenshot": 2,
+  "context": {
+    "willReadFrequently": false,
+    "desynchronized": false,
+    "colorSpace": "srgb"
+  },
+  "backingStore": [
+    1024,
+    1024
+  ],
+  "visualViewportScale": 1
+}

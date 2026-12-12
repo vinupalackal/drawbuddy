@@ -1,0 +1,173 @@
+{
+  "calls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    }
+  ],
+  "ready": [
+    {
+      "startTime": 25,
+      "duration": 0
+    }
+  ],
+  "applicationProcessing": "not separately instrumented in the approved release builds",
+  "candidate": "a",
+  "presentation": "unverified; automated pointer, frame callbacks and render submission are not physical display measurements",
+  "rendererResources": [],
+  "frames": [
+    140,
+    149,
+    203,
+    204,
+    218,
+    232,
+    249,
+    275,
+    281,
+    300
+  ],
+  "started": 139,
+  "submissions": [
+    {
+      "startTime": 232,
+      "duration": 0
+    },
+    {
+      "startTime": 249,
+      "duration": 0
+    },
+    {
+      "startTime": 275,
+      "duration": 0
+    }
+  ],
+  "autosave": [
+    {
+      "startTime": 221,
+      "duration": 2
+    },
+    {
+      "startTime": 234,
+      "duration": 2.0000000000000284
+    },
+    {
+      "startTime": 253,
+      "duration": 4
+    }
+  ],
+  "inputs": [
+    {
+      "type": "pointerdown",
+      "eventMs": 816442538870,
+      "receiptMs": 220
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 816442538872,
+      "receiptMs": 220
+    },
+    {
+      "type": "pointerdown",
+      "eventMs": 816442538885,
+      "receiptMs": 233
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 816442538886,
+      "receiptMs": 234
+    },
+    {
+      "type": "pointerdown",
+      "eventMs": 816442538901,
+      "receiptMs": 252
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 816442538905,
+      "receiptMs": 253
+    }
+  ],
+  "errors": [],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "rasterBounds": {
+    "y": 174.875,
+    "x": 9,
+    "width": 593.59375,
+    "height": 593.59375
+  },
+  "httpStatus": null,
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-VvbIyPaI.js": "ce60592434db2c4d2999767decdefd42fdbd5876fa2431afa4ca2758b06e98d5",
+      "index.html": "a128f644553c7a832da817b608eec6b88ca234b8f7ce532b068c75fdfe4b2e18"
+    },
+    "shared": {
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-04-v3-bounds"
+  },
+  "dpr": 2,
+  "viewport": [
+    1200,
+    848
+  ],
+  "diagnostics": [],
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED"
+}

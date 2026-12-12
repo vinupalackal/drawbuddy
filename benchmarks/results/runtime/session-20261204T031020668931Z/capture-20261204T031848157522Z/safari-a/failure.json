@@ -1,0 +1,17 @@
+{
+  "candidate": "a",
+  "status": "BLOCKED_OR_FAILED",
+  "error": "Error: Could not create a session: You must enable 'Allow remote automation' in the Developer section of Safari Settings to control Safari via WebDriver.",
+  "diagnostics": [],
+  "manualFallback": {
+    "browser": "safari",
+    "url": "http://127.0.0.1:8765/a/",
+    "destination": "/Users/vinupalackal/Project-Home/drawbuddy/benchmarks/results/runtime/session-20261204T031020668931Z/capture-20261204T031848157522Z/safari-a",
+    "files": [
+      "capture.json",
+      "runtime.json",
+      "raster.png",
+      "renderer-evidence.txt"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "cases": [
+    {
+      "mode": "css",
+      "dpr": 2,
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+      "crop": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "viewport": [
+        1200,
+        848
+      ],
+      "readback": {},
+      "viewportSha256": "5ed6e1043b66410a8e946b840e6a3d4e37f85572f8b29094b6dd697418ffa499"
+    },
+    {
+      "mode": "opaque2d",
+      "dpr": 2,
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+      "crop": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "viewport": [
+        1200,
+        848
+      ],
+      "readback": {
+        "boundary": "2D canvas bitmap before CSS",
+        "sha256": "5b6805e84e6a9ae9e515deba4dae78b80f5f725809aadd8969a3baaea3b44fef"
+      },
+      "viewportSha256": "5ed6e1043b66410a8e946b840e6a3d4e37f85572f8b29094b6dd697418ffa499"
+    },
+    {
+      "mode": "transparent2d",
+      "dpr": 2,
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+      "crop": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "viewport": [
+        1200,
+        848
+      ],
+      "readback": {
+        "boundary": "2D canvas bitmap before CSS",
+        "sha256": "ac9277fa34614099985f437ef4a06dcc0fddfc41f47dbb4e044a5268103d8e29"
+      },
+      "viewportSha256": "5ed6e1043b66410a8e946b840e6a3d4e37f85572f8b29094b6dd697418ffa499"
+    },
+    {
+      "mode": "webgl",
+      "dpr": 2,
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+      "crop": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "viewport": [
+        1200,
+        848
+      ],
+      "readback": {
+        "boundary": "WebGL top-left pixel",
+        "sample": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "viewportSha256": "5ed6e1043b66410a8e946b840e6a3d4e37f85572f8b29094b6dd697418ffa499"
+    },
+    {
+      "mode": "css-offset",
+      "dpr": 2,
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+      "crop": [
+        0,
+        128,
+        1024,
+        1152
+      ],
+      "viewport": [
+        1200,
+        848
+      ],
+      "readback": {},
+      "viewportSha256": "5ed6e1043b66410a8e946b840e6a3d4e37f85572f8b29094b6dd697418ffa499"
+    }
+  ],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session"
+  },
+  "diagnostics": []
+}

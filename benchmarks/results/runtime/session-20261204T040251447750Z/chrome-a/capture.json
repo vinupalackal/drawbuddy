@@ -1,0 +1,56 @@
+{
+  "candidate": "a",
+  "document": {
+    "height": 2048,
+    "schema": 1,
+    "strokes": [
+      {
+        "color": "#243d8f",
+        "points": [
+          [
+            1024,
+            1024,
+            50,
+            0
+          ]
+        ],
+        "tool": "ink",
+        "width": 40
+      },
+      {
+        "color": "#243d8f",
+        "points": [
+          [
+            1024,
+            1024,
+            50,
+            8
+          ]
+        ],
+        "tool": "erase",
+        "width": 16
+      }
+    ],
+    "width": 2048
+  },
+  "revision": 1,
+  "dpr": 1,
+  "viewport": [
+    1200,
+    900
+  ],
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-C3wfpjpX.js": "1d986ae91fb72b894bd1f797780f25d4fffee94a0a72249bfe669e9ca2b5f491",
+      "index.html": "fa9abf755f6bf146092f0f100b6d40492a06c316b0c9046586e8e6f479f892e1"
+    },
+    "shared": {
+      "calibration.js": "888b6fe975c3ff5af3443b41598ffd6f2c602796989c1a88287a950b858cd149",
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-04-v4-calibration"
+  }
+}

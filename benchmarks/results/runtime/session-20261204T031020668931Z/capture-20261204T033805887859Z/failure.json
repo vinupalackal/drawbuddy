@@ -1,0 +1,5 @@
+{
+  "error": "existing session is from a different release or shared adapter",
+  "stage": "capture",
+  "status": "BLOCKED_OR_FAILED"
+}

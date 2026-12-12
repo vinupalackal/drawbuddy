@@ -1,0 +1,2098 @@
+{
+  "mode": "full",
+  "stages": [
+    {
+      "name": "release-bundle-validation",
+      "status": "PASS"
+    },
+    {
+      "name": "local-server-startup",
+      "status": "PASS"
+    },
+    {
+      "name": "http-entry-point",
+      "status": "PASS"
+    },
+    {
+      "name": "required-assets",
+      "status": "PASS"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "tests": [
+        {
+          "name": "startup-theme",
+          "status": "PASS",
+          "detail": true
+        },
+        {
+          "name": "draw-save",
+          "status": "PASS",
+          "detail": {
+            "id": "a2e6e1b7cc20bf3ed650e6760386f131",
+            "revision": 1
+          }
+        },
+        {
+          "name": "tools-history-layers",
+          "status": "PASS"
+        },
+        {
+          "name": "save-failure-retry",
+          "status": "PASS"
+        },
+        {
+          "name": "image-exports",
+          "status": "PASS"
+        },
+        {
+          "name": "reload-reopens",
+          "status": "FAIL",
+          "error": {
+            "name": "Error",
+            "message": "Timed out: visible semantics: Drawing canvas",
+            "stack": "Error: Timed out: visible semantics: Drawing canvas\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:64:9)\n    at async visible (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:74:12)\n    at async openSaved (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:350:7)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:361:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:200:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:352:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:513:36"
+          }
+        },
+        {
+          "name": "competing-tab",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "project-management",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "editable-backup-import",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "predecessor-recovery",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "responsive",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        }
+      ],
+      "stages": [
+        {
+          "name": "browser-launch",
+          "status": "PASS"
+        },
+        {
+          "name": "browser-session",
+          "status": "PASS"
+        },
+        {
+          "name": "page-navigation",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        },
+        {
+          "name": "theme-switching",
+          "status": "PASS"
+        }
+      ],
+      "diagnostics": [
+        {
+          "type": "launch-request",
+          "options": {
+            "executablePath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "headless": false,
+            "timeout": 30000
+          }
+        },
+        {
+          "type": "browser-launched",
+          "version": "158.0.8127.108"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55300/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55300/",
+          "status": 200
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Settings",
+          "at": "2026-12-09T01:57:34.096Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Settings",
+          "x": 1180,
+          "y": 28,
+          "at": "2026-12-09T01:57:34.098Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Settings",
+          "at": "2026-12-09T01:57:34.109Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Dark theme",
+          "at": "2026-12-09T01:57:34.283Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Dark theme",
+          "x": 754,
+          "y": 196,
+          "at": "2026-12-09T01:57:34.285Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Dark theme",
+          "at": "2026-12-09T01:57:34.290Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Light theme",
+          "at": "2026-12-09T01:57:34.517Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Light theme",
+          "x": 608,
+          "y": 148,
+          "at": "2026-12-09T01:57:34.519Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Light theme",
+          "at": "2026-12-09T01:57:34.521Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "System theme",
+          "at": "2026-12-09T01:57:34.744Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "System theme",
+          "x": 600,
+          "y": 100,
+          "at": "2026-12-09T01:57:34.746Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "System theme",
+          "at": "2026-12-09T01:57:34.748Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T01:57:34.749Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "at": "2026-12-09T01:57:34.750Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T01:57:34.752Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T01:57:35.445Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Free Drawing Studio",
+          "x": 600,
+          "y": 156,
+          "at": "2026-12-09T01:57:35.447Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T01:57:35.450Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Undo",
+          "at": "2026-12-09T01:57:36.312Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Undo",
+          "x": 200,
+          "y": 76,
+          "at": "2026-12-09T01:57:36.314Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Undo",
+          "at": "2026-12-09T01:57:36.316Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Redo",
+          "at": "2026-12-09T01:57:36.637Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Redo",
+          "x": 240,
+          "y": 76,
+          "at": "2026-12-09T01:57:36.642Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Redo",
+          "at": "2026-12-09T01:57:36.644Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Layers",
+          "at": "2026-12-09T01:57:36.977Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Layers",
+          "x": 293,
+          "y": 76,
+          "at": "2026-12-09T01:57:36.981Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Layers",
+          "at": "2026-12-09T01:57:36.984Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Add layer",
+          "at": "2026-12-09T01:57:36.984Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Add layer",
+          "x": 337,
+          "y": 890,
+          "at": "2026-12-09T01:57:37.140Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Add layer",
+          "at": "2026-12-09T01:57:37.143Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T01:57:37.486Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Hide Layer 2",
+          "x": 860,
+          "y": 760,
+          "at": "2026-12-09T01:57:37.490Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T01:57:37.495Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T01:57:37.817Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Show Layer 2",
+          "x": 860,
+          "y": 760,
+          "at": "2026-12-09T01:57:37.820Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T01:57:37.822Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Zoom in",
+          "at": "2026-12-09T01:57:38.459Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Zoom in",
+          "x": 364,
+          "y": 76,
+          "at": "2026-12-09T01:57:38.462Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Zoom in",
+          "at": "2026-12-09T01:57:38.465Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Pan left",
+          "at": "2026-12-09T01:57:38.465Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Pan left",
+          "x": 523,
+          "y": 76,
+          "at": "2026-12-09T01:57:38.468Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Pan left",
+          "at": "2026-12-09T01:57:38.470Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Eraser",
+          "at": "2026-12-09T01:57:38.470Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Eraser",
+          "x": 143,
+          "y": 76,
+          "at": "2026-12-09T01:57:38.473Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Eraser",
+          "at": "2026-12-09T01:57:38.475Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Brush",
+          "at": "2026-12-09T01:57:39.104Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Brush",
+          "x": 43,
+          "y": 76,
+          "at": "2026-12-09T01:57:39.109Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Brush",
+          "at": "2026-12-09T01:57:39.112Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Charcoal",
+          "at": "2026-12-09T01:57:39.112Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Charcoal",
+          "x": 56,
+          "y": 120,
+          "at": "2026-12-09T01:57:39.115Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Charcoal",
+          "at": "2026-12-09T01:57:39.117Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Teal",
+          "at": "2026-12-09T01:57:39.117Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Teal",
+          "x": 64,
+          "y": 168,
+          "at": "2026-12-09T01:57:39.424Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Teal",
+          "at": "2026-12-09T01:57:39.428Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Retry save",
+          "at": "2026-12-09T01:57:41.213Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Retry save",
+          "x": 1155,
+          "y": 28,
+          "at": "2026-12-09T01:57:41.216Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Retry save",
+          "at": "2026-12-09T01:57:41.219Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T01:57:41.482Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "at": "2026-12-09T01:57:41.484Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T01:57:41.487Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export PNG",
+          "at": "2026-12-09T01:57:41.487Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export PNG",
+          "x": 1104,
+          "y": 40,
+          "at": "2026-12-09T01:57:41.642Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export PNG",
+          "at": "2026-12-09T01:57:41.859Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T01:57:41.859Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 496,
+          "at": "2026-12-09T01:57:42.022Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T01:57:42.031Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T01:57:42.055Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "at": "2026-12-09T01:57:42.209Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T01:57:42.211Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export JPEG",
+          "at": "2026-12-09T01:57:42.211Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export JPEG",
+          "x": 1104,
+          "y": 88,
+          "at": "2026-12-09T01:57:42.519Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export JPEG",
+          "at": "2026-12-09T01:57:42.673Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T01:57:42.673Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 496,
+          "at": "2026-12-09T01:57:42.831Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T01:57:42.834Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55300/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55300/",
+          "status": 200
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "My Projects",
+          "at": "2026-12-09T01:57:43.264Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "My Projects",
+          "x": 600,
+          "y": 348,
+          "at": "2026-12-09T01:57:43.266Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "My Projects",
+          "at": "2026-12-09T01:57:43.270Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T01:57:43.270Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 723,
+          "y": 180,
+          "at": "2026-12-09T01:57:43.437Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T01:57:43.439Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T01:57:43.595Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 807,
+          "y": 28,
+          "at": "2026-12-09T01:57:43.596Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T01:57:43.599Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T01:57:43.758Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 29,
+          "y": 28,
+          "at": "2026-12-09T01:57:43.760Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T01:57:43.761Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "My Projects",
+          "at": "2026-12-09T01:57:43.761Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "My Projects",
+          "x": 600,
+          "y": 28,
+          "at": "2026-12-09T01:57:43.762Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "My Projects",
+          "at": "2026-12-09T01:57:43.763Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T01:57:43.763Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 1141,
+          "y": 180,
+          "at": "2026-12-09T01:57:43.764Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T01:57:43.765Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "last-semantic-inventory",
+          "label": "Drawing canvas",
+          "viewport": {
+            "width": 1200,
+            "height": 900,
+            "dpr": 1
+          },
+          "controls": [
+            {
+              "name": "Dismiss menu",
+              "role": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "width": 1200,
+              "height": 900,
+              "rejection": null,
+              "match": false,
+              "x": 600,
+              "y": 450
+            },
+            {
+              "name": "Dismiss menu",
+              "role": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "width": 1200,
+              "height": 900,
+              "rejection": null,
+              "match": false,
+              "x": 600,
+              "y": 450
+            },
+            {
+              "name": "Rename",
+              "role": "menuitem",
+              "tag": "flt-semantics",
+              "left": 937.884033203125,
+              "top": 168,
+              "width": 224,
+              "height": 48,
+              "rejection": null,
+              "match": false,
+              "x": 1049,
+              "y": 192
+            },
+            {
+              "name": "Duplicate",
+              "role": "menuitem",
+              "tag": "flt-semantics",
+              "left": 937.884033203125,
+              "top": 216,
+              "width": 224,
+              "height": 48,
+              "rejection": null,
+              "match": false,
+              "x": 1049,
+              "y": 240
+            },
+            {
+              "name": "Export editable backup",
+              "role": "menuitem",
+              "tag": "flt-semantics",
+              "left": 937.884033203125,
+              "top": 264,
+              "width": 224,
+              "height": 48,
+              "rejection": null,
+              "match": false,
+              "x": 1049,
+              "y": 288
+            },
+            {
+              "name": "Delete",
+              "role": "menuitem",
+              "tag": "flt-semantics",
+              "left": 937.884033203125,
+              "top": 312,
+              "width": 224,
+              "height": 48,
+              "rejection": null,
+              "match": false,
+              "x": 1049,
+              "y": 336
+            },
+            {
+              "name": "Dismiss menu",
+              "role": "button",
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "width": 1200,
+              "height": 900,
+              "rejection": null,
+              "match": false,
+              "x": 600,
+              "y": 450
+            }
+          ],
+          "target": null,
+          "at": "2026-12-09T01:58:01.842Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "cleanup-started"
+        },
+        {
+          "type": "page-closed",
+          "url": "http://127.0.0.1:55300/"
+        },
+        {
+          "type": "context-closed",
+          "at": "2026-12-09T01:58:01.948Z"
+        },
+        {
+          "type": "browser-disconnected"
+        }
+      ],
+      "identity": {
+        "name": "chrome",
+        "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "engine": "Blink",
+        "isolation": "Playwright browser context",
+        "version": "158.0.8127.108",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+      },
+      "failureScope": "functional-or-dependent-setup",
+      "failure": {
+        "name": "Error",
+        "message": "Timed out: visible semantics: Drawing canvas",
+        "stack": "Error: Timed out: visible semantics: Drawing canvas\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:64:9)\n    at async visible (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:74:12)\n    at async openSaved (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:350:7)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:361:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:200:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:352:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:513:36"
+      },
+      "currentUrl": "http://127.0.0.1:55300/"
+    },
+    "safari": {
+      "tests": [
+        {
+          "name": "startup-theme",
+          "status": "PASS",
+          "detail": true
+        },
+        {
+          "name": "draw-save",
+          "status": "PASS",
+          "detail": {
+            "id": "d2284e9bdbd1ffde3535a12c410bf364",
+            "revision": 1
+          }
+        },
+        {
+          "name": "tools-history-layers",
+          "status": "PASS"
+        },
+        {
+          "name": "save-failure-retry",
+          "status": "PASS"
+        },
+        {
+          "name": "image-exports",
+          "status": "PASS"
+        },
+        {
+          "name": "reload-reopens",
+          "status": "FAIL",
+          "error": {
+            "name": "Error",
+            "message": "Timed out: visible semantics: Recent projects",
+            "stack": "Error: Timed out: visible semantics: Recent projects\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:64:9)\n    at async visible (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:74:12)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:359:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:200:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:352:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:513:36"
+          }
+        },
+        {
+          "name": "competing-tab",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "project-management",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "editable-backup-import",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "predecessor-recovery",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "responsive",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        }
+      ],
+      "stages": [
+        {
+          "name": "browser-launch",
+          "status": "PASS"
+        },
+        {
+          "name": "browser-session",
+          "status": "PASS"
+        },
+        {
+          "name": "page-navigation",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        },
+        {
+          "name": "theme-switching",
+          "status": "PASS"
+        }
+      ],
+      "diagnostics": [
+        {
+          "type": "driver-started",
+          "pid": 23993
+        },
+        {
+          "type": "webdriver-command-failed",
+          "at": "2026-12-09T01:58:01.981Z",
+          "command": "GET /status",
+          "message": "fetch failed"
+        },
+        {
+          "type": "window-observed",
+          "handle": "page-EAC1D078-3E3F-46B2-9D7F-58BD763C5CE7",
+          "stage": "session-created"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55300/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55300/",
+          "status": null
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Settings",
+          "at": "2026-12-09T01:58:03.233Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Settings",
+          "x": 1180,
+          "y": 28,
+          "at": "2026-12-09T01:58:03.236Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Settings",
+          "at": "2026-12-09T01:58:03.270Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Dark theme",
+          "at": "2026-12-09T01:58:03.485Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Dark theme",
+          "x": 684,
+          "y": 196,
+          "at": "2026-12-09T01:58:03.488Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Dark theme",
+          "at": "2026-12-09T01:58:03.509Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Light theme",
+          "at": "2026-12-09T01:58:03.592Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Light theme",
+          "x": 625,
+          "y": 148,
+          "at": "2026-12-09T01:58:03.596Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Light theme",
+          "at": "2026-12-09T01:58:03.616Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "System theme",
+          "at": "2026-12-09T01:58:03.864Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "System theme",
+          "x": 600,
+          "y": 100,
+          "at": "2026-12-09T01:58:03.869Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "System theme",
+          "at": "2026-12-09T01:58:03.893Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T01:58:04.052Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 28,
+          "y": 28,
+          "at": "2026-12-09T01:58:04.059Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T01:58:04.082Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T01:58:04.780Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Free Drawing Studio",
+          "x": 600,
+          "y": 156,
+          "at": "2026-12-09T01:58:04.784Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Free Drawing Studio",
+          "at": "2026-12-09T01:58:04.798Z",
+          "test": "draw-save"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Undo",
+          "at": "2026-12-09T01:58:05.523Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Undo",
+          "x": 200,
+          "y": 76,
+          "at": "2026-12-09T01:58:05.527Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Undo",
+          "at": "2026-12-09T01:58:05.540Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Redo",
+          "at": "2026-12-09T01:58:05.855Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Redo",
+          "x": 240,
+          "y": 76,
+          "at": "2026-12-09T01:58:05.859Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Redo",
+          "at": "2026-12-09T01:58:05.881Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Layers",
+          "at": "2026-12-09T01:58:06.212Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Layers",
+          "x": 293,
+          "y": 76,
+          "at": "2026-12-09T01:58:06.216Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Layers",
+          "at": "2026-12-09T01:58:06.245Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Add layer",
+          "at": "2026-12-09T01:58:06.245Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Add layer",
+          "x": 337,
+          "y": 834,
+          "at": "2026-12-09T01:58:06.407Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Add layer",
+          "at": "2026-12-09T01:58:06.427Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T01:58:06.743Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Hide Layer 2",
+          "x": 860,
+          "y": 708,
+          "at": "2026-12-09T01:58:06.747Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Hide Layer 2",
+          "at": "2026-12-09T01:58:06.766Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T01:58:07.093Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Show Layer 2",
+          "x": 860,
+          "y": 708,
+          "at": "2026-12-09T01:58:07.097Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Show Layer 2",
+          "at": "2026-12-09T01:58:07.113Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Zoom in",
+          "at": "2026-12-09T01:58:07.762Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Zoom in",
+          "x": 364,
+          "y": 76,
+          "at": "2026-12-09T01:58:07.765Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Zoom in",
+          "at": "2026-12-09T01:58:07.784Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Pan left",
+          "at": "2026-12-09T01:58:07.784Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Pan left",
+          "x": 523,
+          "y": 76,
+          "at": "2026-12-09T01:58:07.788Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Pan left",
+          "at": "2026-12-09T01:58:07.813Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Eraser",
+          "at": "2026-12-09T01:58:07.813Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Eraser",
+          "x": 143,
+          "y": 76,
+          "at": "2026-12-09T01:58:07.816Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Eraser",
+          "at": "2026-12-09T01:58:07.833Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Brush",
+          "at": "2026-12-09T01:58:08.330Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Brush",
+          "x": 43,
+          "y": 76,
+          "at": "2026-12-09T01:58:08.333Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Brush",
+          "at": "2026-12-09T01:58:08.345Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Charcoal",
+          "at": "2026-12-09T01:58:08.345Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Charcoal",
+          "x": 56,
+          "y": 120,
+          "at": "2026-12-09T01:58:08.348Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Charcoal",
+          "at": "2026-12-09T01:58:08.364Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Teal",
+          "at": "2026-12-09T01:58:08.364Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Teal",
+          "x": 64,
+          "y": 168,
+          "at": "2026-12-09T01:58:08.963Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Teal",
+          "at": "2026-12-09T01:58:08.978Z",
+          "test": "tools-history-layers"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Retry save",
+          "at": "2026-12-09T01:58:10.533Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Retry save",
+          "x": 1155,
+          "y": 28,
+          "at": "2026-12-09T01:58:10.537Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Retry save",
+          "at": "2026-12-09T01:58:10.555Z",
+          "test": "save-failure-retry"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T01:58:10.790Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "at": "2026-12-09T01:58:10.795Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T01:58:10.803Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export PNG",
+          "at": "2026-12-09T01:58:10.803Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export PNG",
+          "x": 1104,
+          "y": 40,
+          "at": "2026-12-09T01:58:10.963Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export PNG",
+          "at": "2026-12-09T01:58:11.160Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T01:58:11.160Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 470,
+          "at": "2026-12-09T01:58:11.323Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T01:58:11.346Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export image",
+          "at": "2026-12-09T01:58:11.382Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export image",
+          "x": 1140,
+          "y": 28,
+          "at": "2026-12-09T01:58:11.557Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export image",
+          "at": "2026-12-09T01:58:11.576Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Export JPEG",
+          "at": "2026-12-09T01:58:11.576Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Export JPEG",
+          "x": 1104,
+          "y": 88,
+          "at": "2026-12-09T01:58:11.894Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Export JPEG",
+          "at": "2026-12-09T01:58:12.065Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Download image",
+          "at": "2026-12-09T01:58:12.065Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Download image",
+          "x": 639,
+          "y": 470,
+          "at": "2026-12-09T01:58:12.268Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Download image",
+          "at": "2026-12-09T01:58:12.293Z",
+          "test": "image-exports"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:55300/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:55300/",
+          "status": null
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "My Projects",
+          "at": "2026-12-09T01:58:12.782Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "My Projects",
+          "x": 600,
+          "y": 348,
+          "at": "2026-12-09T01:58:12.785Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "My Projects",
+          "at": "2026-12-09T01:58:12.804Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Untitled",
+          "at": "2026-12-09T01:58:12.804Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Untitled",
+          "x": 787,
+          "y": 180,
+          "at": "2026-12-09T01:58:12.962Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Untitled",
+          "at": "2026-12-09T01:58:12.977Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Back",
+          "at": "2026-12-09T01:58:13.140Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Back",
+          "x": 316,
+          "y": 28,
+          "at": "2026-12-09T01:58:13.143Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Back",
+          "at": "2026-12-09T01:58:13.166Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "last-semantic-inventory",
+          "label": "Recent projects",
+          "viewport": {
+            "width": 1200,
+            "dpr": 2,
+            "height": 848
+          },
+          "controls": [
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 848,
+              "x": 600,
+              "y": 424,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backupUndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset viewCharcoalBrush width 18Brush opacity 100 percentLayer 1 · Read onlyDrawing canvas"
+            },
+            {
+              "height": 56,
+              "x": 600,
+              "y": 28,
+              "role": null,
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 0,
+              "match": false,
+              "name": "BackUntitledExport imageExport editable backup"
+            },
+            {
+              "height": 40,
+              "x": 28,
+              "y": 28,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 8,
+              "top": 8,
+              "match": false,
+              "name": "Back"
+            },
+            {
+              "height": 40,
+              "x": 1140,
+              "y": 28,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 1120,
+              "top": 8,
+              "match": false,
+              "name": "Export image"
+            },
+            {
+              "height": 40,
+              "x": 1180,
+              "y": 28,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 1160,
+              "top": 8,
+              "match": false,
+              "name": "Export editable backup"
+            },
+            {
+              "height": 40,
+              "x": 600,
+              "y": 76,
+              "role": "group",
+              "width": 1200,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 0,
+              "top": 56,
+              "match": false,
+              "name": "UndoRedoLayersZoom inZoom outPan leftPan rightPan upPan downReset view"
+            },
+            {
+              "height": 34,
+              "x": 53,
+              "y": 76,
+              "role": "checkbox",
+              "width": 90.59375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 8,
+              "top": 59,
+              "match": false,
+              "name": "Brush"
+            },
+            {
+              "height": 34,
+              "x": 143,
+              "y": 76,
+              "role": "checkbox",
+              "width": 74,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 106.6005859375,
+              "top": 59,
+              "match": false,
+              "name": "Eraser"
+            },
+            {
+              "height": 40,
+              "x": 200,
+              "y": 76,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 180.60977172851562,
+              "top": 56,
+              "match": false,
+              "name": "Undo"
+            },
+            {
+              "height": 40,
+              "x": 240,
+              "y": 76,
+              "role": "button",
+              "width": 40,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 220.60977172851562,
+              "top": 56,
+              "match": false,
+              "name": "Redo"
+            },
+            {
+              "height": 32,
+              "x": 293,
+              "y": 76,
+              "role": "button",
+              "width": 65.546875,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 260.6097717285156,
+              "top": 60,
+              "match": false,
+              "name": "Layers"
+            },
+            {
+              "height": 32,
+              "x": 364,
+              "y": 76,
+              "role": "button",
+              "width": 75.75,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 326.16387939453125,
+              "top": 60,
+              "match": false,
+              "name": "Zoom in"
+            },
+            {
+              "height": 32,
+              "x": 444,
+              "y": 76,
+              "role": "button",
+              "width": 85.015625,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 401.9283142089844,
+              "top": 60,
+              "match": false,
+              "name": "Zoom out"
+            },
+            {
+              "height": 32,
+              "x": 523,
+              "y": 76,
+              "role": "button",
+              "width": 72.609375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 486.94610595703125,
+              "top": 60,
+              "match": false,
+              "name": "Pan left"
+            },
+            {
+              "height": 32,
+              "x": 599,
+              "y": 76,
+              "role": "button",
+              "width": 80.734375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 559.556640625,
+              "top": 60,
+              "match": false,
+              "name": "Pan right"
+            },
+            {
+              "height": 32,
+              "x": 674,
+              "y": 76,
+              "role": "button",
+              "width": 67.734375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 640.2926025390625,
+              "top": 60,
+              "match": false,
+              "name": "Pan up"
+            },
+            {
+              "height": 32,
+              "x": 751,
+              "y": 76,
+              "role": "button",
+              "width": 86.484375,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 708.02734375,
+              "top": 60,
+              "match": false,
+              "name": "Pan down"
+            },
+            {
+              "height": 32,
+              "x": 840,
+              "y": 76,
+              "role": "button",
+              "width": 91.828125,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 794.5148315429688,
+              "top": 60,
+              "match": false,
+              "name": "Reset view"
+            },
+            {
+              "height": 48,
+              "x": 56,
+              "y": 120,
+              "role": "button",
+              "width": 88.46875,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 12,
+              "top": 96,
+              "match": false,
+              "name": "Charcoal"
+            },
+            {
+              "height": 48,
+              "x": 193,
+              "y": 120,
+              "role": null,
+              "width": 155.00001525878906,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 116.48124694824219,
+              "top": 96,
+              "match": false,
+              "name": "Brush width 18"
+            },
+            {
+              "height": 48,
+              "x": 157,
+              "y": 120,
+              "role": null,
+              "width": 48,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 133.9506378173828,
+              "top": 96,
+              "match": false,
+              "name": "Brush width 18"
+            },
+            {
+              "height": 48,
+              "x": 364,
+              "y": 120,
+              "role": null,
+              "width": 155,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 287.48126220703125,
+              "top": 96,
+              "match": false,
+              "name": "Brush opacity 100 percent"
+            },
+            {
+              "height": 48,
+              "x": 418,
+              "y": 120,
+              "role": null,
+              "width": 48,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 394.48126220703125,
+              "top": 96,
+              "match": false,
+              "name": "Brush opacity 100 percent"
+            },
+            {
+              "height": 20,
+              "x": 600,
+              "y": 154,
+              "role": null,
+              "width": 1176,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 12,
+              "top": 144,
+              "match": false,
+              "name": "Layer 1 · Read only"
+            },
+            {
+              "height": 660,
+              "x": 600,
+              "y": 506,
+              "role": null,
+              "width": 1176,
+              "rejection": null,
+              "tag": "flt-semantics",
+              "left": 12,
+              "top": 176,
+              "match": false,
+              "name": "Drawing canvas"
+            }
+          ],
+          "target": null,
+          "at": "2026-12-09T01:58:31.228Z",
+          "test": "reload-reopens"
+        },
+        {
+          "type": "cleanup-started"
+        },
+        {
+          "type": "driver-exited",
+          "code": 0,
+          "signal": null
+        }
+      ],
+      "identity": {
+        "name": "Safari",
+        "executable": "/usr/bin/safaridriver",
+        "engine": "WebKit",
+        "isolation": "SafariDriver automation session",
+        "installedVersion": "26.6.2",
+        "version": "26.6.2",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+      },
+      "failureScope": "functional-or-dependent-setup",
+      "failure": {
+        "name": "Error",
+        "message": "Timed out: visible semantics: Recent projects",
+        "stack": "Error: Timed out: visible semantics: Recent projects\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:64:9)\n    at async visible (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:74:12)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:359:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:200:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:352:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:513:36"
+      },
+      "currentUrl": "http://127.0.0.1:55300/"
+    }
+  },
+  "files": {
+    ".last_build_id": "0528c8bd7103b02ae6d5bea97f63c0ffb5ef6650e5e23116b0d679ac051dda96",
+    "assets/AssetManifest.bin": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842",
+    "assets/AssetManifest.bin.json": "937f7ce783516c54a2bd2007cf32b7dd921c477ddac5ffe8112c6131e43d80a3",
+    "assets/FontManifest.json": "fc9ee87dd76174c0937f58e64b881d8a2c46968a386f9f9be60bc18b8a0bb0c6",
+    "assets/NOTICES": "fc597e092fece9d76805b1f845b08b2a9ddea19053f865285588423b1defee34",
+    "assets/fonts/MaterialIcons-Regular.otf": "5b4e8e9fc14afd8561313c781f0424156236b72db152d1c69dad1cd3e0ce201e",
+    "assets/fonts/fallback/Roboto-Regular.ttf": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+    "assets/shaders/ink_sparkle.frag": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+    "assets/shaders/stretch_effect.frag": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+    "canvaskit/canvaskit.js": "bb559f6080c7d312ac2a912b4abec9f68ff3d3022d4a603c7796b9b31460642b",
+    "canvaskit/canvaskit.js.symbols": "384f80b392972c83fd4f262527e3d06215a297d33ed59732c726721e9d9311bd",
+    "canvaskit/canvaskit.wasm": "fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3",
+    "canvaskit/chromium/canvaskit.js": "6018b12bd8ed37e6952eee72d59c1cf7ad707ccdb74a0a45190010f77edd9068",
+    "canvaskit/chromium/canvaskit.js.symbols": "31c86fac6042dd8b756150832c1d15495d0d07742e2718f75dbdde5a5a91455e",
+    "canvaskit/chromium/canvaskit.wasm": "ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf",
+    "canvaskit/skwasm.js": "71d7d3e34bf71b52bdba3b588b103bba8148ba28de5754083e01b3398e7a6e1c",
+    "canvaskit/skwasm.js.symbols": "9137f1a3ae744dea575043abfc6e063a047e910e6dab1ee53e496c975d1c033e",
+    "canvaskit/skwasm.wasm": "e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1",
+    "canvaskit/skwasm_heavy.js": "cec554b46ddcf4c0e63d799e0556d546f42d2c3f69316fb4f67ed776f6104558",
+    "canvaskit/skwasm_heavy.js.symbols": "b6b79ed497e11d4cd13cc46724f9e289eacc744d2d185e31c72d595cdf62772b",
+    "canvaskit/skwasm_heavy.wasm": "565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635",
+    "canvaskit/webparagraph/canvaskit.js": "3110e3e4d9b7b5657d336f253aaca8acca5777cde9319fb69ac302d6ff5a8b23",
+    "canvaskit/webparagraph/canvaskit.js.symbols": "44d6c47919106235cf32252252490cdf798d907ee874ba343ab53dc94bc2a9dc",
+    "canvaskit/webparagraph/canvaskit.wasm": "0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254",
+    "canvaskit/wimp.js": "8fd8a47480c6eb0a374d159912d0b3fb15661b41f5c113ecdd39c2f01f2bee46",
+    "canvaskit/wimp.js.symbols": "b4907ebd33131302a8cd99f7c55f52357bdfde04f421b605a616ba8764ae1de4",
+    "canvaskit/wimp.wasm": "e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c",
+    "favicon.png": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+    "flutter.js": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe",
+    "flutter_bootstrap.js": "c1d09d875a43e97e7e60aa5f88e2dddaef8ed57c00335223a3776c5df4d91307",
+    "flutter_service_worker.js": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+    "icons/Icon-192.png": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+    "icons/Icon-512.png": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+    "icons/Icon-maskable-192.png": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+    "icons/Icon-maskable-512.png": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+    "image_export.js": "a30407411d65aa90f0cacc6beb434f443cb3406d9e0adcee5e971c60d492b137",
+    "index.html": "6699f5449a5716fae0ed03e5beaa77f7e80d9ea18f7d561f20131f0269db29ac",
+    "main.dart.js": "712484026733009125e7148bf98477aa3211dedf6a5ff58613e32910b732ad84",
+    "manifest.json": "11d597c33ae81632ea13d055bab6898ad2b22e029996ced029fd6642e3bb8109",
+    "project_store.js": "8e216db2414e83dd224b06ad708b51ec702bbaad1efd810c13557260bb7d3338",
+    "version.json": "8a3d888a0a0e855e84a9599eef956bd9758100296bfde7b9858c582d2530437c"
+  },
+  "release": "492c2d394ab63ca67328f9ade1f154424ef1111bdcc005e4f093759f8aed9cc3",
+  "entryPoint": {
+    "name": "index.html",
+    "status": 200,
+    "contentType": "text/html"
+  },
+  "assets": [
+    {
+      "name": "flutter_bootstrap.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "main.dart.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "project_store.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "image_export.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/canvaskit.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/canvaskit.wasm",
+      "status": 200,
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "canvaskit/chromium/canvaskit.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/chromium/canvaskit.wasm",
+      "status": 200,
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "assets/fonts/fallback/Roboto-Regular.ttf",
+      "status": 200,
+      "contentType": "font/ttf"
+    },
+    {
+      "name": "assets/fonts/MaterialIcons-Regular.otf",
+      "status": 200,
+      "contentType": "font/otf"
+    },
+    {
+      "name": "assets/FontManifest.json",
+      "status": 200,
+      "contentType": "application/json"
+    }
+  ]
+}

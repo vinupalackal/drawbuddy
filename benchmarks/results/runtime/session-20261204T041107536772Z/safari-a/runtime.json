@@ -1,0 +1,365 @@
+{
+  "calls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nb@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55533\n@http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56921"
+    }
+  ],
+  "ready": [
+    {
+      "startTime": 19,
+      "duration": 0
+    }
+  ],
+  "applicationProcessing": "not separately instrumented in the approved release builds",
+  "candidate": "a",
+  "paints": [
+    {
+      "timeOrigin": 1796357469267,
+      "operation": null,
+      "monotonicMs": 229
+    },
+    {
+      "timeOrigin": 1796357469267,
+      "operation": null,
+      "monotonicMs": 329
+    },
+    {
+      "timeOrigin": 1796357469267,
+      "operation": 1,
+      "monotonicMs": 362
+    },
+    {
+      "timeOrigin": 1796357469267,
+      "operation": 2,
+      "monotonicMs": 445
+    },
+    {
+      "timeOrigin": 1796357469267,
+      "operation": 3,
+      "monotonicMs": 529
+    }
+  ],
+  "operation": null,
+  "presentation": "unverified; automated pointer, frame callbacks and render submission are not physical display measurements",
+  "timeOrigin": 1796357469267,
+  "rendererResources": [],
+  "frames": [
+    132,
+    145,
+    196,
+    216,
+    229,
+    245,
+    262,
+    306,
+    316,
+    329,
+    345,
+    362,
+    379,
+    395,
+    412,
+    429,
+    445,
+    462,
+    479,
+    495,
+    512,
+    529,
+    545,
+    562,
+    579
+  ],
+  "started": 131,
+  "operationWindows": [
+    {
+      "closedMs": 410.00000000000006,
+      "operation": 1,
+      "reason": "SAVE_AND_PAINT_OBSERVED"
+    },
+    {
+      "closedMs": 493,
+      "operation": 2,
+      "reason": "SAVE_AND_PAINT_OBSERVED"
+    },
+    {
+      "closedMs": 578,
+      "operation": 3,
+      "reason": "SAVE_AND_PAINT_OBSERVED"
+    }
+  ],
+  "submissions": [
+    {
+      "startTime": 229,
+      "duration": 0
+    },
+    {
+      "startTime": 329,
+      "duration": 0
+    },
+    {
+      "startTime": 362,
+      "duration": 0
+    },
+    {
+      "startTime": 445,
+      "duration": 0
+    },
+    {
+      "startTime": 529,
+      "duration": 0
+    }
+  ],
+  "inputs": [
+    {
+      "receiptMs": 348.00000000000006,
+      "pointerType": "mouse",
+      "operation": 1,
+      "timeOrigin": 1796357469267,
+      "id": 1,
+      "eventMs": 816442538973,
+      "type": "pointerdown",
+      "candidate": "a"
+    },
+    {
+      "receiptMs": 349.00000000000006,
+      "pointerType": "mouse",
+      "operation": 1,
+      "timeOrigin": 1796357469267,
+      "id": 2,
+      "eventMs": 816442538976.0001,
+      "type": "pointerup",
+      "candidate": "a"
+    },
+    {
+      "receiptMs": 430,
+      "pointerType": "mouse",
+      "operation": 2,
+      "timeOrigin": 1796357469267,
+      "id": 3,
+      "eventMs": 816442539056,
+      "type": "pointerdown",
+      "candidate": "a"
+    },
+    {
+      "receiptMs": 431,
+      "pointerType": "mouse",
+      "operation": 2,
+      "timeOrigin": 1796357469267,
+      "id": 4,
+      "eventMs": 816442539058,
+      "type": "pointerup",
+      "candidate": "a"
+    },
+    {
+      "receiptMs": 513,
+      "pointerType": "mouse",
+      "operation": 3,
+      "timeOrigin": 1796357469267,
+      "id": 5,
+      "eventMs": 816442539140,
+      "type": "pointerdown",
+      "candidate": "a"
+    },
+    {
+      "receiptMs": 515,
+      "pointerType": "mouse",
+      "operation": 3,
+      "timeOrigin": 1796357469267,
+      "id": 6,
+      "eventMs": 816442539141,
+      "type": "pointerup",
+      "candidate": "a"
+    }
+  ],
+  "autosave": [
+    {
+      "startTime": 349.00000000000006,
+      "duration": 2.999999999999943
+    },
+    {
+      "startTime": 431,
+      "duration": 5
+    },
+    {
+      "startTime": 515,
+      "duration": 5
+    }
+  ],
+  "errors": [],
+  "inputClock": [
+    "CLOCK_UNVERIFIED",
+    "CLOCK_UNVERIFIED",
+    "CLOCK_UNVERIFIED",
+    "CLOCK_UNVERIFIED",
+    "CLOCK_UNVERIFIED",
+    "CLOCK_UNVERIFIED"
+  ],
+  "geometry": {
+    "layout": "borderless calibration-only 512 CSS px at origin",
+    "css": {
+      "y": 0,
+      "x": 0,
+      "width": 512,
+      "height": 512
+    },
+    "deviceCrop": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "dpr": 2,
+    "logical": [
+      2048,
+      2048
+    ],
+    "logicalToCss": [
+      0.25,
+      0.25
+    ],
+    "cssToScreenshot": 2,
+    "context": {
+      "willReadFrequently": false,
+      "desynchronized": false,
+      "colorSpace": "srgb"
+    },
+    "backingStore": [
+      1024,
+      1024
+    ],
+    "visualViewportScale": 1
+  },
+  "rendererBufferObservations": [],
+  "correlations": [
+    {
+      "operation": 1,
+      "status": "OBSERVED",
+      "inputId": 2,
+      "receiptMs": 349.00000000000006,
+      "submissionMs": 362,
+      "timeOrigin": 1796357469267,
+      "receiptToSubmissionMs": 12.999999999999943,
+      "boundary": "First application paint hook after release in isolated operation window"
+    },
+    {
+      "operation": 2,
+      "status": "OBSERVED",
+      "inputId": 4,
+      "receiptMs": 431,
+      "submissionMs": 445,
+      "timeOrigin": 1796357469267,
+      "receiptToSubmissionMs": 14,
+      "boundary": "First application paint hook after release in isolated operation window"
+    },
+    {
+      "operation": 3,
+      "status": "OBSERVED",
+      "inputId": 6,
+      "receiptMs": 515,
+      "submissionMs": 529,
+      "timeOrigin": 1796357469267,
+      "receiptToSubmissionMs": 14,
+      "boundary": "First application paint hook after release in isolated operation window"
+    }
+  ],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "rasterBounds": {
+    "y": 0,
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "httpStatus": null,
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-C3wfpjpX.js": "1d986ae91fb72b894bd1f797780f25d4fffee94a0a72249bfe669e9ca2b5f491",
+      "index.html": "fa9abf755f6bf146092f0f100b6d40492a06c316b0c9046586e8e6f479f892e1"
+    },
+    "shared": {
+      "calibration.js": "888b6fe975c3ff5af3443b41598ffd6f2c602796989c1a88287a950b858cd149",
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-04-v4-calibration"
+  },
+  "dpr": 2,
+  "viewport": [
+    1200,
+    848
+  ],
+  "diagnostics": [],
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED",
+  "fallbackEvidence": {
+    "profile": "A Canvas 2D",
+    "alternateConfigured": false,
+    "alternateExercised": false,
+    "status": "PRIMARY_OBSERVATION_ONLY",
+    "diagnostics": [],
+    "resources": []
+  }
+}

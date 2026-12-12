@@ -1,0 +1,23 @@
+{
+  "files": {
+    "builds.json": "fb0289b5261dbcc2d6752fb1578fc65032820ffa2c73a2380aa8d1857a6fb309",
+    "chrome-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "chrome-a/failure.json": "1fb17b5f3ed298139099622c36a007a0fcb90afd30aebbb972a1ca94b83f80ad",
+    "chrome-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "chrome-b/failure.json": "f4241b191ac0bbd7b6c4103dbe3cf4495ed17e37f61dacf8d18dccee05a80507",
+    "chrome-capture.json": "a311bb335299e138b68abc46e390d86a5d8c4eb478e3f92d7c4c0d550cb9d251",
+    "chrome-driver.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "chrome-process.json": "03b56cd8abf87a44371ce664970b5937ef89d06ecf71e9249dd8a9768867b488",
+    "environment.json": "0bb3664caf76f109bb71ef6ee7b89a0119d9fbae931907a1a131824f6c94efe1",
+    "fixtures/manifest.json": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff",
+    "fixtures/reference-erase.json": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+    "http-assets.json": "f4fc2643957b405acf890cb328a5dbd403b45e26d0f49de9c08131b2b8a2f427",
+    "safari-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "safari-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "server.json": "6df760a164ebc7b1857800d7cc263f6a9c2427f2a3dbf9bf6c7753b32692dd4b",
+    "server.log": "4fc0949c6e8e4ebdd4ecf60e9ec123e1c1eb0ccc08ec11223b9b0ba02f8dc269",
+    "validation-20261204T031905585043Z/validation.json": "5a9bc6dd85d73a6fc11535517bf48df74d74bb7d5abfc29cf07277741d33873f"
+  },
+  "session": "capture-20261204T031905585043Z",
+  "validation": "5a9bc6dd85d73a6fc11535517bf48df74d74bb7d5abfc29cf07277741d33873f"
+}

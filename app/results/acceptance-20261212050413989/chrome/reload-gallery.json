@@ -1,0 +1,228 @@
+{
+  "inventory": {
+    "viewport": {
+      "width": 1200,
+      "height": 900,
+      "dpr": 1
+    },
+    "controls": [
+      {
+        "name": "Offline ready",
+        "role": "status",
+        "tag": "output",
+        "left": 1100.8671875,
+        "top": 875.5,
+        "width": 99.1328125,
+        "height": 24.5,
+        "rejection": null,
+        "match": false,
+        "x": 1150,
+        "y": 887
+      },
+      {
+        "name": "BackMy ProjectsRefresh projectsNew projectImport backupRecent projectsManage Untitled",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "BackMy ProjectsRefresh projectsNew projectImport backupRecent projectsManage Untitled",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "BackMy ProjectsRefresh projectsNew projectImport backupRecent projectsManage Untitled",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "BackMy ProjectsRefresh projectsNew projectImport backupRecent projectsManage Untitled",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 288.21148681640625,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 744,
+        "y": 450
+      },
+      {
+        "name": "BackMy ProjectsRefresh projects",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 288.21148681640625,
+        "top": 0,
+        "width": 1200,
+        "height": 56,
+        "rejection": null,
+        "match": false,
+        "x": 744,
+        "y": 28
+      },
+      {
+        "name": "Back",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 296.21148681640625,
+        "top": 8,
+        "width": 40,
+        "height": 40,
+        "rejection": null,
+        "match": false,
+        "x": 316,
+        "y": 28
+      },
+      {
+        "name": "Refresh projects",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 1448.21142578125,
+        "top": 8,
+        "width": 40,
+        "height": 40,
+        "rejection": "outside viewport",
+        "match": false,
+        "x": 1324,
+        "y": 28
+      },
+      {
+        "name": "New projectImport backupRecent projectsManage Untitled",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 288.21148681640625,
+        "top": 56,
+        "width": 1200,
+        "height": 844,
+        "rejection": null,
+        "match": false,
+        "x": 744,
+        "y": 478
+      },
+      {
+        "name": "New projectImport backupRecent projectsManage Untitled",
+        "role": "group",
+        "tag": "flt-semantics",
+        "left": 288.21148681640625,
+        "top": 56,
+        "width": 1200,
+        "height": 844,
+        "rejection": null,
+        "match": false,
+        "x": 744,
+        "y": 478
+      },
+      {
+        "name": "New projectImport backup",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 304.21148681640625,
+        "top": 72,
+        "width": 1168,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 752,
+        "y": 88
+      },
+      {
+        "name": "New project",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 304.21148681640625,
+        "top": 72,
+        "width": 123.578125,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 366,
+        "y": 88
+      },
+      {
+        "name": "Import backup",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 439.7958679199219,
+        "top": 72,
+        "width": 139.79690551757812,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 509,
+        "y": 88
+      },
+      {
+        "name": "Recent projects",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 304.21148681640625,
+        "top": 104,
+        "width": 1168,
+        "height": 44,
+        "rejection": null,
+        "match": false,
+        "x": 752,
+        "y": 126
+      },
+      {
+        "name": "Untitled Saved revision 9 · Dec 12, 2026",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 304.21148681640625,
+        "top": 148,
+        "width": 1168,
+        "height": 64,
+        "rejection": null,
+        "match": false,
+        "x": 752,
+        "y": 180
+      },
+      {
+        "name": "Manage Untitled",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 1408.21142578125,
+        "top": 160,
+        "width": 40,
+        "height": 40,
+        "rejection": "outside viewport",
+        "match": false,
+        "x": 1304,
+        "y": 180
+      }
+    ],
+    "target": null
+  },
+  "projects": [
+    {
+      "id": "7d132353e05110bbc74afbc04f003d2b",
+      "name": "Untitled",
+      "modified": "2026-12-12T05:04:21.015Z",
+      "revision": 9
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "ios": {
+    "flutter": {
+      "code": 0,
+      "stdout": "{\n  \"frameworkVersion\": \"3.47.9\",\n  \"channel\": \"stable\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"c197ca5199e9ee5661e865596c9c07294dfab51c\",\n  \"frameworkCommitDate\": \"2026-10-29 10:10:20 -0400\",\n  \"engineRevision\": \"89c39edfdfae2949f6806e4a315c0c08522238b7\",\n  \"engineCommitDate\": \"2026-10-27 19:51:20.000Z\",\n  \"engineContentHash\": \"9e025265bef30b838c0c1b68cad19decf97048f2\",\n  \"engineBuildDate\": \"2026-10-27 13:22:45.983\",\n  \"dartSdkVersion\": \"3.13.7\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.9\",\n  \"flutterRoot\": \"/opt/homebrew/share/flutter\"\n}\n",
+      "stderr": "",
+      "timedOut": false
+    },
+    "xcode": {
+      "code": 0,
+      "stdout": "Xcode 27.2\nBuild version 27B52\n",
+      "stderr": "",
+      "timedOut": false
+    },
+    "simulator": {
+      "code": 0,
+      "stdout": "{\n  \"devices\" : {\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2\" : [\n      {\n        \"dataPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Developer\\/CoreSimulator\\/Devices\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\\/data\",\n        \"dataPathSize\" : 4168138752,\n        \"logPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Logs\\/CoreSimulator\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"udid\" : \"6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"lastUsedAt\" : \"2026-12-12T15:04:18Z\",\n        \"isAvailable\" : true,\n        \"logPathSize\" : 638976,\n        \"deviceTypeIdentifier\" : \"com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro\",\n        \"state\" : \"Booted\",\n        \"name\" : \"iPhone 18 Pro\"\n      }\n    ],\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4\" : [\n\n    ]\n  }\n}\n",
+      "stderr": "",
+      "timedOut": false
+    },
+    "devices": [
+      {
+        "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+        "name": "iPhone 18 Pro",
+        "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+        "virtual": true,
+        "ready": true
+      }
+    ],
+    "selectedDevice": {
+      "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+      "name": "iPhone 18 Pro",
+      "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+      "virtual": true,
+      "ready": true
+    },
+    "testIdentity": "app.drawbuddy.acceptance.r9c9c65d47a65",
+    "cleanup": [
+      {
+        "code": 0,
+        "stdout": "",
+        "stderr": "",
+        "timedOut": false
+      }
+    ]
+  }
+}

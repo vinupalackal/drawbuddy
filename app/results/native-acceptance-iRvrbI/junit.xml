@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="native-acceptance" tests="1" failures="1" skipped="0">
+  <testcase classname="ios" name="N16"><failure message="/var/folders/nh/jgb48t4966n9r2gmkdryjp0h0000gn/T/draw-buddy-native-2TqpDC/app/ios/NativeAcceptanceUITests.swift:83: error: -[NativeAcceptanceUITests.NativeAcceptanceUITests testForegroundEditing] : XCTAssertTrue failed"/></testcase></testsuite>

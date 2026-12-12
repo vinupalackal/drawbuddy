@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-12T16:23:47.180Z",
+  "options": {
+    "platform": "ios",
+    "device": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+    "preflight": false,
+    "selected": [
+      "N14"
+    ]
+  },
+  "environment": {
+    "ios": {
+      "flutter": {
+        "code": 0,
+        "stdout": "{\n  \"frameworkVersion\": \"3.47.9\",\n  \"channel\": \"stable\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"c197ca5199e9ee5661e865596c9c07294dfab51c\",\n  \"frameworkCommitDate\": \"2026-10-29 10:10:20 -0400\",\n  \"engineRevision\": \"89c39edfdfae2949f6806e4a315c0c08522238b7\",\n  \"engineCommitDate\": \"2026-10-27 19:51:20.000Z\",\n  \"engineContentHash\": \"9e025265bef30b838c0c1b68cad19decf97048f2\",\n  \"engineBuildDate\": \"2026-10-27 13:22:45.983\",\n  \"dartSdkVersion\": \"3.13.7\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.9\",\n  \"flutterRoot\": \"/opt/homebrew/share/flutter\"\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "xcode": {
+        "code": 0,
+        "stdout": "Xcode 27.2\nBuild version 27B52\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "simulator": {
+        "code": 0,
+        "stdout": "{\n  \"devices\" : {\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2\" : [\n      {\n        \"dataPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Developer\\/CoreSimulator\\/Devices\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\\/data\",\n        \"dataPathSize\" : 4180103168,\n        \"logPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Logs\\/CoreSimulator\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"udid\" : \"6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"lastUsedAt\" : \"2026-12-12T16:23:31Z\",\n        \"isAvailable\" : true,\n        \"logPathSize\" : 868352,\n        \"deviceTypeIdentifier\" : \"com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro\",\n        \"state\" : \"Booted\",\n        \"name\" : \"iPhone 18 Pro\"\n      }\n    ],\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4\" : [\n\n    ]\n  }\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "devices": [
+        {
+          "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+          "name": "iPhone 18 Pro",
+          "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+          "virtual": true,
+          "ready": true
+        }
+      ],
+      "selectedDevice": {
+        "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+        "name": "iPhone 18 Pro",
+        "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+        "virtual": true,
+        "ready": true
+      },
+      "testIdentity": "app.drawbuddy.acceptance.rd4b0978e399d",
+      "cleanup": [
+        {
+          "code": 0,
+          "stdout": "",
+          "stderr": "",
+          "timedOut": false
+        }
+      ]
+    }
+  },
+  "results": [
+    {
+      "platform": "ios",
+      "id": "N01",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N02",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N03",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N04",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N05",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N06",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N07",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N08",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N09",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N10",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N11",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N12",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N13",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N14",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N14",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.rd4b0978e399d",
+        "projectId": "cadb37e08b8cf124e25efd61c02e021b",
+        "revision": 1,
+        "snapshot": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"cadb37e08b8cf124e25efd61c02e021b\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T16:24:08.905861Z\\\",\\\"modified\\\":\\\"2026-12-12T16:24:09.721810Z\\\",\\\"revision\\\":1,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"339d47337ab85995889f7446e800f361\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"622f98a2c18acabfedf3ccca8075f65b\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[1024000000,1024000000],[1280000000,1194666667]]}]}]}\",\"crc32\":\"a5730faa\"}",
+        "strokeCount": 1
+      },
+      "buildFiles": {
+        "Runner": "7e9b54c67aa9a46e0d5ca618709f9ed87418b83b349aa4ddcca678851baaafe8",
+        "Frameworks/App.framework/App": "e49ad754aab7b85fc0bc55847aa86abd6522ca56474901311bc4844e86b54b52"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rd4b0978e399d",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N14.log",
+      "timedOut": false,
+      "binarySha256": "7e9b54c67aa9a46e0d5ca618709f9ed87418b83b349aa4ddcca678851baaafe8"
+    },
+    {
+      "platform": "ios",
+      "id": "N15",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N16",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N17",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N18",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N19",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N20",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N21",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N22",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N23",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N24",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N25",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N26",
+      "selected": false,
+      "status": "NOT_RUN"
+    }
+  ],
+  "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c"
+}

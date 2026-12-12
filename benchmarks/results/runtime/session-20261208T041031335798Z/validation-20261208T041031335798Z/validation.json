@@ -1,0 +1,243 @@
+{
+  "cells": {
+    "chrome-a": {
+      "issues": [],
+      "missing": [],
+      "status": "NOT_REQUESTED"
+    },
+    "chrome-b": {
+      "issues": [],
+      "missing": [],
+      "status": "NOT_REQUESTED"
+    },
+    "safari-a": {
+      "issues": [
+        "'operationWindows'"
+      ],
+      "missing": [],
+      "rendererPrerequisites": {
+        "alternativeConfigured": false,
+        "core": "A Canvas 2D",
+        "failureCheck": "Required Canvas 2D context cannot initialize",
+        "fallback": "NO_ALTERNATE_CONFIGURED_CORE_RELEASE",
+        "finalSurfaceReadback": "SEPARATE_CANVAS_READBACK_EVIDENCE",
+        "gracefulFailure": "NOT_RUN",
+        "optional": "B2 Wasm/skwasm; deployment and fallback evidence are outside this build",
+        "primary": "OBSERVED"
+      },
+      "status": "INCOMPLETE"
+    },
+    "safari-b": {
+      "issues": [
+        "'operationWindows'"
+      ],
+      "missing": [],
+      "rendererPrerequisites": {
+        "alternativeConfigured": false,
+        "core": "B1 JavaScript CanvasKit",
+        "failureCheck": "Required CanvasKit Wasm request fails on an unprovisioned origin",
+        "fallback": "NO_ALTERNATE_CONFIGURED_CORE_RELEASE",
+        "finalSurfaceReadback": "UNVERIFIED",
+        "gracefulFailure": "NOT_RUN",
+        "optional": "B2 Wasm/skwasm; deployment and fallback evidence are outside this build",
+        "primary": "OBSERVED"
+      },
+      "status": "INCOMPLETE"
+    }
+  },
+  "pairs": {
+    "safari": {
+      "browser": "safari",
+      "candidates": {
+        "a": {
+          "backgroundDifferenceBeyondTwo": 319,
+          "backgroundDifferenceWithinTwo": 378689,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "dpr": 2,
+          "insideGuideEdgeRegion": 4096,
+          "logicalMatchesFixture": true,
+          "originalSha256": "81aa32bd67c913de43c58ffdc71ab93d5abac72a078997f10c7602495e71f2a0",
+          "outsideInkOrGuideRegion": 379008,
+          "referenceProbes": [
+            {
+              "expected": [
+                217,
+                222,
+                240,
+                255
+              ],
+              "logical": [
+                1024,
+                1024
+              ],
+              "maxChannelDelta": 1,
+              "observed": [
+                218,
+                222,
+                239,
+                255
+              ]
+            },
+            {
+              "expected": [
+                36,
+                61,
+                143,
+                255
+              ],
+              "logical": [
+                1036,
+                1024
+              ],
+              "maxChannelDelta": 6,
+              "observed": [
+                42,
+                60,
+                138,
+                255
+              ]
+            },
+            {
+              "expected": [
+                255,
+                255,
+                255,
+                255
+              ],
+              "logical": [
+                1024,
+                900
+              ],
+              "maxChannelDelta": 1,
+              "observed": [
+                255,
+                254,
+                255,
+                255
+              ]
+            }
+          ]
+        },
+        "b": {
+          "backgroundDifferenceBeyondTwo": 0,
+          "backgroundDifferenceWithinTwo": 102016,
+          "dimensions": [
+            1024,
+            1024
+          ],
+          "dpr": 2,
+          "insideGuideEdgeRegion": 4096,
+          "logicalMatchesFixture": true,
+          "originalSha256": "aed457bca99a1647d9a5329b9d0988dd6f35e92eae1c7dcf719b1526d28af161",
+          "outsideInkOrGuideRegion": 102016,
+          "referenceProbes": [
+            {
+              "expected": [
+                217,
+                222,
+                240,
+                255
+              ],
+              "logical": [
+                1024,
+                1024
+              ],
+              "maxChannelDelta": 2,
+              "observed": [
+                218,
+                222,
+                238,
+                255
+              ]
+            },
+            {
+              "expected": [
+                36,
+                61,
+                143,
+                255
+              ],
+              "logical": [
+                1036,
+                1024
+              ],
+              "maxChannelDelta": 6,
+              "observed": [
+                42,
+                60,
+                138,
+                255
+              ]
+            },
+            {
+              "expected": [
+                255,
+                255,
+                255,
+                255
+              ],
+              "logical": [
+                1024,
+                900
+              ],
+              "maxChannelDelta": 0,
+              "observed": [
+                255,
+                255,
+                255,
+                255
+              ]
+            }
+          ]
+        }
+      },
+      "classification": {
+        "backgroundAllowance": "diagnostic split only; exact unexpected pixels remain visible",
+        "edgeRegion": "position near reference edge; permission requires geometry review",
+        "geometryDisplacement": "requires review; maximum color delta is not displacement",
+        "interiorChannelAllowanceProvisional": 2,
+        "unexpectedContent": "logical fixture match and out-of-region pixels are separate signals"
+      },
+      "differenceRegions": {
+        "awayFromKnownEdges": 349359,
+        "guideOrBrushEdge": 3650
+      },
+      "differingPixels": 353009,
+      "finalRasterPolicy": "PENDING_OWNER_DECISIONS",
+      "flatTarget": {
+        "commonSrgbPatchDeltas": null,
+        "originalPatchDeltas": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "status": "DIAGNOSTIC_ONLY"
+      },
+      "geometryMatches": true,
+      "matchingDpr": true,
+      "matchingRasterDimensions": true,
+      "maxChannelDelta": 28,
+      "offsetQualification": "UNRESOLVED_OR_INCOMPATIBLE",
+      "scope": "calibration observations only",
+      "viewportMatches": true
+    }
+  },
+  "sessionMetadata": {
+    "builds.json": "81a95bff27bed1f344b8201e631b0543a61b0b5b4b71a509ca7d1cc3b304d625",
+    "environment.json": "4ed7a927088daffbc7060055a72f3e9d19c36c0b8040176f1ef58acf9e707fc0",
+    "fixtures/manifest.json": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff"
+  },
+  "stage": "calibration prerequisites"
+}

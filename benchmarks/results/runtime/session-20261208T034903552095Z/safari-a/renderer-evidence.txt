@@ -1,0 +1,81 @@
+{
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED",
+  "fallbackEvidence": {
+    "profile": "A Canvas 2D",
+    "alternateConfigured": false,
+    "alternateExercised": false,
+    "status": "PRIMARY_OBSERVATION_ONLY",
+    "diagnostics": [],
+    "resources": []
+  },
+  "drawCalls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\nee@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:55640\n@http://127.0.0.1:8765/a/assets/index-DZdxHpru.js:9:57118"
+    }
+  ],
+  "supportingResources": [],
+  "limits": "Review runtime stacks; resources alone do not establish renderer identity. No alternate profile was exercised."
+}

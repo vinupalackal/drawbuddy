@@ -1,0 +1,120 @@
+{
+  "identity": {
+    "name": "chrome",
+    "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "version": "158.0.8127.108",
+    "engine": "Blink",
+    "isolation": "Playwright browser context",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED",
+  "drawCalls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:8:88)\n    at y (http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55298)\n    at http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56286"
+    }
+  ],
+  "supportingResources": [],
+  "limits": "Review runtime stacks; resources alone do not establish renderer identity. No alternate profile was exercised."
+}

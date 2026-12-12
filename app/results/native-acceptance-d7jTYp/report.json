@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-12T14:35:21.147Z",
+  "options": {
+    "platform": "all",
+    "preflight": true,
+    "selected": [
+      "N08",
+      "N09",
+      "N10",
+      "N11"
+    ]
+  },
+  "environment": {
+    "ios": {
+      "flutter": {
+        "code": 0,
+        "stdout": "{\n  \"frameworkVersion\": \"3.47.9\",\n  \"channel\": \"stable\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"c197ca5199e9ee5661e865596c9c07294dfab51c\",\n  \"frameworkCommitDate\": \"2026-10-29 10:10:20 -0400\",\n  \"engineRevision\": \"89c39edfdfae2949f6806e4a315c0c08522238b7\",\n  \"engineCommitDate\": \"2026-10-27 19:51:20.000Z\",\n  \"engineContentHash\": \"9e025265bef30b838c0c1b68cad19decf97048f2\",\n  \"engineBuildDate\": \"2026-10-27 13:22:45.983\",\n  \"dartSdkVersion\": \"3.13.7\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.9\",\n  \"flutterRoot\": \"/private/tmp/db-theme-sdk.LjYS2K\"\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "xcode": {
+        "code": 0,
+        "stdout": "Xcode 27.2\nBuild version 27B52\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "simulator": {
+        "code": 1,
+        "stdout": "",
+        "stderr": "2026-12-12 09:35:21.342 simctl[71375:47689544] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.\n2026-12-12 09:35:21.427 simctl[71375:47689545] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1f02c2080> { count = 1, transaction: 0, voucher = 0x0, contents =\n\t\"XPCErrorDescription\" => <string: 0x1f02c21c0> { string cache = 0x0, length = 18, contents = \"Connection invalid\" }\n}>\n2026-12-12 09:35:21.428 simctl[71375:47689545] Error opening log file (/Users/vinupalackal/Library/Logs/CoreSimulator/CoreSimulator.com.apple.CoreSimulator.simctl.log): Operation not permitted\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.\n[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 \"Software caused connection abort\" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=410 \"The service used to manage runtime disk images (simdiskimaged) crashed or is not responding\" UserInfo={NSLocalizedDescription=The service used to manage runtime disk images (simdiskimaged) crashed or is not responding}\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({\n    request = \"notification_subscription\";\n    \"set_path\" = \"/Users/vinupalackal/Library/Developer/CoreSimulator/Devices\";\n}) because we are not connected to CoreSimulatorService.\n2026-12-12 09:35:21.428 simctl[71375:47689540] Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}\nUnable to locate device set: Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedFailureReason=Failed to subscribe to notifications from CoreSimulatorService., NSLocalizedDescription=Failed to initialize simulator device set., NSUnderlyingError=0x7aeed0480 {Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}}}\n",
+        "timedOut": false
+      }
+    },
+    "android": {
+      "flutter": {
+        "code": 0,
+        "stdout": "{\n  \"frameworkVersion\": \"3.47.9\",\n  \"channel\": \"stable\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"c197ca5199e9ee5661e865596c9c07294dfab51c\",\n  \"frameworkCommitDate\": \"2026-10-29 10:10:20 -0400\",\n  \"engineRevision\": \"89c39edfdfae2949f6806e4a315c0c08522238b7\",\n  \"engineCommitDate\": \"2026-10-27 19:51:20.000Z\",\n  \"engineContentHash\": \"9e025265bef30b838c0c1b68cad19decf97048f2\",\n  \"engineBuildDate\": \"2026-10-27 13:22:45.983\",\n  \"dartSdkVersion\": \"3.13.7\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.9\",\n  \"flutterRoot\": \"/private/tmp/db-theme-sdk.LjYS2K\"\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "java": {
+        "code": 1,
+        "stdout": "",
+        "stderr": "The operation couldn’t be completed. Unable to locate a Java Runtime.\nPlease visit http://www.java.com for information on installing Java.\n\n",
+        "timedOut": false
+      },
+      "adb": {
+        "code": -2,
+        "stdout": "",
+        "stderr": "spawn adb ENOENT",
+        "timedOut": false
+      }
+    }
+  },
+  "results": [
+    {
+      "platform": "ios",
+      "id": "N01",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N02",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N03",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N04",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N05",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N06",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N07",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N08",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N09",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N10",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N11",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."
+    },
+    {
+      "platform": "ios",
+      "id": "N12",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N13",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N14",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N15",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N16",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N17",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N18",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N19",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N20",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N21",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N22",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N23",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N24",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N25",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "ios",
+      "id": "N26",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N01",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N02",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N03",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N04",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N05",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N06",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N07",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N08",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "Set JAVA_HOME to a usable JDK 17. Set ANDROID_HOME to the SDK root. Install SDK platform-tools and verify adb access."
+    },
+    {
+      "platform": "android",
+      "id": "N09",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "Set JAVA_HOME to a usable JDK 17. Set ANDROID_HOME to the SDK root. Install SDK platform-tools and verify adb access."
+    },
+    {
+      "platform": "android",
+      "id": "N10",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "Set JAVA_HOME to a usable JDK 17. Set ANDROID_HOME to the SDK root. Install SDK platform-tools and verify adb access."
+    },
+    {
+      "platform": "android",
+      "id": "N11",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "Set JAVA_HOME to a usable JDK 17. Set ANDROID_HOME to the SDK root. Install SDK platform-tools and verify adb access."
+    },
+    {
+      "platform": "android",
+      "id": "N12",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N13",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N14",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N15",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N16",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N17",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N18",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N19",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N20",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N21",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N22",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N23",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N24",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N25",
+      "selected": false,
+      "status": "NOT_RUN"
+    },
+    {
+      "platform": "android",
+      "id": "N26",
+      "selected": false,
+      "status": "NOT_RUN"
+    }
+  ]
+}

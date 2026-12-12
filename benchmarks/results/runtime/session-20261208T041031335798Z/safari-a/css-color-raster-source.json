@@ -1,0 +1,19 @@
+{
+  "cropPixels": [
+    0,
+    128,
+    1024,
+    1152
+  ],
+  "original": "css-color-viewport.png",
+  "resampled": false,
+  "sha256": "c3bd4d5d838eb71c1f783ccb77f16298a3ea867e7864ea914c54444a32dc2fc4",
+  "sourceColorChunks": {
+    "cICP": [
+      12,
+      13,
+      0,
+      1
+    ]
+  }
+}

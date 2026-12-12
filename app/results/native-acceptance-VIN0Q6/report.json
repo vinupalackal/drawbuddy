@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-12-12T16:17:39.052Z",
+  "options": {
+    "platform": "ios",
+    "device": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+    "preflight": false,
+    "batch": true,
+    "selected": [
+      "N01",
+      "N02",
+      "N03",
+      "N04",
+      "N05",
+      "N06",
+      "N07",
+      "N08",
+      "N09",
+      "N10",
+      "N11",
+      "N12",
+      "N13",
+      "N14",
+      "N15",
+      "N16",
+      "N17",
+      "N18",
+      "N26"
+    ]
+  },
+  "environment": {
+    "ios": {
+      "flutter": {
+        "code": 0,
+        "stdout": "{\n  \"frameworkVersion\": \"3.47.9\",\n  \"channel\": \"stable\",\n  \"repositoryUrl\": \"https://github.com/flutter/flutter.git\",\n  \"frameworkRevision\": \"c197ca5199e9ee5661e865596c9c07294dfab51c\",\n  \"frameworkCommitDate\": \"2026-10-29 10:10:20 -0400\",\n  \"engineRevision\": \"89c39edfdfae2949f6806e4a315c0c08522238b7\",\n  \"engineCommitDate\": \"2026-10-27 19:51:20.000Z\",\n  \"engineContentHash\": \"9e025265bef30b838c0c1b68cad19decf97048f2\",\n  \"engineBuildDate\": \"2026-10-27 13:22:45.983\",\n  \"dartSdkVersion\": \"3.13.7\",\n  \"devToolsVersion\": \"2.60.0\",\n  \"flutterVersion\": \"3.47.9\",\n  \"flutterRoot\": \"/opt/homebrew/share/flutter\"\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "xcode": {
+        "code": 0,
+        "stdout": "Xcode 27.2\nBuild version 27B52\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "simulator": {
+        "code": 0,
+        "stdout": "{\n  \"devices\" : {\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2\" : [\n      {\n        \"dataPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Developer\\/CoreSimulator\\/Devices\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\\/data\",\n        \"dataPathSize\" : 4169756672,\n        \"logPath\" : \"\\/Users\\/vinupalackal\\/Library\\/Logs\\/CoreSimulator\\/6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"udid\" : \"6E81BFF0-034D-48E3-A4FE-4F233166C534\",\n        \"lastUsedAt\" : \"2026-12-12T15:31:30Z\",\n        \"isAvailable\" : true,\n        \"logPathSize\" : 675840,\n        \"deviceTypeIdentifier\" : \"com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro\",\n        \"state\" : \"Booted\",\n        \"name\" : \"iPhone 18 Pro\"\n      }\n    ],\n    \"com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4\" : [\n\n    ]\n  }\n}\n",
+        "stderr": "",
+        "timedOut": false
+      },
+      "devices": [
+        {
+          "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+          "name": "iPhone 18 Pro",
+          "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+          "virtual": true,
+          "ready": true
+        }
+      ],
+      "selectedDevice": {
+        "id": "6E81BFF0-034D-48E3-A4FE-4F233166C534",
+        "name": "iPhone 18 Pro",
+        "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2",
+        "virtual": true,
+        "ready": true
+      }
+    }
+  },
+  "results": [
+    {
+      "platform": "ios",
+      "id": "N01",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N01",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r3f3560cd85db"
+      },
+      "buildFiles": {
+        "Runner": "5788ceddbaa54a82143913057b32c3a2163c9b7eaf60ef9461abc652b10178e9",
+        "Frameworks/App.framework/App": "e9b3c42e4daaaba7c943d5fbd29ff5cb8831ca4d29c3b16b412eb6bc36c79fe8"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r3f3560cd85db",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N01.log",
+      "timedOut": false,
+      "binarySha256": "5788ceddbaa54a82143913057b32c3a2163c9b7eaf60ef9461abc652b10178e9",
+      "evidenceDirectory": "native-acceptance-P6QchS",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N02",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N02",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r53056cbf1a9c",
+        "projectId": "a4ad26b2fd98f43e1cd0d7aeed6ee979",
+        "strokeCount": 0
+      },
+      "buildFiles": {
+        "Runner": "6eee3958d8d675cac595f3d4f4e1fc92708062cc8dfda3138117a554bb512991",
+        "Frameworks/App.framework/App": "246d8a215f9a5a3f8dfef30f99ea4f53a6af7e029bf7500b50258058878a8c4f"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r53056cbf1a9c",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N02.log",
+      "timedOut": false,
+      "binarySha256": "6eee3958d8d675cac595f3d4f4e1fc92708062cc8dfda3138117a554bb512991",
+      "evidenceDirectory": "native-acceptance-lgjMPb",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N03",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N03",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r5f8106cad4d9",
+        "projectId": "bed801a7e25ffe600111500bcb08f747",
+        "strokeCount": 2
+      },
+      "buildFiles": {
+        "Runner": "d2c249a6eb0564a939159e98ebacac7b96f1233490711d3ac17dffc9e52fbdd4",
+        "Frameworks/App.framework/App": "c0664c34b68849d8423c96af22672dfb5b2ae5ccca4f6134eca06d41f80f0e8d"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r5f8106cad4d9",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N03.log",
+      "timedOut": false,
+      "binarySha256": "d2c249a6eb0564a939159e98ebacac7b96f1233490711d3ac17dffc9e52fbdd4",
+      "evidenceDirectory": "native-acceptance-FDtAhy",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N04",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N04",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.rd067ead2a64c",
+        "projectId": "912221dbaee09af5575b02c1e5042ffd",
+        "strokeCount": 1
+      },
+      "buildFiles": {
+        "Runner": "23149005e71417f978392cfdc7d29d14e011cf174381751e5f78251497d57524",
+        "Frameworks/App.framework/App": "3c29f78821be0b9a9c8f4ed1fd125791b001ba160930516c042dcd8cb456a0fe"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rd067ead2a64c",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N04.log",
+      "timedOut": false,
+      "binarySha256": "23149005e71417f978392cfdc7d29d14e011cf174381751e5f78251497d57524",
+      "evidenceDirectory": "native-acceptance-F79Nxn",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N05",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N05",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r7af5b9043b0c",
+        "projectId": "3f26efee5ee8e2a28e697c5390d5f847",
+        "strokeCount": 1
+      },
+      "buildFiles": {
+        "Runner": "7dfe906a1dd43a55f12475f17960a98a32c3335c1234f60d4afe104405f5c8e9",
+        "Frameworks/App.framework/App": "94396f0e8181e5636459b2d2fa878c9895bfbbca1f1593ad6391b8fe162c6844"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r7af5b9043b0c",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N05.log",
+      "timedOut": false,
+      "binarySha256": "7dfe906a1dd43a55f12475f17960a98a32c3335c1234f60d4afe104405f5c8e9",
+      "evidenceDirectory": "native-acceptance-PKwO0j",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N06",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N06",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r847070131357",
+        "projectId": "0d8e20d0f89bbc8c6b1ea9103c2d857b",
+        "strokeCount": 1
+      },
+      "buildFiles": {
+        "Runner": "2377f70e6f943505e1222b90e367d651375fd6cf6b1ad42af376de3c0f610eea",
+        "Frameworks/App.framework/App": "18bebcd977342a4fccd3a05f4598f9cee2ba6d4df7f017ef89505f22fa125035"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r847070131357",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N06.log",
+      "timedOut": false,
+      "binarySha256": "2377f70e6f943505e1222b90e367d651375fd6cf6b1ad42af376de3c0f610eea",
+      "evidenceDirectory": "native-acceptance-GIS45b",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N07",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified.",
+      "buildFiles": {
+        "Runner": "1971d4f0fbd8f9a28252623c94d0980c297a8ea49b79a82a5c7c955762a33017",
+        "Frameworks/App.framework/App": "8027293885d033782d0b40bcdd2acd6b160bb788e3df0848fe0d57894ab6a5cd"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.recea865bf01c",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-g44jlI",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 1
+    },
+    {
+      "platform": "ios",
+      "id": "N08",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N08",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.rfcf6e4a27fa2",
+        "projectId": "a02301dde02b1cd28e410453c9fb277b",
+        "logicalSize": [
+          402,
+          874
+        ],
+        "dpr": 3,
+        "textScale": 1,
+        "safeArea": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "canvas": [
+          12,
+          294,
+          378,
+          457.33333333333326
+        ],
+        "strokeCount": 0
+      },
+      "buildFiles": {
+        "Runner": "5fb259c81fbcfef79151ea72966854d2b4e5ae69f55da0ef145a96b9fa47c197",
+        "Frameworks/App.framework/App": "786e3cdb1bd14966a909793be1f1efc8382a55ce01ba621465edfd61b8dd13cf"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rfcf6e4a27fa2",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N08.log",
+      "timedOut": false,
+      "binarySha256": "5fb259c81fbcfef79151ea72966854d2b4e5ae69f55da0ef145a96b9fa47c197",
+      "screenshot": {
+        "path": "ios-N08.png",
+        "sha256": "50527400490f0213fa47047bc420ffd14e66e234eb1ed9392df9228a0e450fe5",
+        "kind": "in-scenario isolated app screenshot"
+      },
+      "evidenceDirectory": "native-acceptance-W0P9CV",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N09",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified.",
+      "buildFiles": {
+        "Runner": "24c00279f77323f8169b8d92adf0f4f27d22c312a914ed2f0253a6cb7090fa66",
+        "Frameworks/App.framework/App": "ffa705972f79faeb047ad5c64ac80973e388f6bddfec87372d0999ea62a59a3a"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rc279c6492760",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-jlvtEK",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 1
+    },
+    {
+      "platform": "ios",
+      "id": "N10",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N10",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r4f0ae4a24d7b",
+        "projectId": "ae4823c1dfe0b64d9574f4f17c8ee743",
+        "logicalSize": [
+          402,
+          874
+        ],
+        "dpr": 3,
+        "textScale": 1,
+        "safeArea": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "canvas": [
+          12,
+          294,
+          378,
+          457.33333333333326
+        ],
+        "strokeCount": 0
+      },
+      "buildFiles": {
+        "Runner": "6289531c1dfadad00200677b3fac9880c66f3004ae3c781b649bd88b23c23292",
+        "Frameworks/App.framework/App": "de8876fdb89bd77274f2bf0b51344faaf4e7c228e9e9945aa5f58bdaee9d8d05"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r4f0ae4a24d7b",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N10.log",
+      "timedOut": false,
+      "binarySha256": "6289531c1dfadad00200677b3fac9880c66f3004ae3c781b649bd88b23c23292",
+      "screenshot": {
+        "path": "ios-N10.png",
+        "sha256": "50527400490f0213fa47047bc420ffd14e66e234eb1ed9392df9228a0e450fe5",
+        "kind": "in-scenario isolated app screenshot"
+      },
+      "evidenceDirectory": "native-acceptance-Vquvh4",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N11",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified.",
+      "buildFiles": {
+        "Runner": "e97419c7b8ad974f8c17903c318ddbef4566b80b3074b6a8f24bc10db4803c02",
+        "Frameworks/App.framework/App": "fb4077951499a13cef0a0938054663231e35b7462c134c05899815003187dcd7"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r18c99118fd8b",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-kxrttt",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 1
+    },
+    {
+      "platform": "ios",
+      "id": "N12",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N12",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.rc6f67b386c1e",
+        "projectId": "862afac2ce444484768d3a3b0e77d286",
+        "strokeCount": 2
+      },
+      "buildFiles": {
+        "Runner": "90c6b66ae9e9ead882f249cd7bc26fc361afa0b7d6169903864bd1062efb4f2b",
+        "Frameworks/App.framework/App": "25a85eaa92714b32c9e8521c531d58a2d00fa319a607f77b4baaf318c0c8a37d"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rc6f67b386c1e",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N12.log",
+      "timedOut": false,
+      "binarySha256": "90c6b66ae9e9ead882f249cd7bc26fc361afa0b7d6169903864bd1062efb4f2b",
+      "evidenceDirectory": "native-acceptance-9mloTr",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N13",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N13",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.r3156dfb279ce",
+        "projectId": "a0583364fabdbb3e5cc58adad825dd94",
+        "revision": 1,
+        "snapshot": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"a0583364fabdbb3e5cc58adad825dd94\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T16:23:45.621998Z\\\",\\\"modified\\\":\\\"2026-12-12T16:23:46.456399Z\\\",\\\"revision\\\":1,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"49869eb2bd2196a7c50790aa647fb216\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"05050ca509b8d4d88f1979f5c560e5a3\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[1024000000,1024000000],[1280000000,1194666667]]}]}]}\",\"crc32\":\"cc294303\"}",
+        "strokeCount": 1
+      },
+      "buildFiles": {
+        "Runner": "e61da636d53154410e4f04f88f69e34aaedbc83e7bdcb4c09a39d83356019f07",
+        "Frameworks/App.framework/App": "1c202724e39f57890d5e687cd7b57949ae1ede36f7ca55c8934dc04f2c7f67e6"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r3156dfb279ce",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N13.log",
+      "timedOut": false,
+      "binarySha256": "e61da636d53154410e4f04f88f69e34aaedbc83e7bdcb4c09a39d83356019f07",
+      "evidenceDirectory": "native-acceptance-Dlg3Kf",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N14",
+      "selected": true,
+      "status": "PASS",
+      "evidence": {
+        "scenario": "N14",
+        "completed": true,
+        "applicationId": "app.drawbuddy.acceptance.rd4b0978e399d",
+        "projectId": "cadb37e08b8cf124e25efd61c02e021b",
+        "revision": 1,
+        "snapshot": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"cadb37e08b8cf124e25efd61c02e021b\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T16:24:08.905861Z\\\",\\\"modified\\\":\\\"2026-12-12T16:24:09.721810Z\\\",\\\"revision\\\":1,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"339d47337ab85995889f7446e800f361\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"622f98a2c18acabfedf3ccca8075f65b\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[1024000000,1024000000],[1280000000,1194666667]]}]}]}\",\"crc32\":\"a5730faa\"}",
+        "strokeCount": 1
+      },
+      "buildFiles": {
+        "Runner": "7e9b54c67aa9a46e0d5ca618709f9ed87418b83b349aa4ddcca678851baaafe8",
+        "Frameworks/App.framework/App": "e49ad754aab7b85fc0bc55847aa86abd6522ca56474901311bc4844e86b54b52"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rd4b0978e399d",
+      "harness": "Integration",
+      "target": "Native simulator",
+      "input": "Flutter integration-generated input",
+      "log": "ios-N14.log",
+      "timedOut": false,
+      "binarySha256": "7e9b54c67aa9a46e0d5ca618709f9ed87418b83b349aa4ddcca678851baaafe8",
+      "evidenceDirectory": "native-acceptance-um2toJ",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N15",
+      "selected": true,
+      "status": "FAIL",
+      "reason": "/var/folders/nh/jgb48t4966n9r2gmkdryjp0h0000gn/T/draw-buddy-native-MN7YGI/app/ios/NativeAcceptanceUITests.swift:19: error: -[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery] : XCTAssertTrue failed",
+      "diagnostic": {
+        "stage": "test assertion",
+        "classification": "test assertion",
+        "firstError": "/var/folders/nh/jgb48t4966n9r2gmkdryjp0h0000gn/T/draw-buddy-native-MN7YGI/app/ios/NativeAcceptanceUITests.swift:19: error: -[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery] : XCTAssertTrue failed",
+        "test": "Test Case '-[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery]' started.",
+        "interactionReached": false,
+        "evidenceFile": "ios-N15-xctest.log"
+      },
+      "timedOut": false,
+      "buildFiles": {
+        "Runner": "fe7c57499a90528c1938edadcf4a49b2da5c87740292e5c4413e22d554cdb22e",
+        "Frameworks/App.framework/App": "50138adbb92f606e951352ab089a36b19b071caca702ea077b9ea6ead6c8cf35"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r84c2cf1bd246",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-Q5n1GJ",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 1
+    },
+    {
+      "platform": "ios",
+      "id": "N16",
+      "selected": true,
+      "status": "BLOCKED_UNSUPPORTED",
+      "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+      "reason": "Lifecycle and saved revision assertions executed. Independent durable checksum and writer lease verification remain incomplete.",
+      "buildFiles": {
+        "Runner": "4b06236ce3c8a882779d766953f50372a0897c7e8717bb15fa9dad6eac5589ec",
+        "Frameworks/App.framework/App": "63b8b908de9fe0863928042e58947575cdb1c5c82863d3c16b482965c79f1746"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rcf1838a67ad1",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-Ha7s7m",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 1
+    },
+    {
+      "platform": "ios",
+      "id": "N17",
+      "selected": true,
+      "status": "PASS",
+      "binarySha256": "2481e3cd1d6d6e702a6e00c51d1c108286de65252b4f8946b7e3aa3a996a3bc4",
+      "evidence": {
+        "termination": "XCUITest verified notRunning",
+        "relaunch": "XCUITest verified Home"
+      },
+      "buildFiles": {
+        "Runner": "2481e3cd1d6d6e702a6e00c51d1c108286de65252b4f8946b7e3aa3a996a3bc4",
+        "Frameworks/App.framework/App": "3265abddfbd5355287493ff4642675f283388911f4f3d4a88df144d7b96d7fa0"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.rdf9ce0f0656b",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-gLXEAt",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    },
+    {
+      "platform": "ios",
+      "id": "N18",
+      "selected": true,
+      "status": "BLOCKED_ENVIRONMENT",
+      "reason": "ENOENT: no such file or directory, open '/Users/vinupalackal/Library/Developer/CoreSimulator/Devices/6E81BFF0-034D-48E3-A4FE-4F233166C534/data/Containers/Data/Application/01048F58-A292-4B6E-AD2A-49F4B6E4EB23/Library/Application Support/draw-buddy-projects/c0f2c51d813e290d1a14e1c51bbefdf5.project'",
+      "evidenceDirectory": "native-acceptance-w5DdKh",
+      "applicationIdentity": "app.drawbuddy.acceptance.r6c869a41bb65",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 1
+    },
+    {
+      "platform": "ios",
+      "id": "N26",
+      "selected": true,
+      "status": "PASS",
+      "binarySha256": "0e6ee7291cbfb996623fca338090b31e8fd18fd717aed8e48c4c053bc6eafef0",
+      "evidence": {
+        "picker": "system Cancel exercised",
+        "projectFiles": 0
+      },
+      "buildFiles": {
+        "Runner": "0e6ee7291cbfb996623fca338090b31e8fd18fd717aed8e48c4c053bc6eafef0",
+        "Frameworks/App.framework/App": "780caa52d31ffb35d2f6b7d4698aed1d502b8a6306ca0c67c9bf18332c986862"
+      },
+      "applicationIdentity": "app.drawbuddy.acceptance.r5e0ea8369a47",
+      "harness": "Native driver",
+      "target": "Native simulator",
+      "input": "OS-injected input",
+      "evidenceDirectory": "native-acceptance-aJJOSi",
+      "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+      "exitCode": 0
+    }
+  ],
+  "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c"
+}

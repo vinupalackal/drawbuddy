@@ -1,0 +1,324 @@
+{
+  "mode": "full",
+  "stages": [
+    {
+      "name": "release-bundle-validation",
+      "status": "PASS"
+    },
+    {
+      "name": "local-server-startup",
+      "status": "PASS"
+    },
+    {
+      "name": "http-entry-point",
+      "status": "PASS"
+    },
+    {
+      "name": "required-assets",
+      "status": "PASS"
+    }
+  ],
+  "browsers": {
+    "chrome": {
+      "tests": [
+        {
+          "name": "startup-theme",
+          "status": "FAIL",
+          "error": {
+            "name": "Error",
+            "message": "Timed out: visible semantics: Dark theme",
+            "stack": "Error: Timed out: visible semantics: Dark theme\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:52:9)\n    at async click (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:86:15)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:222:9\n    at async acceptanceStage (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/acceptance_diagnostics.mjs:10:18)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:219:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:199:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:210:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:488:36"
+          }
+        },
+        {
+          "name": "draw-save",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "tools-history-layers",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "save-failure-retry",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "image-exports",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "reload-reopens",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "competing-tab",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "project-management",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "editable-backup-import",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "predecessor-recovery",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        },
+        {
+          "name": "responsive",
+          "status": "NOT_RUN",
+          "reason": "Earlier required step or browser startup failed."
+        }
+      ],
+      "stages": [
+        {
+          "name": "browser-launch",
+          "status": "PASS"
+        },
+        {
+          "name": "browser-session",
+          "status": "PASS"
+        },
+        {
+          "name": "page-navigation",
+          "status": "PASS"
+        },
+        {
+          "name": "flutter-bootstrap",
+          "status": "PASS"
+        },
+        {
+          "name": "application-readiness",
+          "status": "PASS"
+        },
+        {
+          "name": "initial-semantic-interaction",
+          "status": "PASS"
+        },
+        {
+          "name": "theme-switching",
+          "status": "FAIL",
+          "error": {
+            "name": "Error",
+            "message": "Timed out: visible semantics: Dark theme",
+            "stack": "Error: Timed out: visible semantics: Dark theme\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:52:9)\n    at async click (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:86:15)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:222:9\n    at async acceptanceStage (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/acceptance_diagnostics.mjs:10:18)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:219:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:199:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:210:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:488:36"
+          }
+        }
+      ],
+      "diagnostics": [
+        {
+          "type": "launch-request",
+          "options": {
+            "executablePath": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "headless": false,
+            "timeout": 30000
+          }
+        },
+        {
+          "type": "browser-launched",
+          "version": "158.0.8127.108"
+        },
+        {
+          "type": "navigation-started",
+          "url": "http://127.0.0.1:54984/"
+        },
+        {
+          "type": "navigation",
+          "url": "http://127.0.0.1:54984/",
+          "status": 200
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Settings",
+          "at": "2026-12-09T01:30:01.542Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "Settings",
+          "x": 1180,
+          "y": 28,
+          "at": "2026-12-09T01:30:01.543Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "Settings",
+          "at": "2026-12-09T01:30:01.554Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "System theme",
+          "at": "2026-12-09T01:30:01.554Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-pointer",
+          "label": "System theme",
+          "x": 1184,
+          "y": 100,
+          "at": "2026-12-09T01:30:01.609Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-complete",
+          "label": "System theme",
+          "at": "2026-12-09T01:30:01.621Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "semantic-action-start",
+          "label": "Dark theme",
+          "at": "2026-12-09T01:30:01.621Z",
+          "test": "startup-theme"
+        },
+        {
+          "type": "cleanup-started"
+        },
+        {
+          "type": "page-closed",
+          "url": "http://127.0.0.1:54984/"
+        },
+        {
+          "type": "context-closed",
+          "at": "2026-12-09T01:30:19.853Z"
+        },
+        {
+          "type": "browser-disconnected"
+        }
+      ],
+      "identity": {
+        "name": "chrome",
+        "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+        "engine": "Blink",
+        "isolation": "Playwright browser context",
+        "version": "158.0.8127.108",
+        "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+      },
+      "failure": {
+        "name": "Error",
+        "message": "Timed out: visible semantics: Dark theme",
+        "stack": "Error: Timed out: visible semantics: Dark theme\n    at poll (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:52:9)\n    at async click (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:86:15)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:222:9\n    at async acceptanceStage (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/acceptance_diagnostics.mjs:10:18)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:219:7\n    at async test (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:199:20)\n    at async suite (file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:210:5)\n    at async file:///Users/vinupalackal/Project-Home/drawbuddy/app/tool/browser_acceptance.mjs:488:36"
+      },
+      "currentUrl": "http://127.0.0.1:54984/"
+    }
+  },
+  "files": {
+    ".last_build_id": "0528c8bd7103b02ae6d5bea97f63c0ffb5ef6650e5e23116b0d679ac051dda96",
+    "assets/AssetManifest.bin": "f566cc6fccc657365c0197accf3a7d6f80f85209ff666ff774f4dcbc524aa842",
+    "assets/AssetManifest.bin.json": "937f7ce783516c54a2bd2007cf32b7dd921c477ddac5ffe8112c6131e43d80a3",
+    "assets/FontManifest.json": "fc9ee87dd76174c0937f58e64b881d8a2c46968a386f9f9be60bc18b8a0bb0c6",
+    "assets/NOTICES": "fc597e092fece9d76805b1f845b08b2a9ddea19053f865285588423b1defee34",
+    "assets/fonts/MaterialIcons-Regular.otf": "5b4e8e9fc14afd8561313c781f0424156236b72db152d1c69dad1cd3e0ce201e",
+    "assets/fonts/fallback/Roboto-Regular.ttf": "79e851404657dac2106b3d22ad256d47824a9a5765458edb72c9102a45816d95",
+    "assets/shaders/ink_sparkle.frag": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+    "assets/shaders/stretch_effect.frag": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+    "canvaskit/canvaskit.js": "bb559f6080c7d312ac2a912b4abec9f68ff3d3022d4a603c7796b9b31460642b",
+    "canvaskit/canvaskit.js.symbols": "384f80b392972c83fd4f262527e3d06215a297d33ed59732c726721e9d9311bd",
+    "canvaskit/canvaskit.wasm": "fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3",
+    "canvaskit/chromium/canvaskit.js": "6018b12bd8ed37e6952eee72d59c1cf7ad707ccdb74a0a45190010f77edd9068",
+    "canvaskit/chromium/canvaskit.js.symbols": "31c86fac6042dd8b756150832c1d15495d0d07742e2718f75dbdde5a5a91455e",
+    "canvaskit/chromium/canvaskit.wasm": "ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf",
+    "canvaskit/skwasm.js": "71d7d3e34bf71b52bdba3b588b103bba8148ba28de5754083e01b3398e7a6e1c",
+    "canvaskit/skwasm.js.symbols": "9137f1a3ae744dea575043abfc6e063a047e910e6dab1ee53e496c975d1c033e",
+    "canvaskit/skwasm.wasm": "e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1",
+    "canvaskit/skwasm_heavy.js": "cec554b46ddcf4c0e63d799e0556d546f42d2c3f69316fb4f67ed776f6104558",
+    "canvaskit/skwasm_heavy.js.symbols": "b6b79ed497e11d4cd13cc46724f9e289eacc744d2d185e31c72d595cdf62772b",
+    "canvaskit/skwasm_heavy.wasm": "565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635",
+    "canvaskit/webparagraph/canvaskit.js": "3110e3e4d9b7b5657d336f253aaca8acca5777cde9319fb69ac302d6ff5a8b23",
+    "canvaskit/webparagraph/canvaskit.js.symbols": "44d6c47919106235cf32252252490cdf798d907ee874ba343ab53dc94bc2a9dc",
+    "canvaskit/webparagraph/canvaskit.wasm": "0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254",
+    "canvaskit/wimp.js": "8fd8a47480c6eb0a374d159912d0b3fb15661b41f5c113ecdd39c2f01f2bee46",
+    "canvaskit/wimp.js.symbols": "b4907ebd33131302a8cd99f7c55f52357bdfde04f421b605a616ba8764ae1de4",
+    "canvaskit/wimp.wasm": "e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c",
+    "favicon.png": "7ab2525f4b86b65d3e4c70358a17e5a1aaf6f437f99cbcc046dad73d59bb9015",
+    "flutter.js": "2beb1ce6b159c71540aa66030af1d7964b6a92377cc78473745e02f97b74effe",
+    "flutter_bootstrap.js": "c1d09d875a43e97e7e60aa5f88e2dddaef8ed57c00335223a3776c5df4d91307",
+    "flutter_service_worker.js": "a131df5ca46154cc4eb79044f7f5a14029c2f8bfccf8cef34e3ec3b5a9f5a88c",
+    "icons/Icon-192.png": "3dce99077602f70421c1c6b2a240bc9b83d64d86681d45f2154143310c980be3",
+    "icons/Icon-512.png": "baccb205ae45f0b421be1657259b4943ac40c95094ab877f3bcbe12cd544dcbe",
+    "icons/Icon-maskable-192.png": "d2c842e22a9f4ec9d996b23373a905c88d9a203b220c5c151885ad621f974b5c",
+    "icons/Icon-maskable-512.png": "6aee06cdcab6b2aef74b1734c4778f4421d2da100b0ff9e52b21b55240202929",
+    "image_export.js": "a30407411d65aa90f0cacc6beb434f443cb3406d9e0adcee5e971c60d492b137",
+    "index.html": "6699f5449a5716fae0ed03e5beaa77f7e80d9ea18f7d561f20131f0269db29ac",
+    "main.dart.js": "a2458ac7e27b2bd9fdc09ab24589348cf6bd97e13e8a3a9fea8bcf4dfcf2d4f0",
+    "manifest.json": "11d597c33ae81632ea13d055bab6898ad2b22e029996ced029fd6642e3bb8109",
+    "project_store.js": "8e216db2414e83dd224b06ad708b51ec702bbaad1efd810c13557260bb7d3338",
+    "version.json": "8a3d888a0a0e855e84a9599eef956bd9758100296bfde7b9858c582d2530437c"
+  },
+  "release": "5f7bd1c7892a0267d9183f3e4a36e7999e926252fbd48974921b9357f946f26a",
+  "entryPoint": {
+    "name": "index.html",
+    "status": 200,
+    "contentType": "text/html"
+  },
+  "assets": [
+    {
+      "name": "flutter_bootstrap.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "main.dart.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "project_store.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "image_export.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/canvaskit.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/canvaskit.wasm",
+      "status": 200,
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "canvaskit/chromium/canvaskit.js",
+      "status": 200,
+      "contentType": "text/javascript"
+    },
+    {
+      "name": "canvaskit/chromium/canvaskit.wasm",
+      "status": 200,
+      "contentType": "application/wasm"
+    },
+    {
+      "name": "assets/fonts/fallback/Roboto-Regular.ttf",
+      "status": 200,
+      "contentType": "font/ttf"
+    },
+    {
+      "name": "assets/fonts/MaterialIcons-Regular.otf",
+      "status": 200,
+      "contentType": "font/otf"
+    },
+    {
+      "name": "assets/FontManifest.json",
+      "status": 200,
+      "contentType": "application/json"
+    }
+  ]
+}

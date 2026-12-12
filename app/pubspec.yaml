@@ -1,0 +1,27 @@
+name: draw_buddy
+description: Guest-first drawing and authored learning.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  draw_domain:
+    path: ../packages/draw_domain
+  drawing_engine:
+    path: ../packages/drawing_engine
+  platform_adapters:
+    path: ../packages/platform_adapters
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true

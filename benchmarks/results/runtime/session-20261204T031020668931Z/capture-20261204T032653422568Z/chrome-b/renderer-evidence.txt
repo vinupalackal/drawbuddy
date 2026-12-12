@@ -1,0 +1,18 @@
+{
+  "identity": {
+    "name": "chrome",
+    "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "version": "158.0.8127.108",
+    "engine": "Blink",
+    "isolation": "Playwright browser context",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "renderer": "UNVERIFIED",
+  "fallback": "UNVERIFIED",
+  "drawCalls": [],
+  "supportingResources": [
+    "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.js",
+    "http://127.0.0.1:8765/b/canvaskit/chromium/canvaskit.wasm"
+  ],
+  "limits": "Review runtime stacks; resources alone do not establish renderer identity. No alternate profile was exercised."
+}

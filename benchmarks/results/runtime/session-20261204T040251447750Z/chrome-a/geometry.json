@@ -1,0 +1,40 @@
+{
+  "layout": "borderless calibration-only 512 CSS px at origin",
+  "css": {
+    "x": 0,
+    "y": 0,
+    "width": 512,
+    "height": 512
+  },
+  "deviceCrop": [
+    0,
+    0,
+    512,
+    512
+  ],
+  "dpr": 1,
+  "logical": [
+    2048,
+    2048
+  ],
+  "logicalToCss": [
+    0.25,
+    0.25
+  ],
+  "cssToScreenshot": 1,
+  "backingStore": [
+    512,
+    512
+  ],
+  "context": {
+    "alpha": true,
+    "colorSpace": "srgb",
+    "colorType": "unorm8",
+    "desynchronized": false,
+    "toneMapping": {
+      "mode": "standard"
+    },
+    "willReadFrequently": false
+  },
+  "visualViewportScale": 1
+}

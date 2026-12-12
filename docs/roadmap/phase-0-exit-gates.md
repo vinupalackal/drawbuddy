@@ -1,0 +1,20 @@
+# Phase 0 exit gates
+
+**Current state: product foundation accepted, synchronized and archived.** Earlier [Phase 0 exploration](../architecture/exploration-report.md) and its acceptance evidence remain the baseline. The apply is limited to specification work. Product execution and benchmarks remain NOT_RUN.
+
+| Gate | State | Required owner decision or evidence |
+| --- | --- | --- |
+| G0 • Scope and review package | Documented | Web-only, all-ages hybrid scope is confirmed. Review package includes canonical counts, legacy dispositions, risk scenarios and benchmark protocol. |
+| G1 • Product policies | Scoped approvals recorded; detailed review pending | Review guest/offline scope, authored content, editable recovery, single-writer and update guarantees, AI/sync/social sequencing and paper activities. Record owner, date and conditions in the [canonical register](../decisions/register.md). |
+| G2 • Legacy reconciliation | Complete; historical draft precedence documented | Approve the disposition of the two legacy drafts and how to update project context in the successor workflow. Do not apply legacy tasks as a proxy for approval. [Reconciliation plan](../architecture/openspec-reconciliation.md) |
+| G3 • Benchmark authorization | Benchmark execution authorized; local builds passed; browser and hardware evidence blocked | Verify hardware access and actual environment metadata, and approve the detailed measurement protocol, workload inputs, release profiles, security boundaries, toolchain and measurement ownership. Category weights are approved; metric-level interpretation and production thresholds remain open. Only an explicitly authorized subsequent change may create prototypes. [Benchmark plan](../testing/architecture-benchmark-plan.md) |
+| G4 • Stack selection | NOT_RUN | Review comparable results and agree candidate selection, fallback, storage/coordination choices and limits. Resolve exceptions and untested browser combinations. |
+| G5 • Foundation handoff | Complete at specification level | Record accepted scope and spec deltas, confirmed dependencies, prioritized scenarios and task ownership. Gate downstream application implementation on accepted architecture and an approved OpenSpec apply. |
+
+## Recommended next OpenSpec change
+
+The owner accepted the [product foundation package](../../openspec/changes/archive/2026-12-02-draw-buddy-product-foundation/proposal.md) and its [acceptance gates](../../openspec/changes/archive/2026-12-02-draw-buddy-product-foundation/review-gates.md). The scoped approvals are in the [decision ledger](../decisions/register.md). Review the [specification transition](../../openspec/changes/archive/2026-12-02-draw-buddy-product-foundation/specification-transition.md) for canonical precedence. The [benchmark handoff](../../openspec/changes/archive/2026-12-02-draw-buddy-product-foundation/benchmark-handoff.md) supports the [benchmark proposal](../../openspec/changes/draw-buddy-architecture-benchmark/proposal.md), which is ready for review. Benchmark-only execution is authorized. Controlled methodology and evidence retention are recorded; actual-renderer calibration and host conditions remain open. See the [partial benchmark report](../../benchmarks/results/report.md) for the blocked evidence. Keep framework selection contingent on evidence. Sketch successor changes for drawing, persistence, guided content and web acceptance using the [development roadmap](development.md). Connected AI and sync need their own requirements and approvals.
+
+## Blockers and verification scope
+
+Approval is still required for proposed product behavior, legacy disposition, benchmark execution, architecture and application work. No app tests or prototypes exist in this workspace. Availability and exact environment metadata for the approved device categories, content rights and starter scope, browser storage guarantees, authorization and privacy policy and CI evidence ownership remain open. The workspace has no Git metadata, so normal Git status and tracked diff checks cannot establish a repository baseline. This does not prevent document validation or strict OpenSpec syntax validation.

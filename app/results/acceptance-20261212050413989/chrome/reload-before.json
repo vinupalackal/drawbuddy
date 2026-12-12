@@ -1,0 +1,196 @@
+{
+  "inventory": {
+    "viewport": {
+      "width": 1200,
+      "height": 900,
+      "dpr": 1
+    },
+    "controls": [
+      {
+        "name": "Save your work and reopen Draw Buddy to use offline mode.",
+        "role": "status",
+        "tag": "output",
+        "left": 794.609375,
+        "top": 875.5,
+        "width": 405.390625,
+        "height": 24.5,
+        "rejection": null,
+        "match": false,
+        "x": 997,
+        "y": 887
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload imageDismiss",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload imageDismiss",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": "alertdialog",
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 388,
+        "width": 232,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 404
+      },
+      {
+        "name": "2048 × 2048 pixels",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 436,
+        "width": 232,
+        "height": 20,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 446
+      },
+      {
+        "name": "2048 × 2048 pixels",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 436,
+        "width": 232,
+        "height": 20,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 446
+      },
+      {
+        "name": "Cancel",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 487.08203125,
+        "top": 480,
+        "width": 67.1875,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 520,
+        "y": 496
+      },
+      {
+        "name": "Download image",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 562.2767333984375,
+        "top": 480,
+        "width": 153.71875,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 639,
+        "y": 496
+      },
+      {
+        "name": "Dismiss",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      }
+    ],
+    "target": null
+  },
+  "row": {
+    "id": "7d132353e05110bbc74afbc04f003d2b",
+    "name": "Untitled",
+    "revision": 9,
+    "modified": "2026-12-12T05:04:21.015Z",
+    "text": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"7d132353e05110bbc74afbc04f003d2b\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T05:04:16.321Z\\\",\\\"modified\\\":\\\"2026-12-12T05:04:21.015Z\\\",\\\"revision\\\":9,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"4d034fcf17822f7c6abdceae71c2e71c\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"a8c3d3590758c1e37641d948f4f69c19\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[674766128,995235955],[687350397,1004224719],[699934667,1013213483],[712518937,1022202247],[725103206,1031191011],[737687476,1040179775],[750271746,1049168539],[762856015,1058157303],[775440285,1067146067]]}]},{\\\"id\\\":\\\"0a96c5cc02448b0b2fedf9c51fff00a6\\\",\\\"name\\\":\\\"Layer 2\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"6848b71d33fcd09d02638f35c6092495\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":true,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]},{\\\"id\\\":\\\"319cb2c541fe7b3eff0da5b2ac2714a5\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]},{\\\"id\\\":\\\"99c391f144ca9d8f082e8cec804dd513\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]}]}]}\",\"crc32\":\"e0860a52\"}",
+    "previous": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"7d132353e05110bbc74afbc04f003d2b\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-12T05:04:16.321Z\\\",\\\"modified\\\":\\\"2026-12-12T05:04:20.519Z\\\",\\\"revision\\\":8,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"4d034fcf17822f7c6abdceae71c2e71c\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"a8c3d3590758c1e37641d948f4f69c19\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[674766128,995235955],[687350397,1004224719],[699934667,1013213483],[712518937,1022202247],[725103206,1031191011],[737687476,1040179775],[750271746,1049168539],[762856015,1058157303],[775440285,1067146067]]}]},{\\\"id\\\":\\\"0a96c5cc02448b0b2fedf9c51fff00a6\\\",\\\"name\\\":\\\"Layer 2\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"6848b71d33fcd09d02638f35c6092495\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":true,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]},{\\\"id\\\":\\\"319cb2c541fe7b3eff0da5b2ac2714a5\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]}]}]}\",\"crc32\":\"b343401c\"}"
+  },
+  "originalTimeOrigin": 1797051854486.3,
+  "writer": {
+    "observedAt": 1797051862754,
+    "owner": "77fcfe3f96e732bbe97228d7ae1094342ebb75a84b428a7b2f2b127d16089aaf",
+    "expiresAt": 1797051891028,
+    "active": true
+  }
+}

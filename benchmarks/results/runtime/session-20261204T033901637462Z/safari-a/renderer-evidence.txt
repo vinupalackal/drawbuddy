@@ -1,0 +1,65 @@
+{
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED",
+  "drawCalls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "@\ny@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:55301\n@http://127.0.0.1:8765/a/assets/index-VvbIyPaI.js:9:56287"
+    }
+  ],
+  "supportingResources": [],
+  "limits": "Review runtime stacks; resources alone do not establish renderer identity. No alternate profile was exercised."
+}

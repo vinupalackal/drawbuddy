@@ -1,0 +1,56 @@
+{
+  "document": {
+    "height": 2048,
+    "schema": 1,
+    "width": 2048,
+    "strokes": [
+      {
+        "points": [
+          [
+            1024,
+            1024,
+            50,
+            0
+          ]
+        ],
+        "tool": "ink",
+        "width": 40,
+        "color": "#243d8f"
+      },
+      {
+        "points": [
+          [
+            1024,
+            1024,
+            50,
+            8
+          ]
+        ],
+        "tool": "erase",
+        "width": 16,
+        "color": "#243d8f"
+      }
+    ]
+  },
+  "revision": 1,
+  "dpr": 2,
+  "candidate": "a",
+  "viewport": [
+    1200,
+    848
+  ],
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-DZdxHpru.js": "858bf3193968b421229dcc56a2b96089912735ac61c29d4d979985ddc4511412",
+      "index.html": "841ec7e3a8f672b90d71eb68f58d28cc04c3f384f50e4b4b6300cfad4ce0ded5"
+    },
+    "shared": {
+      "calibration.js": "ed40c0de989b837e20fb884b04150762e60dbd6155d86e9f7ec0a116c79329cf",
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-07-v5-safari-offset"
+  }
+}

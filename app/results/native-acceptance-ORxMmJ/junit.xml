@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="native-acceptance" tests="1" failures="0" skipped="1">
+  <testcase classname="ios" name="N08"><skipped message="BLOCKED_ENVIRONMENT: Use Flutter 3.47.9 with Dart 3.13.7 on PATH. CoreSimulator unavailable. Run in normal macOS Terminal with Device Hub and a booted simulator."/></testcase></testsuite>

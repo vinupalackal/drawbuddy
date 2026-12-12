@@ -1,0 +1,9 @@
+{
+  "status": "CAPTURED",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "cssBackground": "linear-gradient(rgb(255, 255, 255) 45%, rgb(217, 222, 240) 45%, rgb(217, 222, 240) 55%, rgb(255, 255, 255) 55%)",
+  "alpha": "visible canvas backing bitmap before CSS guide/background compositing"
+}

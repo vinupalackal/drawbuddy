@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="$FLUTTER_BASE_HREF">
+<title>Draw Buddy Flutter benchmark</title>
+</head>
+<body>
+<script type="module">
+import { flatTarget, safariOffsetProfile, safariOffsetY, whiteTarget } from './calibration.js';
+const calibration = new URLSearchParams(location.search).get('calibration');
+globalThis.dbCalibrationEnabled = calibration !== null;
+globalThis.dbCalibrationY = calibration === safariOffsetProfile ? safariOffsetY : 0;
+globalThis.dbCalibrationFlat = JSON.stringify(flatTarget);
+globalThis.dbCalibrationWhite = JSON.stringify(whiteTarget);
+globalThis.dbRecordCalibrationPaint = () => globalThis.dbCalibrationPaint?.();
+import { session, download } from './session.js';
+let active;
+globalThis.dbOpen = callback => {
+  active ??= session((document, status) => callback(JSON.stringify(document), status));
+  active.open().then(() => performance.mark('db-editor-ready')).catch(error => callback('', String(error)));
+};
+globalThis.dbApply = stroke => active.apply(JSON.parse(stroke));
+globalThis.dbUndo = () => active.undo();
+globalThis.dbRedo = () => active.redo();
+globalThis.dbDownload = () => download(active.get());
+globalThis.dbRelease = callback => active.release().catch(error => callback(String(error)));
+globalThis.dbRestore = callback => {
+  const input = document.createElement('input');
+  input.type = 'file';
+  input.accept = '.json';
+  input.onchange = async () => {
+    try {
+      const file = input.files[0];
+      if (file.size > 24 * 1024 * 1024) throw Error('Backup too large');
+      await active.restore(await file.text());
+    } catch (error) { callback(String(error)); }
+  };
+  input.click();
+};
+const script = document.createElement('script');
+script.src = 'flutter_bootstrap.js';
+document.body.append(script);
+if ('serviceWorker' in navigator) void navigator.serviceWorker.register('./bench-worker.js').catch(console.error);
+</script>
+</body>
+</html>

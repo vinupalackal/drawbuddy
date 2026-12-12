@@ -1,0 +1,446 @@
+{
+  "candidate": "a",
+  "calls": [
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    },
+    {
+      "api": "Canvas2D.arc",
+      "stack": "Error\n    at proto.<computed> [as arc] (eval at evaluate (:370:30), <anonymous>:14:88)\n    at b (http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:55530)\n    at http://127.0.0.1:8765/a/assets/index-C3wfpjpX.js:9:56920"
+    }
+  ],
+  "inputs": [
+    {
+      "type": "pointerdown",
+      "eventMs": 264.30000019073486,
+      "receiptMs": 265.5,
+      "timeOrigin": 1796356973112.9,
+      "pointerType": "mouse",
+      "candidate": "a",
+      "operation": 1,
+      "id": 1
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 264.60000014305115,
+      "receiptMs": 266.90000009536743,
+      "timeOrigin": 1796356973112.9,
+      "pointerType": "mouse",
+      "candidate": "a",
+      "operation": 1,
+      "id": 2
+    },
+    {
+      "type": "pointerdown",
+      "eventMs": 321.40000009536743,
+      "receiptMs": 321.5,
+      "timeOrigin": 1796356973112.9,
+      "pointerType": "mouse",
+      "candidate": "a",
+      "operation": 2,
+      "id": 3
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 321.40000009536743,
+      "receiptMs": 321.60000014305115,
+      "timeOrigin": 1796356973112.9,
+      "pointerType": "mouse",
+      "candidate": "a",
+      "operation": 2,
+      "id": 4
+    },
+    {
+      "type": "pointerdown",
+      "eventMs": 375.40000009536743,
+      "receiptMs": 375.60000014305115,
+      "timeOrigin": 1796356973112.9,
+      "pointerType": "mouse",
+      "candidate": "a",
+      "operation": 3,
+      "id": 5
+    },
+    {
+      "type": "pointerup",
+      "eventMs": 375.5,
+      "receiptMs": 375.7000000476837,
+      "timeOrigin": 1796356973112.9,
+      "pointerType": "mouse",
+      "candidate": "a",
+      "operation": 3,
+      "id": 6
+    }
+  ],
+  "frames": [
+    128.4,
+    136.6,
+    144.7,
+    153.5,
+    161.7,
+    170.1,
+    178.4,
+    186.8,
+    219.5,
+    227.7,
+    236.6,
+    245.1,
+    253.5,
+    261.8,
+    270.2,
+    277.8,
+    286.9,
+    295.1,
+    303.4,
+    311.8,
+    319.6,
+    328.5,
+    336.8,
+    345.1,
+    353.4,
+    361.8,
+    370.2,
+    378.5,
+    386.8,
+    395.1,
+    403.5,
+    411.8,
+    420.1,
+    428.5
+  ],
+  "errors": [],
+  "started": 134.10000014305115,
+  "timeOrigin": 1796356973112.9,
+  "paints": [
+    {
+      "operation": null,
+      "monotonicMs": 179.60000014305115,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": null,
+      "monotonicMs": 262.40000009536743,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": 1,
+      "monotonicMs": 270.40000009536743,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": 1,
+      "monotonicMs": 278,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": 2,
+      "monotonicMs": 328.80000019073486,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": 2,
+      "monotonicMs": 337.10000014305115,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": 3,
+      "monotonicMs": 378.7000000476837,
+      "timeOrigin": 1796356973112.9
+    },
+    {
+      "operation": 3,
+      "monotonicMs": 387,
+      "timeOrigin": 1796356973112.9
+    }
+  ],
+  "operation": null,
+  "ready": [
+    {
+      "startTime": 23.700000047683716,
+      "duration": 0
+    }
+  ],
+  "submissions": [
+    {
+      "startTime": 179.60000014305115,
+      "duration": 0
+    },
+    {
+      "startTime": 262.40000009536743,
+      "duration": 0
+    },
+    {
+      "startTime": 270.40000009536743,
+      "duration": 0
+    },
+    {
+      "startTime": 278,
+      "duration": 0
+    },
+    {
+      "startTime": 328.80000019073486,
+      "duration": 0
+    },
+    {
+      "startTime": 337.10000014305115,
+      "duration": 0
+    },
+    {
+      "startTime": 378.7000000476837,
+      "duration": 0
+    },
+    {
+      "startTime": 387,
+      "duration": 0
+    }
+  ],
+  "autosave": [
+    {
+      "startTime": 267,
+      "duration": 4.400000095367432
+    },
+    {
+      "startTime": 321.60000014305115,
+      "duration": 7.8999998569488525
+    },
+    {
+      "startTime": 375.7000000476837,
+      "duration": 3.6000001430511475
+    }
+  ],
+  "rendererResources": [],
+  "applicationProcessing": "not separately instrumented in the approved release builds",
+  "presentation": "unverified; automated pointer, frame callbacks and render submission are not physical display measurements",
+  "inputClock": [
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK",
+    "CONSISTENT_WITH_CAPTURE_CLOCK"
+  ],
+  "geometry": {
+    "layout": "borderless calibration-only 512 CSS px at origin",
+    "css": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512
+    },
+    "deviceCrop": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "dpr": 1,
+    "logical": [
+      2048,
+      2048
+    ],
+    "logicalToCss": [
+      0.25,
+      0.25
+    ],
+    "cssToScreenshot": 1,
+    "backingStore": [
+      512,
+      512
+    ],
+    "context": {
+      "alpha": true,
+      "colorSpace": "srgb",
+      "colorType": "unorm8",
+      "desynchronized": false,
+      "toneMapping": {
+        "mode": "standard"
+      },
+      "willReadFrequently": false
+    },
+    "visualViewportScale": 1
+  },
+  "rendererBufferObservations": [],
+  "correlations": [
+    {
+      "operation": 1,
+      "status": "OBSERVED",
+      "inputId": 2,
+      "receiptMs": 266.90000009536743,
+      "submissionMs": 270.40000009536743,
+      "timeOrigin": 1796356973112.9,
+      "receiptToSubmissionMs": 3.5,
+      "boundary": "First application paint hook after release in isolated operation window"
+    },
+    {
+      "operation": 2,
+      "status": "OBSERVED",
+      "inputId": 4,
+      "receiptMs": 321.60000014305115,
+      "submissionMs": 328.80000019073486,
+      "timeOrigin": 1796356973112.9,
+      "receiptToSubmissionMs": 7.200000047683716,
+      "boundary": "First application paint hook after release in isolated operation window"
+    },
+    {
+      "operation": 3,
+      "status": "OBSERVED",
+      "inputId": 6,
+      "receiptMs": 375.7000000476837,
+      "submissionMs": 378.7000000476837,
+      "timeOrigin": 1796356973112.9,
+      "receiptToSubmissionMs": 3,
+      "boundary": "First application paint hook after release in isolated operation window"
+    }
+  ],
+  "identity": {
+    "name": "chrome",
+    "executable": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "version": "158.0.8127.108",
+    "engine": "Blink",
+    "isolation": "Playwright browser context",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+  },
+  "rasterBounds": {
+    "x": 0,
+    "y": 0,
+    "width": 512,
+    "height": 512
+  },
+  "httpStatus": 200,
+  "fixtureHash": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+  "build": {
+    "assets": {
+      "assets/index-C3wfpjpX.js": "1d986ae91fb72b894bd1f797780f25d4fffee94a0a72249bfe669e9ca2b5f491",
+      "index.html": "fa9abf755f6bf146092f0f100b6d40492a06c316b0c9046586e8e6f479f892e1"
+    },
+    "shared": {
+      "calibration.js": "888b6fe975c3ff5af3443b41598ffd6f2c602796989c1a88287a950b858cd149",
+      "project.js": "dbf1d9b982d103d8d6f57748777016addbd6957e55127c1c94eae29d7e63e486",
+      "session.js": "6f8398045ca9b3e5522e751342387820fb56c623c1bcbe84bb2f35125e81d0c2",
+      "worker.js": "e774fa9fbdf658ddcf90e8ddd8ee5bea2b3fd154c46c67acfb684aafa390a504"
+    },
+    "release": "2026-12-04-v4-calibration"
+  },
+  "dpr": 1,
+  "viewport": [
+    1200,
+    900
+  ],
+  "diagnostics": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ],
+  "renderer": "Canvas 2D calls observed",
+  "fallback": "UNVERIFIED",
+  "fallbackEvidence": {
+    "profile": "A Canvas 2D",
+    "alternateConfigured": false,
+    "alternateExercised": false,
+    "status": "PRIMARY_OBSERVATION_ONLY",
+    "diagnostics": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      }
+    ],
+    "resources": []
+  }
+}

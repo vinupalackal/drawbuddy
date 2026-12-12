@@ -1,0 +1,42 @@
+{
+  "colors": [
+    "#ffffff",
+    "#00ff00",
+    "#00fe00",
+    "#01ff00",
+    "#02ff00",
+    "#243d8f",
+    "#d9def0",
+    "#000000"
+  ],
+  "columns": 4,
+  "dpr": 2,
+  "rows": 2,
+  "css": {
+    "y": 64,
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15",
+  "viewport": [
+    1200,
+    848
+  ],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "deviceCrop": [
+    0,
+    128,
+    1024,
+    1152
+  ],
+  "viewportSha256": "c3bd4d5d838eb71c1f783ccb77f16298a3ea867e7864ea914c54444a32dc2fc4"
+}

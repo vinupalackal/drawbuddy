@@ -1,0 +1,8 @@
+name: drawing_engine
+publish_to: none
+version: 0.1.0
+environment:
+  sdk: ^3.13.7
+dependencies:
+  draw_domain:
+    path: ../draw_domain

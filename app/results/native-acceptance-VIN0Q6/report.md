@@ -1,0 +1,49 @@
+# Native acceptance
+
+13 PASS · 4 BLOCKED_UNSUPPORTED · 1 FAIL · 1 BLOCKED_ENVIRONMENT
+
+- ios preflight selected iPhone 18 Pro (6E81BFF0-034D-48E3-A4FE-4F233166C534)
+- ios N01 PASS
+  - Evidence: [native-acceptance-P6QchS](../native-acceptance-P6QchS/report.md).
+- ios N02 PASS
+  - Evidence: [native-acceptance-lgjMPb](../native-acceptance-lgjMPb/report.md).
+- ios N03 PASS
+  - Evidence: [native-acceptance-FDtAhy](../native-acceptance-FDtAhy/report.md).
+- ios N04 PASS
+  - Evidence: [native-acceptance-F79Nxn](../native-acceptance-F79Nxn/report.md).
+- ios N05 PASS
+  - Evidence: [native-acceptance-PKwO0j](../native-acceptance-PKwO0j/report.md).
+- ios N06 PASS
+  - Evidence: [native-acceptance-GIS45b](../native-acceptance-GIS45b/report.md).
+- ios N07 BLOCKED_UNSUPPORTED — Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified.
+  - Evidence: [native-acceptance-g44jlI](../native-acceptance-g44jlI/report.md).
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N08 PASS
+  - Evidence: [native-acceptance-W0P9CV](../native-acceptance-W0P9CV/report.md).
+- ios N09 BLOCKED_UNSUPPORTED — Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified.
+  - Evidence: [native-acceptance-jlvtEK](../native-acceptance-jlvtEK/report.md).
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N10 PASS
+  - Evidence: [native-acceptance-Vquvh4](../native-acceptance-Vquvh4/report.md).
+- ios N11 BLOCKED_UNSUPPORTED — Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified.
+  - Evidence: [native-acceptance-kxrttt](../native-acceptance-kxrttt/report.md).
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N12 PASS
+  - Evidence: [native-acceptance-9mloTr](../native-acceptance-9mloTr/report.md).
+- ios N13 PASS
+  - Evidence: [native-acceptance-Dlg3Kf](../native-acceptance-Dlg3Kf/report.md).
+- ios N14 PASS
+  - Evidence: [native-acceptance-um2toJ](../native-acceptance-um2toJ/report.md).
+- ios N15 FAIL — /var/folders/nh/jgb48t4966n9r2gmkdryjp0h0000gn/T/draw-buddy-native-MN7YGI/app/ios/NativeAcceptanceUITests.swift:19: error: -[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery] : XCTAssertTrue failed
+  - Evidence: [native-acceptance-Q5n1GJ](../native-acceptance-Q5n1GJ/report.md).
+  - Stage: test assertion. Classification: test assertion. Intended interaction recorded: no.
+  - Test or assertion: Test Case '-[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery]' started.. Evidence: [ios-N15-xctest.log](ios-N15-xctest.log).
+- ios N16 BLOCKED_UNSUPPORTED — Lifecycle and saved revision assertions executed. Independent durable checksum and writer lease verification remain incomplete.
+  - Evidence: [native-acceptance-Ha7s7m](../native-acceptance-Ha7s7m/report.md).
+  - Blocker kind: IMPLEMENTATION_INCOMPLETE.
+- ios N17 PASS
+  - Evidence: [native-acceptance-gLXEAt](../native-acceptance-gLXEAt/report.md).
+- ios N18 BLOCKED_ENVIRONMENT — ENOENT: no such file or directory, open '/Users/vinupalackal/Library/Developer/CoreSimulator/Devices/6E81BFF0-034D-48E3-A4FE-4F233166C534/data/Containers/Data/Application/01048F58-A292-4B6E-AD2A-49F4B6E4EB23/Library/Application Support/draw-buddy-projects/c0f2c51d813e290d1a14e1c51bbefdf5.project'
+  - Evidence: [native-acceptance-w5DdKh](../native-acceptance-w5DdKh/report.md).
+- ios N26 PASS
+  - Evidence: [native-acceptance-aJJOSi](../native-acceptance-aJJOSi/report.md).

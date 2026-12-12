@@ -1,0 +1,42 @@
+schema: spec-driven
+
+# Project context — constraints an agent cannot infer from code
+context: |
+  Product: "DrawBuddy" — a phone/tablet app that teaches a child (ages 6–12) to draw
+  and paint any picture step by step, from a photo or a built-in drawing library.
+  Primary users: the child (drawer) and a parent (account owner, approves sharing).
+  Platforms: phones (iPhone, Android), tablets (iPad, Android) and web browsers
+  (Chrome, Edge, Safari, Firefox; installable PWA). One codebase; every feature and
+  safety rule must work on all three. Accounts and progress sync across devices.
+  The child draws on PAPER with real materials; the app guides, checks progress via
+  camera photos, and encourages. (Optional on-screen tracing is a later change.)
+  Child safety is non-negotiable: COPPA / GDPR-K compliant, no public social feed,
+  no ads, no chat with strangers, parent gate on sharing, purchases and settings.
+  Tone of every child-facing string: warm, short (≤ 15 words per sentence),
+  readable at a grade-2 level, never negative ("Let's try…" not "Wrong").
+  Every instruction must be available as read-aloud audio for early readers.
+  AI (vision + language models) is used for step generation and feedback;
+  all AI output shown to a child passes a safety filter first.
+
+rules:
+  proposal:
+    - Always state what is out of scope
+    - Call out any new data collected about the child
+  specs:
+    - Use SHALL/MUST; each requirement has at least one WHEN/THEN scenario
+    - Include a child-safety scenario for any feature that shares, stores or generates content
+  design:
+    - Say which processing runs on-device vs. in the cloud, and why
+    - Note any difference in behavior between phone, tablet and web
+  tasks:
+    - Break tasks into chunks of max 2 hours
+    - Every user-facing feature task has a matching test task
+
+operations:
+  apply:
+    guidance:
+      - Test each child-facing screen with read-aloud on and large text on
+      - Test each child-facing screen on a phone, a tablet and a desktop browser
+  archive:
+    guidance:
+      - Summarize what moved into openspec/specs/ before finishing

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="native-acceptance" tests="1" failures="0" skipped="1">
+  <testcase classname="ios" name="N07"><skipped message="BLOCKED_UNSUPPORTED: Native pinch/rotation smoke completed. Full logical geometry and synchronized input acceptance are unverified."/></testcase></testsuite>

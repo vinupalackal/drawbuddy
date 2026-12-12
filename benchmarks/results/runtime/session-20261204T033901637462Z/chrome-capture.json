@@ -1,0 +1,12 @@
+[
+  {
+    "candidate": "a",
+    "status": "REVIEW_REQUIRED",
+    "renderer": "Canvas 2D calls observed"
+  },
+  {
+    "candidate": "b",
+    "status": "REVIEW_REQUIRED",
+    "renderer": "CanvasKit-linked WebGL draw observed"
+  }
+]

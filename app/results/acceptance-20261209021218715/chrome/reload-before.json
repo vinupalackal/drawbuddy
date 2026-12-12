@@ -1,0 +1,183 @@
+{
+  "inventory": {
+    "viewport": {
+      "width": 1200,
+      "height": 900,
+      "dpr": 1
+    },
+    "controls": [
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload imageDismiss",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload imageDismiss",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready2048 × 2048 pixelsCancelDownload image",
+        "role": "alertdialog",
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      },
+      {
+        "name": "JPEG export ready",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 388,
+        "width": 232,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 404
+      },
+      {
+        "name": "2048 × 2048 pixels",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 436,
+        "width": 232,
+        "height": 20,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 446
+      },
+      {
+        "name": "2048 × 2048 pixels",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 484,
+        "top": 436,
+        "width": 232,
+        "height": 20,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 446
+      },
+      {
+        "name": "Cancel",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 487.08203125,
+        "top": 480,
+        "width": 67.1875,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 520,
+        "y": 496
+      },
+      {
+        "name": "Download image",
+        "role": "button",
+        "tag": "flt-semantics",
+        "left": 562.2767333984375,
+        "top": 480,
+        "width": 153.71875,
+        "height": 32,
+        "rejection": null,
+        "match": false,
+        "x": 639,
+        "y": 496
+      },
+      {
+        "name": "Dismiss",
+        "role": null,
+        "tag": "flt-semantics",
+        "left": 0,
+        "top": 0,
+        "width": 1200,
+        "height": 900,
+        "rejection": null,
+        "match": false,
+        "x": 600,
+        "y": 450
+      }
+    ],
+    "target": null
+  },
+  "row": {
+    "id": "5569346489bab7560ea66c00396e5c4d",
+    "name": "Untitled",
+    "revision": 9,
+    "modified": "2026-12-09T02:12:25.689Z",
+    "text": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"5569346489bab7560ea66c00396e5c4d\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-09T02:12:21.046Z\\\",\\\"modified\\\":\\\"2026-12-09T02:12:25.689Z\\\",\\\"revision\\\":9,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"39d22494f4acadde3330d5049ce93a63\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"85aa363de2178437db8b4f61a88cb2ce\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[584949502,995235955],[597533772,1004224719],[610118041,1013213483],[622702311,1022202247],[635286580,1031191011],[647870850,1040179775],[660455120,1049168539],[673039389,1058157303],[685623659,1067146067]]}]},{\\\"id\\\":\\\"cd4431a512f91b244345a6152657f6ca\\\",\\\"name\\\":\\\"Layer 2\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"d86682b9c230f997c7b9c51fd10c79f1\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":true,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]},{\\\"id\\\":\\\"919009a055c314181a903fa7efcac0ad\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]},{\\\"id\\\":\\\"afd14488efc3d586cae12c065bb8a1a5\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]}]}]}\",\"crc32\":\"67a4e218\"}",
+    "previous": "{\"project\":\"{\\\"schema\\\":1,\\\"id\\\":\\\"5569346489bab7560ea66c00396e5c4d\\\",\\\"name\\\":\\\"Untitled\\\",\\\"created\\\":\\\"2026-12-09T02:12:21.046Z\\\",\\\"modified\\\":\\\"2026-12-09T02:12:25.192Z\\\",\\\"revision\\\":8,\\\"contentId\\\":null,\\\"width\\\":2048,\\\"height\\\":2048,\\\"layers\\\":[{\\\"id\\\":\\\"39d22494f4acadde3330d5049ce93a63\\\",\\\"name\\\":\\\"Layer 1\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"85aa363de2178437db8b4f61a88cb2ce\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":false,\\\"points\\\":[[584949502,995235955],[597533772,1004224719],[610118041,1013213483],[622702311,1022202247],[635286580,1031191011],[647870850,1040179775],[660455120,1049168539],[673039389,1058157303],[685623659,1067146067]]}]},{\\\"id\\\":\\\"cd4431a512f91b244345a6152657f6ca\\\",\\\"name\\\":\\\"Layer 2\\\",\\\"visible\\\":true,\\\"opacity\\\":1000000,\\\"strokes\\\":[{\\\"id\\\":\\\"d86682b9c230f997c7b9c51fd10c79f1\\\",\\\"argb\\\":4280496430,\\\"width\\\":18000000,\\\"erase\\\":true,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]},{\\\"id\\\":\\\"919009a055c314181a903fa7efcac0ad\\\",\\\"argb\\\":4280841060,\\\"width\\\":29951755,\\\"erase\\\":false,\\\"points\\\":[[1053914607,1000988764],[1063982022,1008179775],[1074049438,1015370787],[1084116854,1022561798],[1094184270,1029752809],[1104251685,1036943820],[1114319101,1044134831],[1124386517,1051325843],[1134453933,1058516854]]}]}]}\",\"crc32\":\"8b3d906e\"}"
+  },
+  "originalTimeOrigin": 1796782339281.5,
+  "writer": {
+    "observedAt": 1796782347277,
+    "owner": "69398752474b787a45da3e1ea7944be20af866ab39a6c6623944049fc72ec4af",
+    "expiresAt": 1796782375701,
+    "active": true
+  }
+}

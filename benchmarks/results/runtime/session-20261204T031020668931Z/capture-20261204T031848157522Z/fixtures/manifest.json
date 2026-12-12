@@ -1,0 +1,108 @@
+{
+  "fixtureVersion": 1,
+  "generator": "generate.py/v1",
+  "seed": 63209,
+  "entries": [
+    {
+      "id": "ink-2048-100",
+      "file": "ink-2048-100.json",
+      "sha256": "0e7b01b3b3dfebe3add797a5941dcd99467d700e1ab5d37a3ea6284d04c7d897",
+      "width": 2048,
+      "height": 2048,
+      "strokes": 100,
+      "candidates": [
+        "A",
+        "B1"
+      ]
+    },
+    {
+      "id": "ink-2048-500",
+      "file": "ink-2048-500.json",
+      "sha256": "7090f630ac47682ef082e3a7c74c3bd61cd1dc0a536fa627dcdb38b7545e3a9b",
+      "width": 2048,
+      "height": 2048,
+      "strokes": 500,
+      "candidates": [
+        "A",
+        "B1"
+      ]
+    },
+    {
+      "id": "ink-2048-1000",
+      "file": "ink-2048-1000.json",
+      "sha256": "a3ed067d318c0611ac8c6651ca9359ce263753c03af5656104907e1e14f3de1d",
+      "width": 2048,
+      "height": 2048,
+      "strokes": 1000,
+      "candidates": [
+        "A",
+        "B1"
+      ]
+    },
+    {
+      "id": "ink-4096-10000",
+      "file": "ink-4096-10000.json",
+      "sha256": "3bf566a6f4c208711acfbd5859d2cd87ecf75ac0f05d3757dd3a3e4c282580ad",
+      "width": 4096,
+      "height": 4096,
+      "strokes": 10000,
+      "candidates": [
+        "A",
+        "B1"
+      ]
+    }
+  ],
+  "backupHashes": {
+    "backup-valid.json": "0e7b01b3b3dfebe3add797a5941dcd99467d700e1ab5d37a3ea6284d04c7d897",
+    "backup-unsupported.json": "7b7253fbff6b544514894c549f311a46d5bf457a6f26005fe4ce373532553f08",
+    "backup-malformed.json": "700b49bc9894ec619e61783ae4cd703494a2a8ce961e5577673723559d6c5b68",
+    "reference-erase.json": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac"
+  },
+  "viewportCases": [
+    {
+      "id": "base",
+      "zoom": 1,
+      "pan": 0,
+      "dpr": 1
+    },
+    {
+      "id": "dense",
+      "zoom": 1,
+      "pan": 0,
+      "dpr": 2
+    },
+    {
+      "id": "transformed",
+      "zoom": 1.25,
+      "pan": 20,
+      "dpr": 2
+    }
+  ],
+  "referenceProbe": {
+    "file": "reference-erase.json",
+    "viewport": "base",
+    "background": "#ffffff",
+    "guide": "#d9def0",
+    "guideYRange": [
+      0.45,
+      0.55
+    ],
+    "samples": [
+      [
+        1024,
+        1024,
+        "#d9def0"
+      ],
+      [
+        1036,
+        1024,
+        "#243d8f"
+      ],
+      [
+        1024,
+        900,
+        "#ffffff"
+      ]
+    ]
+  }
+}

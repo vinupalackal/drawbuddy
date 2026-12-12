@@ -1,0 +1,35 @@
+{
+  "rgba": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "css": {
+    "y": 64,
+    "x": 0,
+    "width": 512,
+    "height": 512
+  },
+  "dpr": 2,
+  "viewport": [
+    1200,
+    848
+  ],
+  "deviceCrop": [
+    0,
+    128,
+    1024,
+    1152
+  ],
+  "identity": {
+    "name": "Safari",
+    "executable": "/usr/bin/safaridriver",
+    "version": "26.6.2",
+    "installedVersion": "26.6.2",
+    "engine": "WebKit",
+    "isolation": "SafariDriver automation session",
+    "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Safari/605.1.15"
+  },
+  "viewportSha256": "24b367e11be6b3fb2c40224ad59f38462b7c1410b3b652f5d5219baaa3221afe"
+}

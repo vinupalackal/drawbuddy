@@ -1,0 +1,22 @@
+{
+  "ios": {
+    "flutter": {
+      "code": 255,
+      "stdout": "",
+      "stderr": "\nUnhandled exception:\nFileSystemException: Failed to set file modification time, path = '/Users/vinupalackal/.dart-tool/dart-flutter-telemetry-session.json' (OS Error: Operation not permitted, errno = 1)\n#0      _File.setLastModifiedSync (dart:io/file_impl.dart:553:7)\n#1      ForwardingFile.setLastModifiedSync (package:file/src/forwarding/forwarding_file.dart:64:55)\n#2      UserProperty.getSessionId (package:unified_analytics/src/user_property.dart:74:19)\n#3      UserProperty._toMap (package:unified_analytics/src/user_property.dart:153:19)\n#4      UserProperty.preparePayload (package:unified_analytics/src/user_property.dart:90:27)\n#5      generateRequestBody (package:unified_analytics/src/utils.dart:108:35)\n#6      AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:633:18)\n#7      _handleToolErrorImpl (package:flutter_tools/runner.dart:249:23)\n#8      _handleToolError (package:flutter_tools/runner.dart:173:40)\n#9      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:120:18)\n<asynchronous suspension>\n#10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)\n<asynchronous suspension>\n#11     main (package:flutter_tools/executable.dart:103:3)\n<asynchronous suspension>\n",
+      "timedOut": false
+    },
+    "xcode": {
+      "code": 0,
+      "stdout": "Xcode 27.2\nBuild version 27B52\n",
+      "stderr": "",
+      "timedOut": false
+    },
+    "simulator": {
+      "code": 1,
+      "stdout": "",
+      "stderr": "2026-12-12 11:44:22.536 simctl[25993:48054967] CoreSimulatorService connection became invalid.  Simulator services will no longer be available.\n2026-12-12 11:44:22.635 simctl[25993:48054967] Logging connecton invalid: <OS_xpc_error: <dictionary: 0x1f02c2080> { count = 1, transaction: 0, voucher = 0x0, contents =\n\t\"XPCErrorDescription\" => <string: 0x1f02c21c0> { string cache = 0x0, length = 18, contents = \"Connection invalid\" }\n}>\n2026-12-12 11:44:22.636 simctl[25993:48054968] Error opening log file (/Users/vinupalackal/Library/Logs/CoreSimulator/CoreSimulator.com.apple.CoreSimulator.simctl.log): Operation not permitted\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]:504] WARN  : Unable to discover any Simulator runtimes. Developer Directory is /Applications/Xcode.app/Contents/Developer.\n[-[SimDiskImageManager init]:226] ERROR : Could not kickstart simdiskimaged; SimDiskImageManager services will not be available: Error Domain=NSPOSIXErrorDomain Code=53 \"Software caused connection abort\" UserInfo={NSLocalizedDescription=Error returned in reply from CoreSimulatorService: Connection invalid}\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimDiskImageManager _onQueue_checkConnection:]:290] ERROR : simdiskimaged returned error (invalid), marking disconnected.\n[-[SimServiceContext initWithDeveloperDir:connectionType:error:]_block_invoke:561] ERROR : Could not get list of trusted mount directories: Error Domain=com.apple.CoreSimulator.SimError Code=410 \"The service used to manage runtime disk images (simdiskimaged) crashed or is not responding\" UserInfo={NSLocalizedDescription=The service used to manage runtime disk images (simdiskimaged) crashed or is not responding}\n[-[SimServiceContext sendRequest:reply:error:]:2152] ERROR : Unable to deliver request ({\n    request = \"notification_subscription\";\n    \"set_path\" = \"/Users/vinupalackal/Library/Developer/CoreSimulator/Devices\";\n}) because we are not connected to CoreSimulatorService.\n2026-12-12 11:44:22.636 simctl[25993:48054963] Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}\nUnable to locate device set: Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedFailureReason=Failed to subscribe to notifications from CoreSimulatorService., NSLocalizedDescription=Failed to initialize simulator device set., NSUnderlyingError=0xb94ed0810 {Error Domain=NSPOSIXErrorDomain Code=61 \"Connection refused\" UserInfo={NSLocalizedDescription=CoreSimulatorService connection became invalid.  Simulator services will no longer be available.}}}\n",
+      "timedOut": false
+    }
+  }
+}

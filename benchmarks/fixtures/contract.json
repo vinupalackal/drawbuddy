@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "document": "schema, width, height, ordered strokes",
+  "point": ["integer logical x", "integer logical y", "pressure 0..100", "elapsed ms"],
+  "brush": "Round cap and join. Midpoint quadratic interpolation; width fixed per stroke; opaque sRGB ink. Erase only the editable surface.",
+  "backup": "A supported editable document, checked before insertion under a fresh project identifier",
+  "scenarios": {
+    "DB-AS-029": "Quota or interrupted transaction leaves the preceding complete revision readable",
+    "DB-AS-030": "Origin cleared; a valid external editable backup restores into a new project",
+    "DB-AS-031": "Concurrent opens and explicit handoff; only current writer can commit",
+    "DB-AS-032": "Writer termination and stale owner resume; stale commit is rejected",
+    "DB-AS-033": "Incomplete or mismatched candidate release remains inactive",
+    "DB-AS-034": "Unsaved work preserved while incompatible update is declined or migration fails"
+  }
+}

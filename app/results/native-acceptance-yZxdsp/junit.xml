@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="native-acceptance" tests="1" failures="0" skipped="1">
+  <testcase classname="ios" name="N18"><skipped message="BLOCKED_UNSUPPORTED: Restart and committed checksum assertions executed. Damaged-head predecessor restoration remains incomplete."/></testcase></testsuite>

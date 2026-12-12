@@ -1,0 +1,9 @@
+{
+  "ownerConditions": {},
+  "protocol": "v1",
+  "rasterPolicy": "rp-v1",
+  "requestedBrowser": "safari",
+  "safariProfile": "safari-offset-v2",
+  "schema": "calibration-v2",
+  "scope": "prerequisite only"
+}

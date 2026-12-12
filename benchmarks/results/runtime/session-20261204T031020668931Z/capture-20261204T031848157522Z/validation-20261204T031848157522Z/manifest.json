@@ -1,0 +1,28 @@
+{
+  "files": {
+    "builds.json": "fb0289b5261dbcc2d6752fb1578fc65032820ffa2c73a2380aa8d1857a6fb309",
+    "chrome-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "chrome-a/failure.json": "6b57090a940924e4327426089bb0d48a2ee8a28214a4ecd3720cdb3bd80e398d",
+    "chrome-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "chrome-b/failure.json": "643123c3754bda4aecb99478a2911166bf8ba7c9cb2e094f331f64b674e507e8",
+    "chrome-capture.json": "b17cf3563827da211bd8efcba36993ab04a10feb45e5c830383f815e8c97c4b3",
+    "chrome-driver.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "chrome-process.json": "03b56cd8abf87a44371ce664970b5937ef89d06ecf71e9249dd8a9768867b488",
+    "environment.json": "0bb3664caf76f109bb71ef6ee7b89a0119d9fbae931907a1a131824f6c94efe1",
+    "fixtures/manifest.json": "3c1f26642f09f315f835775b421d965905076b821e6981c6a22f4c852e378cff",
+    "fixtures/reference-erase.json": "044e406e18af5d70daf12dae16cf116968c6c55947b26e0da905fe23626473ac",
+    "http-assets.json": "f4fc2643957b405acf890cb328a5dbd403b45e26d0f49de9c08131b2b8a2f427",
+    "safari-a/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "safari-a/failure.json": "b1eeda3e16a8dbdcb215ce1cc97aa77e93797cc0757ac651e3cc028c73386e75",
+    "safari-b/collect-console.js": "98a21aa328d49c691b6964668b3618a0436cdb5fcfc15f57e2eedd585605db25",
+    "safari-b/failure.json": "ca0de58921c751b04762cc553675e6a0e24a108c523c2c0641810a70eaf35fbc",
+    "safari-capture.json": "fd6567c30cd620e4b772d7f6e435ece357aaddbfb665b6f219f681e7db438a78",
+    "safari-driver.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "safari-process.json": "03b56cd8abf87a44371ce664970b5937ef89d06ecf71e9249dd8a9768867b488",
+    "server.json": "8595740013e70bd5a279f011ae8908f3c882898049f25e3bfff875c0b1dd2d0f",
+    "server.log": "99f1d4dbdaa68a2738b6ea4dd4f36e37e189b00d196cd73aa8909b468ff95ceb",
+    "validation-20261204T031848157522Z/validation.json": "5a9bc6dd85d73a6fc11535517bf48df74d74bb7d5abfc29cf07277741d33873f"
+  },
+  "session": "capture-20261204T031848157522Z",
+  "validation": "5a9bc6dd85d73a6fc11535517bf48df74d74bb7d5abfc29cf07277741d33873f"
+}

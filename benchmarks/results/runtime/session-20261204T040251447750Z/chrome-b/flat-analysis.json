@@ -1,0 +1,272 @@
+{
+  "paths": {
+    "flat-raster.png": {
+      "dimensions": [
+        512,
+        512
+      ],
+      "originalSamples": [
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "index": 0,
+          "maxChannelDelta": 0,
+          "observed": [
+            255,
+            255,
+            255,
+            255
+          ],
+          "pixel": [
+            64,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "index": 1,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "pixel": [
+            192,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "index": 2,
+          "maxChannelDelta": 0,
+          "observed": [
+            128,
+            128,
+            128,
+            255
+          ],
+          "pixel": [
+            320,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "index": 3,
+          "maxChannelDelta": 0,
+          "observed": [
+            255,
+            0,
+            0,
+            255
+          ],
+          "pixel": [
+            448,
+            85
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "index": 4,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            255,
+            0,
+            255
+          ],
+          "pixel": [
+            64,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "index": 5,
+          "maxChannelDelta": 0,
+          "observed": [
+            0,
+            0,
+            255,
+            255
+          ],
+          "pixel": [
+            192,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "index": 6,
+          "maxChannelDelta": 0,
+          "observed": [
+            36,
+            61,
+            143,
+            255
+          ],
+          "pixel": [
+            320,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "index": 7,
+          "maxChannelDelta": 0,
+          "observed": [
+            217,
+            222,
+            240,
+            255
+          ],
+          "pixel": [
+            448,
+            256
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "index": 8,
+          "maxChannelDelta": 0,
+          "observed": [
+            189,
+            68,
+            146,
+            255
+          ],
+          "pixel": [
+            64,
+            426
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "index": 9,
+          "maxChannelDelta": 0,
+          "observed": [
+            23,
+            134,
+            109,
+            255
+          ],
+          "pixel": [
+            192,
+            426
+          ]
+        },
+        {
+          "controlledComposite": false,
+          "expectedSrgb": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "index": 10,
+          "maxChannelDelta": 0,
+          "observed": [
+            231,
+            152,
+            57,
+            255
+          ],
+          "pixel": [
+            320,
+            426
+          ]
+        },
+        {
+          "controlledComposite": true,
+          "expectedSrgb": [
+            128,
+            0,
+            128,
+            255
+          ],
+          "index": 11,
+          "maxChannelDelta": 1,
+          "observed": [
+            128,
+            0,
+            127,
+            255
+          ],
+          "pixel": [
+            448,
+            426
+          ]
+        }
+      ],
+      "sha256": "a2510fc8696dad2136861837aff20cadd209d3e331243332403a8e26f5ac6599",
+      "sourceColorChunks": {}
+    }
+  },
+  "readback": {
+    "reason": "No supported final Flutter renderer readback",
+    "status": "BLOCKED"
+  },
+  "status": "DIAGNOSTIC_ONLY",
+  "targetVersion": "flat-v1"
+}
