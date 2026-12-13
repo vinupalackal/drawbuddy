@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "na-n18-ios-e1-reconciliation-20261213",
+  "trackingId": "NA-N18",
+  "status": "In Review",
+  "acceptance": "PASS",
+  "implementationComplete": true,
+  "summary": "Owner iEIYO3 passed both XCTest cases and canonical iOS N18. The read-only predecessor was recovered, the native receiver delivered the exact editable backup, and final durable readback preserved the damaged target and neighbor.",
+  "blocker": "Shared E.1 remains open pending Android implementation and isolated N13–N18 execution.",
+  "evidence": [
+    "Owner w5DdKh: restore and setup passed; damaged predecessor opened at revision 1, then the legacy read-only check failed. Post-test path failure masked that first assertion.",
+    "77 Node regressions, 21 native storage checks, two isolated lease-branch probes and 13 strict OpenSpec validations passed. No new native acceptance verdict.",
+    "Seven focused Node checks and 97 total Node regressions passed. Twenty-four file-backed storage checks and twelve lease checks passed. Dart analysis, Swift type checking and thirteen strict OpenSpec validations passed.",
+    "N18 focused run mrUajP was blocked at local simulator preflight. Local Flutter tests were blocked before assertions by loopback permissions. Previously verified N15, N16, N04 and Flutter evidence remains applicable.",
+    "Owner 85xyoY: recovery XCTest failed at the notice assertion. The failure hierarchy shows the canvas and read-only status. The host independently found the unchanged injected target and neighbor in the replacement container. Later drawing and export stages did not run.",
+    "Owner Flutter 20/20 passed on the pre-correction build. Revised recorded replay and focused Node 8/8, broader Node 98/98, Dart analysis, Swift type checking and strict OpenSpec 13/13 passed. Revised widget and native verification remain pending.",
+    "Owner AHIT4d: notice and read-only recovery passed. First failure was line 362 at the native share receiver lookup. Failure hierarchy confirms the exact receiver label on an actionGroupCell, and independent post-failure readback confirmed unchanged target and neighbor hashes.",
+    "Recorded-artifact and missing-export snapshot replays passed after correcting the selector and validating early stage evidence before export. Focused Node 10/10, broader Node 100/100, Swift XCTest type checking and strict OpenSpec 13/13 passed.",
+    "iOS N13–N18 have qualifying PASS evidence. Android E.1 implementation and independent execution remain outstanding.",
+    "Owner iEIYO3: 2/2 XCTest cases, 51 explicit source-counted XCTest assertions, and 6/6 mapped evidence gates. Three recovery snapshots and final readback matched the injected target and original neighbor. The delivered revision 1 CRC a11127b8 matched the validated predecessor.",
+    "Flutter focused 2/2 and full 22/22; Node focused 10/10 and full 100/100; native storage 24/24, lease 12/12 and strict OpenSpec 13/13."
+  ],
+  "checklist": [
+    {
+      "id": "N18-EXPLORE",
+      "text": "Trace historical failure and map recovery verification to E.1",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N18-HARNESS",
+      "text": "Verify isolated container, neighbor, lease, delivery and primary failure handling in offline regressions",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N18-RUNTIME",
+      "text": "Verify isolated damage, exact predecessor, read-only recovery, unchanged neighbors and delivered export",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N18-NOTICE",
+      "text": "Verify a persistent visible and accessible explanation on the recovered Studio route with an ordinary-route negative control",
+      "verdict": "PASS"
+    }
+  ]
+}

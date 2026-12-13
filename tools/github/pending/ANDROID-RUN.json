@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "android-run-ios-e1-reconciliation-20261213",
+  "trackingId": "ANDROID-RUN",
+  "status": "Blocked",
+  "acceptance": "BLOCKED",
+  "implementationComplete": false,
+  "summary": "iOS N18 PASS does not change Android acceptance. The Android integration child retains the outstanding E.1 scenario gates.",
+  "blocker": "Authorized JDK 17, pinned SDK/NDK, adb and booted emulator are needed for an isolated Android build and native acceptance.",
+  "evidence": [
+    "Owner iEIYO3 confirms the iOS predecessor recovery result. No Android verdict was established."
+  ]
+}

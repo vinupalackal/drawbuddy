@@ -106,20 +106,23 @@ class NativeAcceptanceInstrumentation : Instrumentation() {
         event(start, MotionEvent.ACTION_UP, end)
     }
 
-    private fun twoFinger(from: Float, to: Float) {
+    private fun twoFinger(from: Float, to: Float, translation: Float = 6f) {
         val bounds = canvas()
         val half = minOf(bounds.width(), bounds.height()) / 2f
         val y = bounds.exactCenterY()
         val x = bounds.exactCenterX()
         val start = SystemClock.uptimeMillis()
         event(start, MotionEvent.ACTION_DOWN, x - from * half to y)
-        event(start, MotionEvent.ACTION_MOVE, x - from * half to y + 4)
+        event(start, MotionEvent.ACTION_MOVE, x - from * half + 4 to y)
+        event(start, MotionEvent.ACTION_MOVE, x - from * half to y)
         event(start, MotionEvent.ACTION_POINTER_DOWN or (1 shl MotionEvent.ACTION_POINTER_INDEX_SHIFT),
             x - from * half to y, x + from * half to y)
-        event(start, MotionEvent.ACTION_MOVE, x - to * half to y + 6, x + to * half to y + 6)
+        val destinationY = y + translation
+        event(start, MotionEvent.ACTION_MOVE, x - to * half to destinationY, x + to * half to destinationY)
         event(start, MotionEvent.ACTION_POINTER_UP or (1 shl MotionEvent.ACTION_POINTER_INDEX_SHIFT),
-            x - to * half to y + 6, x + to * half to y + 6)
-        event(start, MotionEvent.ACTION_UP, x - to * half to y + 6)
+            x - to * half to destinationY, x + to * half to destinationY)
+        event(start, MotionEvent.ACTION_MOVE, x - to * half to destinationY + 4)
+        event(start, MotionEvent.ACTION_UP, x - to * half to destinationY + 4)
     }
 
     private fun pinch() {
@@ -127,11 +130,27 @@ class NativeAcceptanceInstrumentation : Instrumentation() {
         check(field("ink") == 1.0)
         val zoom = field("zoom")
         val pan = field("panY")
+        val inkHash = field("hash")
         twoFinger(.2f, .4f)
         val enlarged = field("zoom")
         check(enlarged > zoom && field("panY") != pan && field("ink") == 1.0)
         twoFinger(.4f, .25f)
-        check(field("zoom") < enlarged && field("ink") == 1.0)
+        val beforePan = field("zoom")
+        check(beforePan < enlarged && field("ink") == 1.0 && field("hash") == inkHash)
+        val beforePanY = field("panY")
+        val dpr = field("dpr")
+        val translation = 12f
+        twoFinger(.25f, .25f, translation)
+        val afterPan = field("zoom")
+        val afterPanY = field("panY")
+        // One native input pixel in the app's logical viewport coordinates.
+        check(kotlin.math.abs((afterPanY - beforePanY) * dpr - translation) <= 1.0) {
+            "Equal-spacing native pan: expected ${translation}px; observed ${(afterPanY - beforePanY) * dpr}px"
+        }
+        val panBounds = canvas()
+        val contactSpan = minOf(panBounds.width(), panBounds.height()) * .25
+        check(kotlin.math.abs(afterPan / beforePan - 1) * contactSpan <= 1.0)
+        check(field("ink") == 1.0 && field("hash") == inkHash)
         val bounds = canvas()
         val x = bounds.exactCenterX()
         val y = bounds.exactCenterY()

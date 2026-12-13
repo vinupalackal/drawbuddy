@@ -1,6 +1,6 @@
 # Draw Buddy application
 
-The [cross-platform MVP change](../openspec/changes/draw-buddy-cross-platform-mvp/proposal.md) prioritizes macOS Chrome and Safari. This slice includes the drawing studio and browser-local My Projects, with editable backup and recovery. The native shells retain session-only drawing pending a native project adapter.
+The [cross-platform MVP change](../openspec/changes/draw-buddy-cross-platform-mvp/proposal.md) prioritizes macOS Chrome and Safari. This slice includes the drawing studio and browser-local My Projects, with editable backup and recovery. The native iOS and Android adapters use app-private project files. iOS N13–N18 have simulator PASS evidence, while standalone N07 pan and Android execution remain outstanding. See the [user guide](../docs/product/user-guide.md) and [application architecture](../docs/architecture/design.md).
 
 ## Build and serve on macOS
 

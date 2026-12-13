@@ -32,3 +32,5 @@ References use [MVP scenario and task traceability](../draw-buddy-cross-platform
 | N26 | Actual picker cancellation leaves committed project list and revisions unchanged | DB-AS-042 | 3.3, 6.2 |
 
 Flutter integration supplies app assertions; native drivers are required for OS touch/rotation, lifecycle and file handoff as appropriate. Native semantics inspection does not satisfy manual VoiceOver or TalkBack. Simulator/emulator results do not satisfy physical input, performance or subjective drawing usability.
+
+For standalone iOS N07 pan, identity-bound operator-assisted native simulator touch and automated evidence validation are approved. The operator supplies input only. Record this result separately from scripted XCTest, Flutter-generated input, trackpad and physical touch.

@@ -1,0 +1,66 @@
+{
+  "hKbeWg": {
+    "status": "FAIL",
+    "identity": "app.drawbuddy.acceptance.r123456789abc",
+    "reason": "Application data container changed during execution",
+    "timedOut": false,
+    "preinstall": "/isolated/F1CCA75A-710C-4E38-83F2-B228F111164B",
+    "executed": "/isolated/4025E101-82A7-4E9B-9F12-B1643DFD0E08",
+    "readback": "/isolated/4025E101-82A7-4E9B-9F12-B1643DFD0E08",
+    "store": {
+      "project": "dd1bfcf96933c2fbf830f4f76bf15d46",
+      "revision": 1,
+      "beforeChecksum": "7498914d",
+      "afterChecksum": "7498914d",
+      "leaseOwnerRecorded": true,
+      "leaseExpiryRecorded": true
+    },
+    "hashes": {
+      "app": {
+        "Runner": "93d63c30c79031bc0d8faa7bccf9d0cf940c1520dfbff64c642781ec75b81ee6",
+        "Frameworks/App.framework/App": "246c3a3c3409eb3234aaa7d9d6329a5454eeb8714a449a1f7a5978773586df85"
+      },
+      "xctest": {
+        "NativeAcceptanceUITests-Runner.app/NativeAcceptanceUITests-Runner": "bc855fd6096d2e88228a0ff622103c72efa8a0d33f0f4eb87cf5518a5b0e1a9f",
+        "NativeAcceptanceUITests-Runner.app/PlugIns/NativeAcceptanceUITests.xctest/NativeAcceptanceUITests": "eeeae1efe51eb841062ae752493dd5693de380e0b0d6f9f2e404caf9fb43efe0"
+      }
+    },
+    "xctest": "PASS"
+  },
+  "phGzAZ": {
+    "status": "FAIL",
+    "identity": "app.drawbuddy.acceptance.r123456789abc",
+    "reason": "Prior isolated installation still present",
+    "timedOut": false,
+    "preinstall": "/isolated/238D64D7-0AEE-4EC3-B42B-556506AB6C2E",
+    "executed": "/isolated/F4CF2B31-B78D-4334-889B-B81B22333300",
+    "readback": "/isolated/F4CF2B31-B78D-4334-889B-B81B22333300",
+    "store": {
+      "project": "aee81f031ff2d2a63d8c52eaa857b47b",
+      "revision": 1,
+      "beforeChecksum": "edbbc5b0",
+      "afterChecksum": "edbbc5b0",
+      "leaseOwnerRecorded": true,
+      "leaseExpiryRecorded": true
+    },
+    "hashes": {
+      "app": {
+        "Runner": "f476ccc21922e6c98cccdaae2895c92a4c95343e0e3fd94eb2557e0f1a1aea2d",
+        "Frameworks/App.framework/App": "4007265894c6203e81537ad0cfcd1dc80e7b8f7c13ad89dc5239daa279cadabe"
+      },
+      "xctest": {
+        "NativeAcceptanceUITests-Runner.app/NativeAcceptanceUITests-Runner": "21de827bca46e9a645c72b0cca252efb60963c72aa5f2191cb57e65e92508a80",
+        "NativeAcceptanceUITests-Runner.app/PlugIns/NativeAcceptanceUITests.xctest/NativeAcceptanceUITests": "5f76bc22f5a0c26b10b92377bf96bcec5da15c4989d42746403a1211072f941b"
+      }
+    },
+    "xctest": "PASS",
+    "afterAppUninstall": "{\n    \"app.drawbuddy.acceptance.r123456789abc.uitests.xctrunner\" =     {\n        ApplicationType = User;\n        Bundle = \"/isolated/redacted\";\n        BundleContainer = \"/isolated/redacted\";\n        CFBundleDisplayName = \"NativeAcceptanceUITests-Runner\";\n        CFBundleExecutable = \"NativeAcceptanceUITests-Runner\";\n        CFBundleIdentifier = \"app.drawbuddy.acceptance.r123456789abc.uitests.xctrunner\";\n        CFBundleName = \"NativeAcceptanceUITests-Runner\";\n        CFBundleShortVersionString = \"1.0\";\n        CFBundleVersion = 1;\n        DataContainer = \"/isolated/redacted\";\n        GroupContainers =         {\n        };\n        IsAppClip = 0;\n        IsDeveloperApp = 1;\n        IsFirstParty = 0;\n        IsHidden = 0;\n        IsRemovable = 1;\n        Path = \"/isolated/redacted\";\n        SBAppTags =         (\n        );\n    };\n}"
+  },
+  "Z1Cp6E": {
+    "status": "BLOCKED_ENVIRONMENT",
+    "identity": "app.drawbuddy.acceptance.r123456789abc",
+    "reason": "Supplementary XCTest build-for-testing failed.",
+    "timedOut": true,
+    "lastBuildLine": "_DarwinFoundation2-C13OYJKXLTIVGSIJV9TFAE1VB.scan"
+  }
+}

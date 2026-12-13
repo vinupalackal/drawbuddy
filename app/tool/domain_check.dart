@@ -41,6 +41,34 @@ void main() {
     clamped == (zoom: 4.0, pan: (x: 10.0, y: -10.0)),
     'zoom clamp preserves the focal anchor',
   );
+  final panned = translateAndScaleViewport(
+    current: viewport,
+    center: (x: 100, y: 100),
+    previousFocal: (x: 150, y: 130),
+    focal: (x: 166, y: 118),
+    scaleRatio: 1,
+  );
+  check(
+    panned == (zoom: 2.0, pan: (x: 46.0, y: -2.0)),
+    'constant contact spacing translates without scaling',
+  );
+  final minimum = translateAndScaleViewport(
+    current: viewport,
+    center: (x: 100, y: 100),
+    previousFocal: (x: 150, y: 130),
+    focal: (x: 150, y: 130),
+    scaleRatio: .1,
+  );
+  check(
+    minimum == (zoom: .5, pan: (x: 45.0, y: 25.0)) &&
+        toDocument(
+              (x: 150, y: 130),
+              (x: 100 + minimum.pan.x, y: 100 + minimum.pan.y),
+              minimum.zoom,
+            ) ==
+            anchor,
+    'minimum clamp preserves the focal anchor',
+  );
   final points = [(x: 0.0, y: 2.0), (x: 4.0, y: 6.0), (x: 8.0, y: 2.0)];
   final curves = strokeCurves(points).toList();
   check(

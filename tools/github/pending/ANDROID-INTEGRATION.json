@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "android-integration-ios-e1-reconciliation-20261213",
+  "trackingId": "ANDROID-INTEGRATION",
+  "status": "Blocked",
+  "acceptance": "BLOCKED",
+  "implementationComplete": false,
+  "summary": "The iOS N13–N18 acceptance is complete. Android-specific lifecycle, persistence and recovery evidence is still outstanding.",
+  "blocker": "Pinned Android toolchain and isolated emulator are unavailable. Android E.1 requires N13/N14 persistence and reopen, N17 process restart and implementation and execution of N15/N16 lifecycle and fencing and N18 damaged-head recovery.",
+  "evidence": [
+    "Owner iEIYO3 confirms the iOS predecessor recovery result. No Android verdict was established."
+  ]
+}

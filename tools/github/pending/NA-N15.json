@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "id": "na-n15-ios-e1-reconciliation-20261213",
+  "trackingId": "NA-N15",
+  "status": "In Review",
+  "acceptance": "PASS",
+  "implementationComplete": true,
+  "summary": "Canonical N15 and complete Flutter verification passed. Both supplementary same-binary sequences passed all three native executions.",
+  "blocker": "Shared E.1 remains open pending Android implementation and isolated N13–N18 execution.",
+  "evidence": [
+    "Owner N15 oHXnLH: XCTest FAIL on first resumed canvas lookup. Partial storage trace verified recovery and fencing with preserved committed revision and checksum.",
+    "Standalone fixture Node tests, Dart analysis and Swift type-checking passed locally. Native execution was blocked at CoreSimulator preflight.",
+    "Owner fixture cOIKhK: baseline identifiers passed; first background dwell interrupted; zero lifecycle cycles completed. Revised fixture: 74 Node regressions and 13 OpenSpec validations passed, with local CoreSimulator preflight blocked.",
+    "Owner RDHoSB: one XCTest passed and all six traced native cycles passed, including all three accessibility identifiers. Differential runner regression checks passed locally; simulator variants were blocked by local CoreSimulator access.",
+    "Owner comparison bftGv9 preserved: route FAIL solely at baseline evidence validation, paint PASS, recovery PASS. All three XCTest runs passed all native lookups. Revised local verification: 76 Node tests and 13 strict OpenSpec validations passed; local CoreSimulator blocked the revised route run.",
+    "Owner route hTikzO: XCTest PASS, 2/2 cycles, historical evidence validator FAIL. Corrected offline replay passed, with 77 Node regressions and 13 strict OpenSpec validations.",
+    "81 Node regressions, 12 file-backed lease checks, 21 native storage checks and 13 strict OpenSpec validations passed. Dart analysis and Swift type-checking passed. Revised native runtime and widget assertions are not verified locally.",
+    "Owner lIN6lT: Flutter 10/10 reported; N15 XCTest FAIL in cycle 2. Near-time UIKit and Dart traces established publication loss, while partial lease evidence preserved the original committed revision.",
+    "82 Node regressions, 12 file-backed lease checks, 21 native store checks and 13 strict OpenSpec validations passed locally. Swift type-checking and Dart analysis passed. Revised simulator execution blocked locally.",
+    "Exploration: all eight incremental graph controls, 82 Node regressions and 13 OpenSpec validations passed. Widget capture analyzed but execution was blocked by local loopback permissions. No dangling Studio edge or product fix has been verified.",
+    "Owner capture graph observations were preserved separately from all three historical teardown failures.",
+    "82 Node regressions, 9 graph controls, 12 native lease checks, 21 storage checks and 13 strict OpenSpec validations passed. Dart analysis and XCTest Swift type-checking passed; local Flutter and simulator execution were blocked.",
+    "Owner hw6FkT: N15 native PASS. OXx00N: N16 native regression PASS. 9DV4sd: N04 Flutter integration PASS. All three share the same source digest and have independently recorded binaries.",
+    "Owner Flutter evidence: 18 passed and one file failed to load; Studio 9 updates with zero unknown and unreachable nodes, both corrected brush controls clean, and positive diagnostic control reproduced.",
+    "Finder lifecycle audit and test-only correction: 9 graph controls, 85 Node checks, Dart analysis and 13 strict validations passed. Revised local slider, semantics and full Flutter execution were blocked before assertions. Prior native N15, N16 and N04 passes remain applicable.",
+    "Owner final verification: focused Flutter 10/10, full Flutter 20/20. Studio zero unknown references and unreachable nodes; both corrected brush controls had zero unknown references. Legacy and upstream controls reproduced the expected defect.",
+    "Owner supplementary hKbeWg: one native execution passed both canvas checks and all 14 lease checks. Wrapper failed on data-container path equality after native readback; two executions did not run.",
+    "Host wrapper replacement regression reproduced the failure and passed after correction. Focused 4/4 and broader Node regressions 86/86. Revised supplementary simulator run pending.",
+    "Owner phGzAZ: first native execution passed both lifecycle cycles and all 14 lease gates. Run 2 stopped before XCTest on a false installation match; run 3 did not execute. Decoded simulator inventory confirmed only the XCTest runner remained.",
+    "Host-only correction: six focused orchestration checks, 88 Node regressions and 13 strict OpenSpec validations passed. Revised supplementary runtime pending. Canonical N15, N16, N04 and Flutter 20/20 remain applicable.",
+    "Owner Z1Cp6E: cold build-for-testing timed out during SDK precompilation; no XCTest execution or product failure.",
+    "Recorded simulator inventories and build evidence replayed locally. Focused 8/8, broader Node 90/90 and strict OpenSpec 13/13 passed. Canonical N15, N16, N04 and Flutter 20/20 remain applicable.",
+    "Owner i7B4f5 and twaMq5: both sequences PASS. Six native executions, twelve lifecycle cycles and resumed canvas observations, eighty-four lease and integrity checks, six final durable readbacks and six verified cleanups. The four binaries matched within each sequence; isolated projects and stores were independent.",
+    "iOS N13–N18 have qualifying PASS evidence. Android E.1 implementation and independent execution remain outstanding."
+  ],
+  "checklist": [
+    {
+      "id": "N15-STORAGE-OFFLINE",
+      "text": "Verify clean storage retry, durable head preservation and expired lease and fencing contract checks using isolated fixtures",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-RUNNER-OFFLINE",
+      "text": "Verify probe compilation, checkpoint parsing, native container classification and diagnostic collection after XCTest failure offline",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-STARTUP",
+      "text": "Verify isolated app startup, Home Studio navigation and baseline saving in the owner simulator",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-LIFECYCLE",
+      "text": "Verify both native lifecycle cycles with fresh counters, accessible canvas and unchanged saved state",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-LEASE-HARNESS",
+      "text": "Verify actual store fencing and lease evidence validation using isolated automated fixtures",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-CORRELATION-OFFLINE",
+      "text": "Verify identity-bound lookup correlation, missing and late evidence, and preservation of failed XCTest verdicts",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-LEASE",
+      "text": "Verify native owner-attributed lease reacquisition and independent writer rejection",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-CORRECTED-GRAPH",
+      "text": "Verify corrected Studio incremental semantics and recorder teardown",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-BRUSH-WIDGET",
+      "text": "Execute revised slider behavior tests and full Flutter regression",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N15-REPEATABILITY",
+      "text": "Verify both supplementary three-execution sequences with fixed within-sequence binary hashes and independent isolated stores",
+      "verdict": "PASS"
+    }
+  ]
+}

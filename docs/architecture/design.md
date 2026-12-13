@@ -1,5 +1,75 @@
 # High-level architecture
 
+## Current Flutter application
+
+The owner approved provisional Flutter development with browser delivery first.
+The comparative framework and renderer benchmark remains deferred. The
+[decision register](../decisions/register.md) governs future choices.
+
+~~~mermaid
+flowchart TD
+  Home["Flutter Home and Settings"] --> Studio["Studio and viewport input"]
+  Home --> Activities["Bundled activity library"]
+  Home --> Projects["My Projects and Backup and Recovery"]
+  Activities --> Studio
+  Studio --> Domain["draw_domain: document, layers, strokes, codec"]
+  Studio --> Engine["drawing_engine: history, geometry, viewport transforms"]
+  Studio --> Renderer["Flutter CustomPaint and raster export"]
+  Studio --> Repo["Project repository and autosave"]
+  Projects --> Repo
+  Repo --> Web["Web adapter: IndexedDB"]
+  Repo --> Native["iOS and Android: app-private project files"]
+  Studio --> File["Platform download, picker and share adapters"]
+  Projects --> File
+~~~
+
+- The [Flutter application](../../app/lib/main.dart) owns routes and theme.
+  [Studio](../../app/lib/studio.dart) handles input and drawing. Viewport
+  changes alter the display transform. Projects store logical coordinates.
+  The shared [domain](../../packages/draw_domain) and
+  [engine](../../packages/drawing_engine) have no UI or network dependency.
+- [Platform adapters](../../packages/platform_adapters) implement revision
+  checks, writer leases and predecessor recovery. Web storage is scoped to
+  the current browser origin. [Native storage](../../app/lib/project_platform_native.dart)
+  uses app-private files, locking and staged replacement.
+- Version 1 editable backups wrap a JSON payload in a CRC-32 envelope.
+  PNG and JPEG cover the logical canvas and omit guide overlays. The app
+  bundles its authored activities and worksheet. Core native editing is
+  local. Web offline use requires a successfully provisioned release.
+- The [native acceptance runner](../../app/tool/native_acceptance.mjs)
+  builds isolated app variants and keeps scripted, operator-assisted,
+  Flutter-generated and physical input evidence separate.
+
+| Target | Implementation and acceptance |
+| --- | --- |
+| macOS Chrome and Safari | First MVP targets. Historical browser results apply to their recorded bundles. Current candidate, accessibility and release gates remain separate. |
+| iOS | Native shell, project storage, lifecycle and file adapters exist. Simulator N13–N18 passed. Standalone N07 pan remains blocked. Physical device and touch acceptance are separate. |
+| Android | Native shell and adapters exist. The pinned toolchain, isolated emulator execution and applicable scenario acceptance remain outstanding. |
+| Other browsers and devices | Compatibility and release acceptance remain unverified unless recorded separately. |
+
+## Planned AI architecture
+
+The [owner approval record](../decisions/ai-engine-owner-approval.md)
+authorizes exploration of an authenticated gateway and provider-independent
+adapters. Provider, model, hosting, paid services and production deployment
+require separate approval. Consent, retention and other child privacy
+arrangements require review before connected features are enabled.
+
+~~~mermaid
+flowchart LR
+  Local["Implemented local drawing and lessons"] --> Storage["On-device data"]
+  Local -. "proposed consent-gated request" .-> Gateway["Planned authenticated AI gateway"]
+  Gateway --> Policy["Consent, quotas, retention and output checks"]
+  Policy --> Adapters["Provider-independent adapters"]
+  Adapters --> Cloud["Planned managed production AI"]
+  Adapters -. "optional development" .-> Ollama["Local Mac mini and Ollama"]
+~~~
+
+## Historical browser architecture proposal
+
+The following records the earlier web-only design. The candidate
+technologies and backend are historical planning context.
+
 Status: proposed. Web-only delivery; no native packaging requirement. Evaluate React/TypeScript + Canvas 2D against Flutter Web and other web rendering approaches using a bounded prototype. Prefer React/Vite, Pointer Events, Zustand for UI state, IndexedDB via Dexie, service worker/PWA, Vitest and Playwright. Versions and dependencies require verification and approval. Future backend: FastAPI, PostgreSQL, S3-compatible object storage, OIDC and provider-independent AI gateway; none required for MVP.
 
 ```mermaid

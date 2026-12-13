@@ -1,0 +1,14 @@
+{
+  "source": "85xyoY",
+  "status": "FAIL",
+  "firstError": "NativeAcceptanceUITests.swift:266: error: -[NativeAcceptanceUITests.NativeAcceptanceUITests testRecoverDamagedHead] : XCTAssertTrue failed - Expected user-visible predecessor recovery notice",
+  "secondaryError": "ENOENT acquired.json",
+  "containerChanged": true,
+  "damagedHash": "467364d370e59df792a7eea9a116f4746839f23547c69771f9761a8feafd458b",
+  "neighborHash": "6d9d6f596d770b93a47f9a42aca722342df1344fe23b81fdb71f1dcfe000478c",
+  "finalTargetHash": "467364d370e59df792a7eea9a116f4746839f23547c69771f9761a8feafd458b",
+  "finalNeighborHash": "6d9d6f596d770b93a47f9a42aca722342df1344fe23b81fdb71f1dcfe000478c",
+  "hasCanvas": true,
+  "readOnlyLabel": true,
+  "recoveryExplanation": false
+}

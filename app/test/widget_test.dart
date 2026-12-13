@@ -17,6 +17,64 @@ Future<void> withIOS(Future<void> Function() test) async {
 }
 
 void main() {
+  testWidgets('isolated acceptance retains semantics across platform toggles', (
+    tester,
+  ) async {
+    final dispatcher = tester.binding.platformDispatcher;
+    addTearDown(dispatcher.clearSemanticsEnabledTestValue);
+    dispatcher.semanticsEnabledTestValue = false;
+    expect(tester.binding.semanticsEnabled, isFalse);
+    final probe = <Map<String, Object>>[];
+    await tester.pumpWidget(
+      NativeAcceptanceSemantics(
+        report: (record) async => probe.add(record),
+        child: const DrawBuddy(),
+      ),
+    );
+    expect(probe.first['stage'], 'retained');
+    expect(tester.binding.semanticsEnabled, isTrue);
+    for (var cycle = 0; cycle < 2; cycle++) {
+      dispatcher.semanticsEnabledTestValue = true;
+      dispatcher.semanticsEnabledTestValue = false;
+      await tester.pump();
+      expect(tester.binding.semanticsEnabled, isTrue);
+      expect(
+        find.bySemanticsIdentifier('home.free-drawing-studio'),
+        findsOneWidget,
+      );
+    }
+    final lifecycle = tester.binding;
+    addTearDown(
+      () => lifecycle.handleAppLifecycleStateChanged(AppLifecycleState.resumed),
+    );
+    lifecycle.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    lifecycle.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    expect(probe.last['stage'], 'resumed:before-frame');
+    await tester.pump();
+    expect(probe.last['stage'], 'resumed:before-frame');
+    // An idle test binding does not draw a frame just because pump is called.
+    // Supply one from the harness to exercise the observer, not the app.
+    lifecycle.scheduleFrame();
+    await tester.pump();
+    expect(probe.last['stage'], 'resumed:after-frame');
+    expect(probe.last['home'], isTrue);
+    expect(probe.last['semanticsEnabled'], isTrue);
+    if (const bool.fromEnvironment('DRAW_BUDDY_N15_LOOKUP')) {
+      expect(probe.last['lifecycle'], 'resumed');
+      expect(probe.last['generation'], probe.last['resumeFrameGeneration']);
+      expect(probe.last['identifiers'], contains('home.free-drawing-studio'));
+      expect(probe.last['identifiers'], isNot(contains('studio.canvas')));
+    }
+    await tester.pumpWidget(const SizedBox.shrink());
+    expect(tester.binding.semanticsEnabled, isFalse);
+    final observations = probe.length;
+    lifecycle.handleAppLifecycleStateChanged(AppLifecycleState.inactive);
+    lifecycle.handleAppLifecycleStateChanged(AppLifecycleState.resumed);
+    lifecycle.scheduleFrame();
+    await tester.pump();
+    expect(probe.length, observations);
+  }, semanticsEnabled: false);
+
   testWidgets('guest draws, navigates home, and keeps the session drawing', (
     tester,
   ) async {
@@ -79,27 +137,62 @@ void main() {
     tester,
   ) async {
     await withIOS(() async {
-      final controller = StudioController();
+      final blank = DrawingDocument.blank();
+      final original = Stroke(
+        points: [(x: 10.0, y: 20.0)],
+        argb: 0xff23312e,
+        width: 18,
+      );
+      final initialLayer = blank.layers.single.copyWith(strokes: [original]);
+      final controller = StudioController(
+        document: blank.withLayers([initialLayer]),
+      );
       await tester.pumpWidget(
         MaterialApp(home: Studio(controller: controller)),
       );
-      final center = tester.getCenter(
-        find.byKey(const ValueKey('drawing-surface')),
-      );
+      final surface = find.byKey(const ValueKey('drawing-surface'));
+      final center = tester.getCenter(surface);
+      final bounds = tester.getSize(surface);
+      final fitX = bounds.width / blank.width;
+      final fitY = bounds.height / blank.height;
+      final baseScale = fitX < fitY ? fitX : fitY;
       final first = await tester.startGesture(center - const Offset(20, 0));
       await first.moveBy(const Offset(4, 0));
       final second = await tester.startGesture(center + const Offset(20, 0));
       await second.moveBy(const Offset(30, 0));
+      // Translate both contacts by the same amount, then keep one down.
+      await first.moveBy(const Offset(0, 12));
+      await second.moveBy(const Offset(0, 12));
       await second.up();
+      await first.moveBy(const Offset(8, 8));
+      await tester.pump();
+      expect(controller.history.document.layers.single.strokes, [original]);
       await first.up();
       await tester.pump();
-      expect(controller.history.document.layers.single.strokes, isEmpty);
+      expect(controller.history.document.layers.single.strokes, [original]);
       expect(controller.history.canUndo, isFalse);
       final stroke = await tester.startGesture(center);
       await stroke.moveBy(const Offset(10, 10));
       await stroke.up();
       await tester.pump();
-      expect(controller.history.document.layers.single.strokes, hasLength(1));
+      final layer = controller.history.document.layers.single;
+      expect(layer.strokes, hasLength(2));
+      expect(layer.strokes.first, original);
+      expect(layer.id, initialLayer.id);
+      expect(layer.visible, initialLayer.visible);
+      expect(layer.opacity, initialLayer.opacity);
+      final transformedScale = baseScale * 66 / 36;
+      expect(
+        layer.strokes.last.points.first.x,
+        closeTo(
+          blank.width / 2 + 2 / baseScale - 17 / transformedScale,
+          1 / transformedScale,
+        ),
+      );
+      expect(
+        layer.strokes.last.points.first.y,
+        closeTo(blank.height / 2 - 12 / transformedScale, 1 / transformedScale),
+      );
     });
   });
 

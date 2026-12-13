@@ -7,10 +7,12 @@ import 'package:drawing_engine/drawing_engine.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:platform_adapters/platform_adapters.dart';
 
 import 'project_platform.dart';
 import 'drawing_render.dart';
+import 'studio_brush_slider.dart';
 import 'activities.dart';
 
 class StudioController {
@@ -65,9 +67,10 @@ class StudioController {
 }
 
 class Studio extends StatefulWidget {
-  const Studio({required this.controller, super.key});
+  const Studio({required this.controller, this.recovered = false, super.key});
 
   final StudioController controller;
+  final bool recovered;
 
   @override
   State<Studio> createState() => _StudioState();
@@ -100,6 +103,11 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
   bool _viewportGesture = false;
   static const _nativeDriver =
       kDebugMode && bool.fromEnvironment('DRAW_BUDDY_NATIVE_DRIVER');
+  static const _nativeN07 =
+      _nativeDriver && bool.fromEnvironment('DRAW_BUDDY_N07');
+  Offset? _nativeFirstFocal;
+  Offset? _nativeLastFocal;
+  int _nativeGestureCount = 0;
   int _nativePeakContacts = 0;
   int _nativeInkCancellations = 0;
   Point? _nativeLastStrokeStart;
@@ -110,7 +118,7 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
       ? ''
       : (jsonDecode(ProjectCodec.encode(head)) as Map)['crc32'] as String;
 
-  int _nativeDocumentHash() => Object.hash(
+  int _nativeDocumentHash({bool omitLastStroke = false}) => Object.hash(
     document.width,
     document.height,
     document.lessonStep,
@@ -122,15 +130,20 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
           layer.visible,
           layer.opacity,
           Object.hashAll(
-            layer.strokes.map(
-              (stroke) => Object.hash(
-                stroke.id,
-                stroke.argb,
-                stroke.width,
-                stroke.erase,
-                Object.hashAll(stroke.points),
-              ),
-            ),
+            (omitLastStroke &&
+                        layer == document.layers[active] &&
+                        layer.strokes.isNotEmpty
+                    ? layer.strokes.take(layer.strokes.length - 1)
+                    : layer.strokes)
+                .map(
+                  (stroke) => Object.hash(
+                    stroke.id,
+                    stroke.argb,
+                    stroke.width,
+                    stroke.erase,
+                    Object.hashAll(stroke.points),
+                  ),
+                ),
           ),
         ),
       ),
@@ -144,6 +157,13 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
   void _traceStudio(String event) {
     if (_diagnostics && _mobile) debugPrint('DRAW_BUDDY_STUDIO $event');
   }
+
+  String _nativeGestureObservation() =>
+      ';activeTouches=${_touches.length};gestures=$_nativeGestureCount;'
+      'firstFocalX=${_nativeFirstFocal?.dx};firstFocalY=${_nativeFirstFocal?.dy};'
+      'lastFocalX=${_nativeLastFocal?.dx};lastFocalY=${_nativeLastFocal?.dy};'
+      'priorHash=${_nativeDocumentHash(omitLastStroke: true)};'
+      'strokeIDs=${document.layers.expand((layer) => layer.strokes).map((stroke) => stroke.id).join(",")}';
 
   bool get _mobile =>
       !kIsWeb &&
@@ -194,8 +214,24 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
           if (_nativeDriver) _nativeResumes++;
           setState(() => _restoringWriter = false);
           if (!save.conflicted) startHeartbeat();
+          if (kDebugMode &&
+              const bool.fromEnvironment('DRAW_BUDDY_N15_LOOKUP') &&
+              defaultTargetPlatform == TargetPlatform.iOS) {
+            unawaited(_traceN15Recovery(_nativeResumes));
+          }
         },
       );
+    }
+  }
+
+  Future<void> _traceN15Recovery(int cycle) async {
+    try {
+      await const MethodChannel('app.drawbuddy/n15-lookup')
+          .invokeMethod<void>('recoveryComplete', cycle);
+    } on PlatformException {
+      // Optional diagnostics cannot change the editor result.
+    } on MissingPluginException {
+      // Optional diagnostics cannot change the editor result.
     }
   }
 
@@ -332,6 +368,7 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
       );
     }
     if (!wasGesture) finish(id, cancel: cancelled);
+    if (_nativeN07 && hadContact && wasGesture) setState(() {});
   }
 
   void updateViewport(List<Offset> before, List<Offset> after, Offset center) {
@@ -340,6 +377,7 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
     if (previousDistance < 1 || distance < 1) return;
     final previousFocal = (before.first + before.last) / 2;
     final focal = (after.first + after.last) / 2;
+    if (_nativeN07) _nativeLastFocal = focal;
     final next = translateAndScaleViewport(
       current: (zoom: zoom, pan: (x: pan.dx, y: pan.dy)),
       center: (x: center.dx, y: center.dy),
@@ -541,7 +579,20 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
         body: SafeArea(
           child: Builder(
             builder: (context) {
+              const recoveryExplanation =
+                  'Recovered the previous revision. Export it or save a separate copy from My Projects.';
               final controls = <Widget>[
+                if (widget.recovered)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(12, 8, 12, 4),
+                    child: Semantics(
+                      identifier: 'studio.recovery-notice',
+                      container: true,
+                      label: recoveryExplanation,
+                      excludeSemantics: true,
+                      child: const Text(recoveryExplanation),
+                    ),
+                  ),
                 SingleChildScrollView(
                   scrollDirection: Axis.horizontal,
                   padding: const EdgeInsets.symmetric(horizontal: 8),
@@ -642,13 +693,13 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
                       ),
                       SizedBox(
                         width: 155,
-                        child: Slider(
-                          key: const ValueKey('studio.brush-width'),
+                        child: StudioBrushSlider(
+                          identifier: 'studio.brush-width',
+                          label: 'Brush width',
                           value: width,
                           min: 2,
                           max: 100,
-                          semanticFormatterCallback: (value) =>
-                              'Brush width ${value.round()}',
+                          format: (value) => 'Brush width ${value.round()}',
                           onChanged: editing
                               ? null
                               : (value) => setState(() => width = value),
@@ -656,10 +707,13 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
                       ),
                       SizedBox(
                         width: 155,
-                        child: Slider(
+                        child: StudioBrushSlider(
+                          identifier: 'studio.brush-opacity',
+                          label: 'Brush opacity',
                           value: opacity,
                           min: .1,
-                          semanticFormatterCallback: (value) =>
+                          max: 1,
+                          format: (value) =>
                               'Brush opacity ${(100 * value).round()} percent',
                           onChanged: editing
                               ? null
@@ -823,6 +877,7 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
                                       'safeLeft=${nativeInsets.left};safeTop=${nativeInsets.top};'
                                       'safeRight=${nativeInsets.right};safeBottom=${nativeInsets.bottom};'
                                       'lastX=${_nativeLastStrokeStart?.x};lastY=${_nativeLastStrokeStart?.y}'
+                                      '${_nativeN07 ? _nativeGestureObservation() : ""}'
                                 : null,
                             label: 'Drawing canvas',
                             child: Listener(
@@ -866,6 +921,16 @@ class _StudioState extends State<Studio> with WidgetsBindingObserver {
                                   _traceStudio(
                                     'touch-down contacts=${_touches.length}',
                                   );
+                                  if (_nativeN07 &&
+                                      _touches.length == 2 &&
+                                      !_viewportGesture) {
+                                    _nativeGestureCount++;
+                                    _nativeFirstFocal =
+                                        (_touches.values.first +
+                                            _touches.values.last) /
+                                        2;
+                                    _nativeLastFocal = _nativeFirstFocal;
+                                  }
                                   if (_touches.length >= 2) {
                                     _viewportGesture = true;
                                     if (pointer case final active?) {

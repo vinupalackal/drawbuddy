@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "na-n16-ios-e1-reconciliation-20261213",
+  "trackingId": "NA-N16",
+  "status": "In Review",
+  "acceptance": "PASS",
+  "implementationComplete": true,
+  "summary": "N16 passed on the isolated iPhone simulator. Native foreground recovery and continued editing preserved the original stroke, saved a new durable revision, and rejected three independent writer attempts with unchanged durable snapshots.",
+  "blocker": "Shared E.1 remains open pending Android implementation and isolated N13–N18 execution.",
+  "evidence": [
+    "Owner N16 4uWEv4: canonical PASS, XCTest PASS, 13 lease checks PASS, including owner attribution, three ownership conflicts, final head and predecessor.",
+    "Owner reported full Flutter suite 10/10 PASS. Local storage and lease regressions passed.",
+    "iOS N13–N18 have qualifying PASS evidence. Android E.1 implementation and independent execution remain outstanding."
+  ],
+  "checklist": [
+    {
+      "id": "N16-LIFECYCLE",
+      "text": "Verify genuine foreground recovery, native canvas access and original committed integrity",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N16-EDIT",
+      "text": "Verify new durable revision with original stroke and continued editing",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N16-LEASE-HARNESS",
+      "text": "Verify actual store fencing and lease evidence validation using isolated automated fixtures",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N16-LEASE",
+      "text": "Verify owner-attributed native lease and independent writer rejection",
+      "verdict": "PASS"
+    }
+  ]
+}

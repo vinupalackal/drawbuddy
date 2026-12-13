@@ -1,6 +1,11 @@
+import {collectOperatorPan,readOperatorPan,cleanupOperatorPan} from './n07_operator.mjs';
+import {validateN07Trace} from './n07_gestures.mjs';
+import {executeN18} from './n18_recovery.mjs';
+import {correlateN15Lookup} from './n15_lookup_trace.mjs';
 import {crc32} from 'node:zlib';
-import {executionFailure,corruptFixtureHead} from './native_acceptance_core.mjs';
-import {readdir,readFile,realpath,lstat,writeFile,rename} from 'node:fs/promises';
+import {documentEvidence,verifyNativeLease} from './native_lease_evidence.mjs';
+import {executionFailure,validateLifecycleCheckpoints,summarizeSemanticsProbe} from './native_acceptance_core.mjs';
+import {readdir,readFile,realpath,lstat,writeFile} from 'node:fs/promises';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 
@@ -17,7 +22,77 @@ async function rubyTool(command) {
   return (await command(exe,probe,{env})).code===0?{exe,env}:null;
 }
 
-export async function executeNative({platform,app,device,identity,id,command,writeLog,resultBundle}) {
+export function iosSemanticsBuildSettings(id) {
+  if (id==='N15') return ['SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DRAW_BUDDY_ACCEPTANCE_PROBE DRAW_BUDDY_N15_LOOKUP'];
+  return id==='N16'?['SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DRAW_BUDDY_ACCEPTANCE_PROBE']:[];
+}
+
+export async function collectSemanticsProbe({id,identity,device,run,writeLog,read=readFile,stat=lstat}) {
+  let stage='resolve-container';
+  try {
+    const container=await run('semantics-container','xcrun',['simctl','get_app_container',device,identity,'data']);
+    const root=container.stdout.trim();
+    if (container.code!==0 || !root.startsWith('/')) throw Error('Isolated probe container unavailable');
+    stage='read-artifact';
+    const probe=join(root,'Library/Application Support/acceptance-semantics.ndjson');
+    const info=await stat(probe);
+    if (!info.isFile() || info.size>70_000) throw Error('Invalid isolated semantics artifact');
+    const text=await read(probe,'utf8');
+    await writeLog('semantics-probe',text);
+    stage='validate-artifact';
+    return {...summarizeSemanticsProbe(text,identity),artifact:`ios-${id}-semantics-probe.log`};
+  } catch(error) { return {stage,error:error.code??error.message}; }
+}
+
+export async function collectN15Lookup({identity,device,log,run,writeLog,read=readFile,stat=lstat}) {
+  let stage='resolve-container';
+  try {
+    const container=await run('lookup-container','xcrun',['simctl','get_app_container',device,identity,'data']);
+    const root=container.stdout.trim();
+    if (container.code!==0 || !root.startsWith('/')) throw Error('Isolated lookup container unavailable');
+    stage='read-artifact';
+    const path=join(root,'Library/Application Support/acceptance-lookup.ndjson');
+    const info=await stat(path);
+    if (!info.isFile() || info.size>40_000) throw Error('Invalid isolated lookup artifact');
+    const raw=await read(path,'utf8');
+    await writeLog('lookup-trace',raw);
+    stage='correlate';
+    return {artifact:'ios-N15-lookup-trace.log',cycles:correlateN15Lookup(log,raw,identity)};
+  } catch(error) { return {stage,error:error.code??error.message}; }
+}
+
+export async function collectFailedN15Lease({identity,device,log,run,writeLog,read=readFile,stat=lstat}) {
+  let stage='identify-baseline';
+  try {
+    const baselines=[...log.matchAll(/^NATIVE_ACCEPTANCE_LIFECYCLE (.+)$/gm)]
+      .map(match=>JSON.parse(match[1])).filter(record=>record.stage==='baseline');
+    if (!/^app\.drawbuddy\.acceptance\.r[a-f0-9]{12}$/.test(identity) ||
+        baselines.length!==1 || !/^[a-f0-9]{32}$/.test(baselines[0].project)) {
+      throw Error('No unique isolated N15 baseline');
+    }
+    const {project}=baselines[0];
+    stage='resolve-container';
+    const container=await run('failed-lease-container','xcrun',['simctl','get_app_container',device,identity,'data']);
+    const root=container.stdout.trim();
+    if (container.code!==0 || !root.startsWith('/')) throw Error('Isolated lease container unavailable');
+    stage='read-artifact';
+    const path=join(root,'Library/Application Support/acceptance-lease.ndjson');
+    const info=await stat(path);
+    if (!info.isFile() || info.size>256_000) throw Error('Invalid isolated lease artifact');
+    const raw=await read(path,'utf8');
+    stage='validate-artifact';
+    const events=raw.trim().split('\n').filter(Boolean).map(line=>JSON.parse(line));
+    if (!events.length || events.some(event=>event.identity!==identity || event.project!==project ||
+        event.before?.project!==project || event.after?.project!==project)) {
+      throw Error('Lease evidence identity mismatch');
+    }
+    stage='write-evidence';
+    await writeLog('failed-lifecycle-lease',raw);
+    return {kind:'partial-diagnostic',project,eventCount:events.length,artifact:'ios-N15-failed-lifecycle-lease.log'};
+  } catch(error) { return {stage,error:error.code??error.message}; }
+}
+
+export async function executeNative({platform,app,device,identity,id,command,writeLog,resultBundle,buildOnly=false,prebuilt=false,operatorPan=false,abort}) {
   if (!/^app\.drawbuddy\.acceptance\.r[a-f0-9]{12}$/.test(identity)) throw Error('Unsafe native test identity');
   async function run(label,exe,args,settings={}) {
     const result=await command(exe,args,{cwd:app,limit:600000,...settings});
@@ -33,83 +108,121 @@ export async function executeNative({platform,app,device,identity,id,command,wri
       const source=await readFile(delegate,'utf8');
       const sheet='UIActivityViewController(activityItems: [document], applicationActivities: nil)';
       if (!source.includes(sheet)) throw Error('Cannot install isolated system share receiver');
-      await writeFile(delegate,source.replace(sheet,
+      let isolated=source.replace(sheet,
         'UIActivityViewController(activityItems: [document], applicationActivities: [AcceptanceShareReceiver()])')+
-        await readFile(join(app,'tool/native_drivers/ios/AcceptanceShareReceiver.swift'),'utf8'));
+        await readFile(join(app,'tool/native_drivers/ios/AcceptanceShareReceiver.swift'),'utf8');
+      if (id==='N18') {
+        const registration='GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)';
+        const directoryReply='result(directory.path)';
+        if (!isolated.includes(registration) || !isolated.includes(directoryReply)) {
+          throw Error('Cannot register isolated N18 snapshot probe');
+        }
+        isolated=isolated.replace(registration,registration+'\n    installAcceptanceRecoveryProbe(self)')
+          .replace(directoryReply,'recordAcceptanceRecoveryRepository(directory)\n        '+directoryReply)+
+          await readFile(join(app,'tool/native_drivers/ios/AcceptanceRecoveryProbe.swift'),'utf8');
+      }
+      await writeFile(delegate,isolated);
     }
-    const ruby=await rubyTool(command);
-    if (!ruby) return blocked('Could not load the installed CocoaPods xcodeproj gem.');
-    const configured=await run('configuration','flutter',['build','ios','--simulator','--debug','--config-only','--no-pub',define]);
-    if (configured.code!==0) return {...blocked('Flutter simulator build configuration failed.'),timedOut:configured.timedOut};
-    if (!(await readFile(join(app,'ios/NativeAcceptanceUITests.swift')).catch(()=>null))) {
-      const target=await run('target',ruby.exe,[join(app,'tool/native_drivers/ios/configure_ui_test.rb'),
-        join(app,'ios/Runner.xcodeproj'),identity],{env:ruby.env});
-      if (target.code!==0) return {...blocked('Isolated XCUITest target configuration failed.'),timedOut:target.timedOut};
+    if (operatorPan) {
+      const path=join(app,'ios/Runner/AppDelegate.swift');
+      const source=await readFile(path,'utf8');
+      const registration='GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)';
+      if (!source.includes(registration)) throw Error('Cannot register isolated operator pan probe');
+      await writeFile(path,source.replace(registration,registration+'\n    installAcceptanceOperatorPan(self)')+
+        await readFile(join(app,'tool/native_drivers/ios/AcceptanceOperatorPan.swift'),'utf8'));
+      const driver=join(app,'tool/native_drivers/ios/NativeAcceptanceUITests.swift');
+      const testSource=await readFile(driver,'utf8');
+      const switchOff='private let operatorPanEnabled = false';
+      if (!testSource.includes(switchOff)) throw Error('Missing isolated operator pan XCTest switch');
+      await writeFile(driver,testSource.replace(switchOff,'private let operatorPanEnabled = true'));
     }
     const lifecycle=id==='N15'||id==='N16';
+    if (!prebuilt) {
+      const ruby=await rubyTool(command);
+      if (!ruby) return blocked('Could not load the installed CocoaPods xcodeproj gem.');
+      const configured=await run('configuration','flutter',['build','ios','--simulator','--debug','--config-only','--no-pub',define,
+        ...(lifecycle?['--dart-define=DRAW_BUDDY_RETAIN_ACCEPTANCE_SEMANTICS=true']:[]),
+        ...(id==='N15'?['--dart-define=DRAW_BUDDY_N15_LOOKUP=true']:[]),
+        ...(id==='N07'?['--dart-define=DRAW_BUDDY_N07=true']:[])]);
+      if (configured.code!==0) return {...blocked('Flutter simulator build configuration failed.'),timedOut:configured.timedOut};
+      if (!(await readFile(join(app,'ios/NativeAcceptanceUITests.swift')).catch(()=>null))) {
+        const target=await run('target',ruby.exe,[join(app,'tool/native_drivers/ios/configure_ui_test.rb'),
+          join(app,'ios/Runner.xcodeproj'),identity],{env:ruby.env});
+        if (target.code!==0) return {...blocked('Isolated XCUITest target configuration failed.'),timedOut:target.timedOut};
+      }
+    }
     const method=handoff??(id==='N15'?'testBackgroundRecovery':id==='N16'?'testForegroundEditing':id==='N17'?'testTerminateAndRelaunch':id==='N18'?'testRestoreAfterTermination':id==='N26'?'testCancelDocumentPicker':id==='N07'?'testNativePinch':'testLandscapeAndSubsequentDrawing');
+    // A cold shadow build precompiles the iOS SDK. Keep this budget
+    // independent of the XCTest execution deadline.
+    const buildLimitMs=1200000;
     const test=(label,name,bundle)=>run(label,'xcrun',['xcodebuild','-workspace','ios/Runner.xcworkspace','-scheme','Runner',
       '-destination',`id=${device}`,'-parallel-testing-enabled','NO','-derivedDataPath','build/native-acceptance-xcode',
-      '-only-testing:NativeAcceptanceUITests/NativeAcceptanceUITests/'+name,'-resultBundlePath',bundle,'test']);
-    const result=await test('xctest',method,resultBundle);
-    if (result.code!==0) return {...executionFailure(result.stdout+'\n'+result.stderr,{driver:'XCUITest',stage:'XCTest execution',
-      evidenceFile:`ios-${id}-xctest.log`,exitCode:result.code}),timedOut:result.timedOut};
-    if (id==='N18') {
-      const prepare=await test('prepare-recovery','testPrepareDamagedHead',resultBundle.replace(/\.xcresult$/,'-prepare.xcresult'));
-      if (prepare.code!==0) return {...executionFailure(prepare.stdout+'\n'+prepare.stderr,{driver:'XCUITest',
-        stage:'Recovery fixture setup',evidenceFile:'ios-N18-prepare-recovery.log',exitCode:prepare.code}),timedOut:prepare.timedOut};
-      const matches=[...prepare.stdout.matchAll(/^NATIVE_ACCEPTANCE_DAMAGE_FIXTURE ([a-f0-9]{32}) ([a-f0-9]{8}) ([a-f0-9]{8})$/gm)];
-      if (matches.length!==1) throw Error('Could not identify exactly one terminated recovery fixture');
-      const [,project,predecessor,head]=matches[0];
-      async function containerStore(label) {
-        const container=await run(label,'xcrun',['simctl','get_app_container',device,identity,'data']);
-        if (container.code!==0 || !container.stdout.trim().startsWith('/')) throw Error('Isolated app container unavailable');
-        return join(container.stdout.trim(),'Library/Application Support/draw-buddy-projects');
-      }
-      const root=await containerStore('recovery-container');
-      const file=join(root,`${project}.project`);
-      if (!(await lstat(file)).isFile()) throw Error('Recovery fixture is not a regular file');
-      const snapshot=async (directory,exclude)=>Object.fromEntries(await Promise.all(
-        (await readdir(directory)).filter(name=>/^[a-f0-9]{32}\.project$/.test(name)&&name!==exclude).sort()
-          .map(async name=>[name,createHash('sha256').update(await readFile(join(directory,name))).digest('hex')])));
-      const other=await snapshot(root,`${project}.project`);
-      const original=await readFile(file,'utf8');
-      const damaged=corruptFixtureHead(original,{project,predecessor,head},crc32);
-      const pending=file+'.acceptance-fault';
-      await writeFile(pending,damaged,{flag:'wx'});
-      await rename(pending,file);
-      const source=join(app,'ios/NativeAcceptanceUITests.swift');
-      const driver=await readFile(source,'utf8');
-      if (!driver.includes('NATIVE_DAMAGE_PLACEHOLDER')) throw Error('Recovery marker missing in isolated test driver');
-      await writeFile(source,driver.replace('NATIVE_DAMAGE_PLACEHOLDER',`${project} ${predecessor}`));
-      const recover=await test('recover-predecessor','testRecoverDamagedHead',resultBundle.replace(/\.xcresult$/,'-recover.xcresult'));
-      let headUnchanged=false,otherUnchanged=false,storageError,afterRoot;
+      '-only-testing:NativeAcceptanceUITests/NativeAcceptanceUITests/'+name,'-resultBundlePath',bundle,
+      ...iosSemanticsBuildSettings(id),buildOnly?'build-for-testing':prebuilt?'test-without-building':'test'],
+      buildOnly?{limit:buildLimitMs}:operatorPan?{limit:buildLimitMs,abort,onOutput:true}:{});
+    if (buildOnly) {
+      const build=await test('build-for-testing',method,resultBundle);
+      const buildExecution={exitCode:build.code,timedOut:build.timedOut,signal:build.signal,
+        durationMs:build.durationMs,limitMs:buildLimitMs};
+      if (build.code===0 && !build.timedOut) return {status:'PASS',buildExecution};
+      return {...blocked(build.timedOut
+        ? 'Supplementary XCTest build-for-testing exceeded its 20-minute deadline.'
+        : 'Supplementary XCTest build-for-testing failed. See the build log.'),
+        timedOut:build.timedOut,buildExecution};
+    }
+    if (id==='N18') return executeN18({app,device,identity,run,test,resultBundle,writeLog});
+    if (operatorPan) {
+      const recover=(before,drawn)=>readOperatorPan({app,device,identity,run,before,drawn,writeLog});
+      let verdict;
       try {
-        afterRoot=await containerStore('recovery-container-after');
-        headUnchanged=(await readFile(join(afterRoot,`${project}.project`),'utf8'))===damaged;
-        otherUnchanged=JSON.stringify(await snapshot(afterRoot,`${project}.project`))===JSON.stringify(other);
-      } catch (error) { storageError=error.message; }
-      await writeLog('fault',JSON.stringify({identity,project,predecessor,head,headUnchanged,otherUnchanged,
-        storageError,containerChanged:afterRoot?afterRoot!==root:null},null,2));
-      if (recover.code!==0) return {...executionFailure(recover.stdout+'\n'+recover.stderr,{driver:'XCUITest',
-        stage:'Damaged head recovery',evidenceFile:'ios-N18-recover-predecessor.log',exitCode:recover.code}),timedOut:recover.timedOut};
-      if (storageError) return {status:'BLOCKED_ENVIRONMENT',reason:storageError};
-      if (!headUnchanged||!otherUnchanged) return {status:'FAIL',reason:'Read-only recovery changed durable fixture files'};
-      const deliveryDirectory=join(afterRoot,'..','acceptance-received');
-      const filename=`draw-buddy-${project}.drawbuddy`;
-      const bytes=await readFile(join(deliveryDirectory,filename));
-      const recovered=JSON.parse(bytes);
-      if (await readFile(join(deliveryDirectory,'complete'),'utf8')!=='received' ||
-          recovered.crc32!==predecessor ||
-          recovered.project!==JSON.parse(JSON.parse(original).row.previous).project) {
-        return {status:'FAIL',reason:'Delivered predecessor does not match the validated revision'};
+        const result=await test('xctest',method,resultBundle);
+        const log=result.stdout+'\n'+result.stderr;
+        const failure=result.code!==0?executionFailure(log,{driver:'XCUITest',
+          stage:'Scripted pinch and operator pan',evidenceFile:'ios-N07-xctest.log',exitCode:result.code}):null;
+        if (abort?.aborted && failure?.diagnostic.classification!=='test assertion') {
+          verdict={status:'NOT_RUN',reason:'Operator cancelled capture'};
+        } else if (failure) {
+          verdict={...failure,timedOut:result.timedOut};
+        } else {
+          const scripted=validateN07Trace(log);
+          const pan=await collectOperatorPan({identity,log,writeLog,recover});
+          verdict={...pan,scripted,operatorPan:pan.evidence};
+        }
+        if (result.code!==0 && !abort?.aborted) {
+          try {
+            const {trace}=await recover();
+            await writeLog('operator-pan-contacts',JSON.stringify(trace,null,2));
+          } catch (error) { verdict.secondaryError=error.message; }
+        }
+      } catch (error) { verdict={status:'FAIL',reason:error.message}; }
+      const cleanup=await cleanupOperatorPan({run,device,identity});
+      try { await writeLog('operator-pan-cleanup',JSON.stringify(cleanup,null,2)); }
+      catch (error) { cleanup.errors.push(error.message); cleanup.status='FAIL'; }
+      if (verdict.status==='PASS' && cleanup.status!=='PASS') {
+        return {...verdict,status:'FAIL',reason:'Isolated operator-pan cleanup could not be verified',cleanup};
       }
-      const artifact=resultBundle.replace(/\.xcresult$/,'-recovered.drawbuddy');
-      await writeFile(artifact,bytes,{flag:'wx'});
-      const binary=await readFile(join(app,'build/native-acceptance-xcode/Build/Products/Debug-iphonesimulator/Runner.app/Runner'));
-      return {status:'PASS',binarySha256:createHash('sha256').update(binary).digest('hex'),
-        evidence:{project,predecessor,headUnchanged,otherUnchanged,artifact:artifact.split('/').at(-1),
-          artifactSha256:createHash('sha256').update(bytes).digest('hex')}};
+      return {...verdict,cleanup};
+    }
+    const result=await test('xctest',method,resultBundle);
+    // Collect independently of XCTest outcome and before isolated app cleanup.
+    const semanticsProbe=lifecycle?await collectSemanticsProbe({id,identity,device,run,writeLog}):undefined;
+    const log=result.stdout+'\n'+result.stderr;
+    const lookupTrace=id==='N15'?await collectN15Lookup({identity,device,log,run,writeLog}):undefined;
+    if (result.code!==0) {
+      const partialLease=id==='N15'?await collectFailedN15Lease({identity,device,log,run,writeLog}):undefined;
+      return {...executionFailure(log,{driver:'XCUITest',stage:'XCTest execution',
+        evidenceFile:`ios-${id}-xctest.log`,exitCode:result.code}),timedOut:result.timedOut,
+        ...(lifecycle?{xctest:'FAIL',semanticsProbe}:{}),...(partialLease?{partialLease}:{}),
+        ...(lookupTrace?{lookupTrace}:{})};
+    }
+    if (id==='N07') {
+      try {
+        const verdict=validateN07Trace(log);
+        await writeLog('gestures',JSON.stringify({identity,...verdict},null,2));
+        return verdict;
+      } catch (error) {
+        return {status:'FAIL',reason:error.message,evidence:{artifact:'ios-N07-xctest.log'}};
+      }
     }
     let delivery;
     if (handoff) {
@@ -150,12 +263,13 @@ export async function executeNative({platform,app,device,identity,id,command,wri
       if (projects.length) return {status:'FAIL',reason:'Picker cancellation changed isolated project storage'};
     }
     if (lifecycle) {
-      const observations=[...result.stdout.matchAll(/^NATIVE_ACCEPTANCE_STATE (.+)$/gm)].map(match=>
-        Object.fromEntries(match[1].split(';').map(field=>field.split('='))));
-      const first=observations[0],last=observations.at(-1);
-      if (!first || !last || !/^[a-f0-9]{32}$/.test(first.project) || first.project!==last.project) {
-        return {status:'FAIL',reason:'Lifecycle observations do not identify a single isolated project'};
-      }
+      const observations=[...result.stdout.matchAll(/^NATIVE_ACCEPTANCE_LIFECYCLE (.+)$/gm)];
+      let first,last,records;
+      try {
+        records=observations.map(match=>JSON.parse(match[1]));
+        ({first,last}=validateLifecycleCheckpoints(id,records));
+        await writeLog('lifecycle-checkpoints',JSON.stringify({identity,scenario:id,records},null,2));
+      } catch(error) { return {status:'FAIL',reason:error.message,semanticsProbe,xctest:'PASS',...(lookupTrace?{lookupTrace}:{})}; }
       const container=await run('lifecycle-container','xcrun',['simctl','get_app_container',device,identity,'data']);
       if (container.code!==0 || !container.stdout.trim().startsWith('/')) throw Error('Lifecycle app container unavailable');
       const file=join(container.stdout.trim(),'Library/Application Support/draw-buddy-projects',first.project+'.project');
@@ -183,9 +297,23 @@ export async function executeNative({platform,app,device,identity,id,command,wri
         await writeLog('lifecycle-store',JSON.stringify({project:first.project,revision:row.revision,
           beforeChecksum:first.checksum,afterChecksum:last.checksum,leaseOwnerRecorded:typeof owner==='string',
           leaseExpiryRecorded:Number.isFinite(until)},null,2));
-      } catch (error) { return {status:'FAIL',reason:error.message}; }
-      return {status:'BLOCKED_UNSUPPORTED',blockerKind:'IMPLEMENTATION_INCOMPLETE',
-        reason:'Durable checksum and original ink verified. Forced lease expiry and independent writer fencing remain incomplete.'};
+      } catch (error) { return {status:'FAIL',reason:error.message,semanticsProbe,xctest:'PASS',...(lookupTrace?{lookupTrace}:{})}; }
+      const artifact='lifecycle-lease';
+      const leaseFile=join(container.stdout.trim(),'Library/Application Support/acceptance-lease.ndjson');
+      let events;
+      try {
+        const info=await lstat(leaseFile);
+        if (!info.isFile() || info.size>256_000) throw Error('Invalid isolated lease artifact');
+        const raw=await readFile(leaseFile,'utf8');
+        await writeLog(artifact,raw);
+        events=raw.trim().split('\n').filter(Boolean).map(line=>JSON.parse(line));
+      } catch (error) {
+        if (error.code!=='ENOENT') return {status:'FAIL',reason:error.message,semanticsProbe,xctest:'PASS',...(lookupTrace?{lookupTrace}:{})};
+      }
+      const final={...documentEvidence(row.text),previous:row.previous?documentEvidence(row.previous).checksum:null,
+        ownerPresent:typeof owner==='string' && owner.length>0,until};
+      return {...verifyNativeLease({identity,scenario:id,checkpoints:records,events,final}),
+        semanticsProbe,xctest:'PASS',...(lookupTrace?{lookupTrace}:{}),...(events?{leaseArtifact:`ios-${id}-${artifact}.log`}:{})};
     }
     if (id==='N17'||id==='N26'||handoff) {
       const products=join(app,'build/native-acceptance-xcode/Build/Products/Debug-iphonesimulator');

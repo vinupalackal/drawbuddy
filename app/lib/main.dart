@@ -1,11 +1,150 @@
+import 'dart:async';
+
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
 
 import 'studio.dart';
 import 'activities.dart';
 import 'project_platform.dart';
 import 'projects.dart';
 
-void main() => runApp(const DrawBuddy());
+void main() {
+  const app = DrawBuddy();
+  runApp(
+    kDebugMode &&
+            !kIsWeb &&
+            defaultTargetPlatform == TargetPlatform.iOS &&
+            const bool.fromEnvironment('DRAW_BUDDY_RETAIN_ACCEPTANCE_SEMANTICS')
+        ? const NativeAcceptanceSemantics(report: _reportSemantics, child: app)
+        : app,
+  );
+}
+
+Future<void> _reportSemantics(Map<String, Object> record) async {
+  try {
+    await const MethodChannel('app.drawbuddy/local-projects')
+        .invokeMethod<void>('recordAcceptanceSemantics', record);
+  } catch (error) {
+    debugPrint('NATIVE_ACCEPTANCE_SEMANTICS_PROBE: ${error.runtimeType}');
+  }
+}
+
+/// Keeps the Flutter semantics tree available to the isolated XCTest client.
+class NativeAcceptanceSemantics extends StatefulWidget {
+  const NativeAcceptanceSemantics({
+    required this.child,
+    this.report,
+    super.key,
+  });
+
+  final Widget child;
+  final Future<void> Function(Map<String, Object>)? report;
+
+  @override
+  State<NativeAcceptanceSemantics> createState() =>
+      _NativeAcceptanceSemanticsState();
+}
+
+class _NativeAcceptanceSemanticsState extends State<NativeAcceptanceSemantics>
+    with WidgetsBindingObserver {
+  late final SemanticsHandle _handle;
+  int _lifecycleGeneration = 0;
+  static const _lookup = MethodChannel('app.drawbuddy/n15-lookup');
+  static const _lookupEnabled =
+      kDebugMode && bool.fromEnvironment('DRAW_BUDDY_N15_LOOKUP');
+  int? _lastResumeFrameGeneration;
+
+  @override
+  void initState() {
+    super.initState();
+    _handle = SemanticsBinding.instance.ensureSemantics();
+    if (widget.report == null) return;
+    WidgetsBinding.instance.addObserver(this);
+    if (_lookupEnabled) {
+      _lookup.setMethodCallHandler((call) async {
+        if (call.method != 'sample') throw MissingPluginException();
+        return _semanticsSnapshot();
+      });
+    }
+    _capture('retained');
+  }
+
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    final generation = ++_lifecycleGeneration;
+    _capture('${state.name}:before-frame');
+    if (state != AppLifecycleState.resumed) return;
+    // Observe a naturally scheduled frame. Do not request one for this probe.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted &&
+          generation == _lifecycleGeneration &&
+          WidgetsBinding.instance.lifecycleState == AppLifecycleState.resumed) {
+        if (_lookupEnabled) _lastResumeFrameGeneration = generation;
+        _capture('resumed:after-frame');
+      }
+    });
+  }
+
+  void _capture(String stage) {
+    final report = widget.report;
+    if (report == null) return;
+    unawaited(report({'stage': stage, ..._semanticsSnapshot()}));
+  }
+
+  Map<String, Object> _semanticsSnapshot() {
+    var canvas = false;
+    var home = false;
+    final identifiers = _lookupEnabled ? <String>{} : null;
+    void inspect(SemanticsNode node) {
+      final id = node.getSemanticsData().identifier;
+      canvas |= id == 'studio.canvas';
+      home |= id == 'home.free-drawing-studio';
+      if (identifiers != null &&
+          identifiers.length < 32 &&
+          (id.startsWith('studio.') || id.startsWith('home.')) &&
+          id.length <= 70) {
+        identifiers.add(id);
+      }
+      node.visitChildren((child) {
+        inspect(child);
+        return true;
+      });
+    }
+
+    for (final view in RendererBinding.instance.renderViews) {
+      final root = view.debugSemantics;
+      if (root != null) inspect(root);
+    }
+    return {
+      'semanticsEnabled': SemanticsBinding.instance.semanticsEnabled,
+      'platformSemanticsEnabled':
+          WidgetsBinding.instance.platformDispatcher.semanticsEnabled,
+      'canvas': canvas,
+      'home': home,
+      if (_lookupEnabled) ...{
+        'lifecycle': WidgetsBinding.instance.lifecycleState?.name ?? 'unknown',
+        'generation': _lifecycleGeneration,
+        'identifiers': identifiers!.toList()..sort(),
+        'resumeFrameGeneration': _lastResumeFrameGeneration ?? -1,
+      },
+    };
+  }
+
+  @override
+  void dispose() {
+    if (widget.report != null) {
+      WidgetsBinding.instance.removeObserver(this);
+      if (_lookupEnabled) _lookup.setMethodCallHandler(null);
+    }
+    _handle.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
+}
 
 class DrawBuddy extends StatefulWidget {
   const DrawBuddy({super.key});

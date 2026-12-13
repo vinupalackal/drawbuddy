@@ -103,6 +103,7 @@ final class ProjectAutosave {
       );
       return;
     }
+    if (!dirty && state == SaveState.failed) _notify(SaveState.saved);
     await flush();
   }
 

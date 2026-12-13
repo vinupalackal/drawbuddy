@@ -4,6 +4,8 @@ import UIKit
 // Intended for an isolated UI test target; the owner bundle must never be used.
 final class NativeAcceptanceUITests: XCTestCase {
     private var app: XCUIApplication!
+    private var acceptanceIdentity: String?
+    private let operatorPanEnabled = false
     private var canvas: XCUIElement { app.descendants(matching: .any)["studio.canvas"].firstMatch }
 
     override func setUpWithError() throws {
@@ -13,8 +15,13 @@ final class NativeAcceptanceUITests: XCTestCase {
             throw NSError(domain: "NativeAcceptance", code: 1)
         }
         app = XCUIApplication(bundleIdentifier: id)
+        acceptanceIdentity = id
         app.launch()
         if ["testRecoverDamagedHead", "testCancelDocumentPicker", "testShareWorksheet"].contains(where: { name.contains($0) }) { return }
+        openEmptyStudio()
+    }
+
+    private func openEmptyStudio() {
         let studio = app.descendants(matching: .any)["home.free-drawing-studio"].firstMatch
         guard app.wait(for: .runningForeground, timeout: 12) else {
             XCTFail("Isolated app did not enter foreground after launch; state \(app.state.rawValue)")
@@ -85,48 +92,91 @@ final class NativeAcceptanceUITests: XCTestCase {
             "Expected Studio observation matching \(pattern); observed \(String(describing: canvas.value))")
     }
 
+    private func lifecycleCheckpoint(_ stage: String) throws -> [String: Double] {
+        let values = try state()
+        var checkpoint: [String: Any] = ["stage": stage, "project": try projectID(),
+            "checksum": try observation("checksum")]
+        for key in ["revision", "pauses", "resumes", "ink", "hash", "saved"] {
+            checkpoint[key] = try XCTUnwrap(values[key], "Missing lifecycle field \(key)")
+        }
+        let bytes = try JSONSerialization.data(withJSONObject: checkpoint, options: [.sortedKeys])
+        let line = try XCTUnwrap(String(data: bytes, encoding: .utf8))
+        print("NATIVE_ACCEPTANCE_LIFECYCLE \(line)")
+        return values
+    }
+
     private func verifyLifecycle(continueDrawing: Bool) throws {
         exampleStroke()
         waitForState(";saved=1;")
-        let before = try state()
+        let before = try lifecycleCheckpoint("baseline")
         let project = try projectID()
         let revision = try XCTUnwrap(before["revision"])
         let checksum = try observation("checksum")
+        let pauses = Int(try XCTUnwrap(before["pauses"]))
+        let resumes = Int(try XCTUnwrap(before["resumes"]))
         XCTAssertFalse(checksum.isEmpty)
         XCTAssertGreaterThan(revision, 0)
         XCTAssertEqual(before["ink"], 1)
-        print("NATIVE_ACCEPTANCE_INTERACTION background and foreground")
-        XCUIDevice.shared.press(.home)
-        let backgrounded = app.wait(for: .runningBackground, timeout: 10) ||
-            app.state == .runningBackgroundSuspended
-        XCTAssertTrue(backgrounded, "Expected backgrounded isolated app; observed \(app.state.rawValue)")
-        app.activate()
-        XCTAssertTrue(app.wait(for: .runningForeground, timeout: 10),
-                      "Expected foreground isolated app; observed \(app.state.rawValue)")
-        if !canvas.waitForExistence(timeout: 10) {
-            capture("Foreground without Studio canvas")
-            let hierarchy = XCTAttachment(string: app.debugDescription)
-            hierarchy.name = "Foreground accessibility hierarchy"
-            hierarchy.lifetime = .keepAlways
-            add(hierarchy)
-            XCTFail("Foreground Studio canvas missing for project \(project), revision \(revision), checksum \(checksum); Home control present: \(app.descendants(matching: .any)["home.free-drawing-studio"].firstMatch.exists)")
-            return
+        for cycle in 1...(continueDrawing ? 1 : 2) {
+            print("NATIVE_ACCEPTANCE_INTERACTION background and foreground cycle \(cycle)")
+            XCUIDevice.shared.press(.home)
+            let backgrounded = app.wait(for: .runningBackground, timeout: 10) ||
+                app.state == .runningBackgroundSuspended
+            XCTAssertTrue(backgrounded, "Expected backgrounded isolated app; observed \(app.state.rawValue)")
+            if !continueDrawing && cycle == 1 {
+                // Native store leases last 30 seconds. The first inactive interval spans that window.
+                let deadline = ProcessInfo.processInfo.systemUptime + 32
+                Thread.sleep(forTimeInterval: max(0, deadline - ProcessInfo.processInfo.systemUptime))
+                XCTAssertGreaterThanOrEqual(ProcessInfo.processInfo.systemUptime - (deadline - 32), 30)
+                XCTAssertTrue(app.state == .runningBackground || app.state == .runningBackgroundSuspended,
+                              "App did not stay in a native background state")
+            }
+            app.activate()
+            XCTAssertTrue(app.wait(for: .runningForeground, timeout: 10),
+                          "Expected foreground isolated app; observed \(app.state.rawValue)")
+            if !continueDrawing { traceLookup(cycle, "lookup-start") }
+            let exists = canvas.waitForExistence(timeout: 10)
+            if !continueDrawing { traceLookup(cycle, "lookup-end", exists: exists) }
+            if !exists {
+                capture("Foreground without Studio canvas")
+                if !continueDrawing { traceLookup(cycle, "hierarchy-start") }
+                let hierarchy = XCTAttachment(string: app.debugDescription)
+                if !continueDrawing { traceLookup(cycle, "hierarchy-end") }
+                hierarchy.name = "Foreground accessibility hierarchy"
+                hierarchy.lifetime = .keepAlways
+                add(hierarchy)
+                XCTFail("Foreground Studio canvas missing for project \(project), revision \(revision), checksum \(checksum); Home control present: \(app.descendants(matching: .any)["home.free-drawing-studio"].firstMatch.exists)")
+                return
+            }
+            waitForState(";saved=1;pauses=\(pauses + cycle);resumes=\(resumes + cycle);")
+            let resumed = try lifecycleCheckpoint("resumed-\(cycle)")
+            XCTAssertEqual(try projectID(), project)
+            XCTAssertEqual(resumed["revision"], revision)
+            XCTAssertEqual(try observation("checksum"), checksum)
+            XCTAssertEqual(resumed["hash"], before["hash"])
+            XCTAssertEqual(resumed["ink"], before["ink"])
         }
-        waitForState(";saved=1;pauses=[1-9][0-9]*;resumes=[1-9][0-9]*;")
-        let resumed = try state()
-        XCTAssertEqual(try projectID(), project)
-        XCTAssertEqual(resumed["revision"], revision)
-        XCTAssertEqual(try observation("checksum"), checksum)
-        XCTAssertEqual(resumed["hash"], before["hash"])
-        XCTAssertEqual(resumed["ink"], before["ink"])
         if continueDrawing {
             exampleStroke()
             waitForState(";revision=\(Int(revision) + 1);checksum=[0-9a-f]+;saved=1;")
-            let committed = try state()
+            let committed = try lifecycleCheckpoint("edited")
             XCTAssertEqual(try projectID(), project)
             XCTAssertEqual(committed["ink"], 2)
             XCTAssertNotEqual(committed["hash"], before["hash"])
         }
+    }
+
+    private func traceLookup(_ cycle: Int, _ phase: String, exists: Bool? = nil) {
+        guard let identity = acceptanceIdentity else { return }
+        let key = "c\(cycle).\(phase)"
+        var record: [String: Any] = ["key": key, "identity": identity,
+            "uptime": ProcessInfo.processInfo.systemUptime]
+        if let exists { record["exists"] = exists }
+        guard let data = try? JSONSerialization.data(withJSONObject: record, options: [.sortedKeys]),
+              let text = String(data: data, encoding: .utf8) else { return }
+        print("NATIVE_ACCEPTANCE_LOOKUP \(text)")
+        CFNotificationCenterPostNotification(CFNotificationCenterGetDarwinNotifyCenter(),
+            CFNotificationName("\(identity).n15.\(key)" as CFString), nil, nil, true)
     }
 
     private func observation(_ key: String) throws -> String {
@@ -167,7 +217,25 @@ final class NativeAcceptanceUITests: XCTestCase {
         XCTAssertEqual(try observation("checksum"), checksum)
     }
 
+    private func recoverySnapshot(_ phase: String) throws {
+        let identity = try XCTUnwrap(acceptanceIdentity)
+        let name = "\(identity).n18.\(phase)"
+        let complete = XCTDarwinNotificationExpectation(notificationName: name + ".complete")
+        CFNotificationCenterPostNotification(CFNotificationCenterGetDarwinNotifyCenter(),
+            CFNotificationName(name as CFString), nil, nil, true)
+        XCTAssertEqual(XCTWaiter.wait(for: [complete], timeout: 12), .completed,
+            "Missing isolated repository snapshot for \(phase)")
+    }
+
     func testPrepareDamagedHead() throws {
+        exampleStroke()
+        waitForState(";revision=1;checksum=[0-9a-f]+;saved=1;")
+        let neighbor = try projectID()
+        let neighborChecksum = try observation("checksum")
+        app.terminate()
+        XCTAssertTrue(app.wait(for: .notRunning, timeout: 10))
+        app.launch()
+        openEmptyStudio()
         exampleStroke()
         waitForState(";revision=1;checksum=[0-9a-f]+;saved=1;")
         let project = try projectID()
@@ -176,9 +244,14 @@ final class NativeAcceptanceUITests: XCTestCase {
         waitForState(";revision=2;checksum=[0-9a-f]+;saved=1;")
         let head = try observation("checksum")
         XCTAssertNotEqual(predecessor, head)
+        XCTAssertNotEqual(project, neighbor)
+        try recoverySnapshot("prepared")
         app.terminate()
         XCTAssertTrue(app.wait(for: .notRunning, timeout: 10))
-        print("NATIVE_ACCEPTANCE_DAMAGE_FIXTURE \(project) \(predecessor) \(head)")
+        let fixture = ["project": project, "predecessor": predecessor, "head": head,
+                       "neighbor": neighbor, "neighborChecksum": neighborChecksum]
+        let data = try JSONSerialization.data(withJSONObject: fixture)
+        print("NATIVE_ACCEPTANCE_DAMAGE_FIXTURE \(String(decoding: data, as: UTF8.self))")
     }
 
     func testRecoverDamagedHead() throws {
@@ -186,18 +259,35 @@ final class NativeAcceptanceUITests: XCTestCase {
         guard fixture.count == 2 else { XCTFail("Missing validated recovery fixture"); return }
         let project = String(fixture[0])
         let checksum = String(fixture[1])
+        print("NATIVE_ACCEPTANCE_RECOVERY_OPEN \(Int(Date().timeIntervalSince1970 * 1000))")
         try openProject(project)
         XCTAssertEqual(try projectID(), project)
         XCTAssertEqual(try state()["revision"], 1)
         XCTAssertEqual(try observation("checksum"), checksum)
         XCTAssertEqual(try state()["ink"], 1)
         XCTAssertEqual(try observation("readOnly"), "1", "Recovered predecessor controller must be read only")
+        let drawingHash = try state()["hash"]
+        try recoverySnapshot("acquired")
+        let message = "Recovered the previous revision. Export it or save a separate copy from My Projects."
+        let recovery = app.descendants(matching: .any)["studio.recovery-notice"].firstMatch
+        guard recovery.waitForExistence(timeout: 4) else {
+            capture("Missing recovered Studio notice")
+            XCTFail("Expected user-visible predecessor recovery notice")
+            return
+        }
+        XCTAssertEqual(recovery.label, message, "Recovery explanation must describe the recovered revision")
+        XCTAssertTrue(app.frame.contains(recovery.frame) && !recovery.frame.isEmpty,
+                      "Recovery explanation must be visible in Studio")
         exampleStroke()
         XCTAssertEqual(try observation("checksum"), checksum)
+        XCTAssertEqual(try state()["revision"], 1)
+        XCTAssertEqual(try state()["hash"], drawingHash)
         XCTAssertEqual(try state()["ink"], 1, "Attempted draw modified a read-only predecessor")
+        try recoverySnapshot("drawn")
         capture("Recovered predecessor")
         tapButton("Export editable backup")
         deliverToLocalReceiver()
+        try recoverySnapshot("exported")
         app.terminate()
         XCTAssertTrue(app.wait(for: .notRunning, timeout: 10))
     }
@@ -269,10 +359,21 @@ final class NativeAcceptanceUITests: XCTestCase {
 
     private func deliverToLocalReceiver() {
         print("NATIVE_ACCEPTANCE_INTERACTION system share to isolated receiver")
-        let receiver = app.buttons["Acceptance local receiver"].firstMatch
-        XCTAssertTrue(receiver.waitForExistence(timeout: 12), "Isolated receiver missing from native share sheet")
-        receiver.tap()
-        let dismissed = XCTNSPredicateExpectation(predicate: NSPredicate { _, _ in !receiver.exists }, object: nil)
+        let title = "Acceptance local receiver"
+        let cell = app.cells.matching(NSPredicate(
+            format: "identifier == %@ AND label == %@", "actionGroupCell", title)).firstMatch
+        let button = app.buttons.matching(NSPredicate(format: "label == %@", title)).firstMatch
+        let ready = XCTNSPredicateExpectation(predicate: NSPredicate { _, _ in
+            (cell.exists && cell.isHittable) || (button.exists && button.isHittable)
+        }, object: nil)
+        guard XCTWaiter.wait(for: [ready], timeout: 12) == .completed else {
+            capture("Native share receiver unavailable")
+            XCTFail("No hittable isolated receiver action cell or button in native share sheet")
+            return
+        }
+        (cell.exists && cell.isHittable ? cell : button).tap()
+        let dismissed = XCTNSPredicateExpectation(
+            predicate: NSPredicate { _, _ in !cell.exists && !button.exists }, object: nil)
         XCTAssertEqual(XCTWaiter.wait(for: [dismissed], timeout: 12), .completed, "Native share sheet did not close")
     }
 
@@ -297,25 +398,109 @@ final class NativeAcceptanceUITests: XCTestCase {
         XCTAssertEqual(try XCTUnwrap(stroke["lastY"]), expectedY, accuracy: oneInputPoint)
     }
 
+    @discardableResult
+    private func recordN07(_ stage: String, drawPoint: CGPoint? = nil) throws -> [String: Double] {
+        let values = try state()
+        var checkpoint: [String: Any] = values.mapValues { $0 as Any }
+        checkpoint["project"] = try projectID()
+        checkpoint["checksum"] = try observation("checksum")
+        checkpoint["strokeIDs"] = try observation("strokeIDs").split(separator: ",").map(String.init)
+        if let drawPoint {
+            checkpoint["pointX"] = drawPoint.x
+            checkpoint["pointY"] = drawPoint.y
+        }
+        let bytes = try JSONSerialization.data(withJSONObject: checkpoint)
+        print("N07 \(stage) \(String(decoding: bytes, as: UTF8.self))")
+        return values
+    }
+
     func testNativePinch() throws {
         print("NATIVE_ACCEPTANCE_INTERACTION native pinch")
         exampleStroke()
-        let baseline = try state()
-        XCTAssertEqual(baseline["ink"], 1)
+        waitForState(";revision=1;checksum=[0-9a-f]+;saved=1;")
+        try recordN07("baseline")
         canvas.pinch(withScale: 1.7, velocity: 1)
-        let enlarged = try state()
-        XCTAssertGreaterThan(enlarged["zoom"] ?? 0, baseline["zoom"] ?? 0)
-        XCTAssertEqual(enlarged["ink"], baseline["ink"])
-        XCTAssertEqual(enlarged["hash"], baseline["hash"])
-        XCTAssertGreaterThanOrEqual(enlarged["contacts"] ?? 0, 2)
-        XCTAssertLessThanOrEqual(enlarged["zoom"] ?? .infinity, 4)
+        try recordN07("pinch-out")
         canvas.pinch(withScale: 0.65, velocity: -1)
-        let reduced = try state()
-        XCTAssertLessThan(reduced["zoom"] ?? 0, enlarged["zoom"] ?? 0)
-        XCTAssertGreaterThanOrEqual(reduced["zoom"] ?? 0, 0.5)
-        XCTAssertEqual(reduced["hash"], baseline["hash"])
+        try recordN07("pinch-in")
+
+        for (name, target, factor, velocity) in [
+            ("max", 4.0, CGFloat(1.7), CGFloat(1)),
+            ("min", 0.5, CGFloat(0.65), CGFloat(-1)),
+        ] {
+            var reached = false
+            // Bound the number of native gestures. Assert the actual product
+            // limit rather than assuming XCTest delivered the requested scale.
+            for attempt in 1...12 {
+                canvas.pinch(withScale: factor, velocity: velocity)
+                reached = try state()["zoom"] == target
+                try recordN07(reached ? name : "\(name)-\(attempt)")
+                if reached { break }
+            }
+            XCTAssertTrue(reached, "Native pinch did not reach the \(name) clamp")
+        }
+        let drawPoint = CGPoint(x: canvas.frame.width / 2, y: canvas.frame.height / 2)
         try verifyCenteredStroke()
-        XCTAssertEqual(try state()["ink"], 2)
+        waitForState(";revision=2;checksum=[0-9a-f]+;saved=1;")
+        try recordN07("drawn", drawPoint: drawPoint)
+        tapButton("Zoom in")
+        try recordN07("control-zoom")
+        if operatorPanEnabled { try captureOperatorPan() }
+    }
+
+    private func operatorCheckpoint(_ stage: String, drawPoint: CGPoint? = nil) throws {
+        let frame = canvas.frame
+        var checkpoint: [String: Any] = try state().mapValues { $0 as Any }
+        checkpoint["frame"] = [frame.minX, frame.minY, frame.width, frame.height]
+        checkpoint["project"] = try projectID()
+        checkpoint["checksum"] = try observation("checksum")
+        checkpoint["strokeIDs"] = try observation("strokeIDs").split(separator: ",").map(String.init)
+        if let drawPoint {
+            checkpoint["pointX"] = drawPoint.x
+            checkpoint["pointY"] = drawPoint.y
+        }
+        let bytes = try JSONSerialization.data(withJSONObject: checkpoint)
+        print("N07_PAN \(stage) \(String(decoding: bytes, as: UTF8.self))")
+    }
+
+    private func captureOperatorPan() throws {
+        let identity = try XCTUnwrap(acceptanceIdentity)
+        let session = identity + ".n07-pan"
+        try operatorCheckpoint("before")
+        let before = try state()
+        let ready = XCTDarwinNotificationExpectation(notificationName: session + ".ready")
+        let done = XCTDarwinNotificationExpectation(notificationName: session + ".done")
+        CFNotificationCenterPostNotification(CFNotificationCenterGetDarwinNotifyCenter(),
+            CFNotificationName((session + ".arm") as CFString), nil, nil, true)
+        guard XCTWaiter.wait(for: [ready], timeout: 12) == .completed else {
+            print("N07_PAN_OUTCOME probe-unavailable")
+            return
+        }
+        print("N07_PAN_READY_UPTIME \(ProcessInfo.processInfo.systemUptime)")
+        FileHandle.standardOutput.write(Data("N07_PAN_READY Hold two fingers near canvas center, slide both together a short distance, and lift both within 60 seconds.\n".utf8))
+        let outcome = XCTWaiter.wait(for: [done], timeout: 60)
+        // The app emits a done notification only after the raw trace is durable.
+        guard outcome == .completed else {
+            let flushed = XCTDarwinNotificationExpectation(notificationName: session + ".flushed")
+            CFNotificationCenterPostNotification(CFNotificationCenterGetDarwinNotifyCenter(),
+                CFNotificationName((session + ".flush") as CFString), nil, nil, true)
+            print("N07_PAN_TIMEOUT_FLUSH \(XCTWaiter.wait(for: [flushed], timeout: 5))")
+            try? operatorCheckpoint("timeout")
+            print("N07_PAN_OUTCOME timeout")
+            return
+        }
+        try operatorCheckpoint("after")
+        let after = try state()
+        guard after["gestures"] == (before["gestures"] ?? 0) + 1,
+              after["ink"] == before["ink"] else {
+            print("N07_PAN_OUTCOME completed")
+            return
+        }
+        let drawPoint = CGPoint(x: canvas.frame.width / 2, y: canvas.frame.height / 2)
+        try verifyCenteredStroke()
+        waitForState(";revision=3;checksum=[0-9a-f]+;saved=1;")
+        try operatorCheckpoint("drawn", drawPoint: drawPoint)
+        print("N07_PAN_OUTCOME completed")
     }
 
     func testLandscapeAndSubsequentDrawing() throws {

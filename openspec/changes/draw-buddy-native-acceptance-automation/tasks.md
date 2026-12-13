@@ -13,11 +13,11 @@
 
 ## D. Native gestures
 
-- [ ] D.1 Add XCUITest and UI Automator input drivers. Compare explicit zoom controls, native contact delivery and trackpad input for N07. Verify transition, pinch in/out, pan, cancel, subsequent drawing and unchanged committed ink. Report unsupported input honestly.
+- [ ] D.1 Add XCUITest and UI Automator input drivers. Compare explicit zoom controls, native contact delivery and trackpad input for N07. Verify transition, pinch in/out, pan, cancel, subsequent drawing and unchanged committed ink. Report unsupported input honestly. For standalone iOS pan, use the owner-approved operator-assisted simulator touch capture with automated verdict and separate provenance. Android requirements remain applicable.
 
 ## E. Storage and lifecycle
 
-- [ ] E.1 Cover N13–N18 with owned launch, background/foreground and actual termination/relaunch. Verify identity, revision, writer fencing and predecessor recovery against synthetic projects.
+- [ ] E.1 Cover N13–N18 with owned launch, background/foreground and actual termination/relaunch. Verify identity, revision, writer fencing and predecessor recovery against synthetic projects. See the [N15 test plan](n15-test-plan.md) for the concurrent correction and verification package.
 
 ## F. Native file handoff
 

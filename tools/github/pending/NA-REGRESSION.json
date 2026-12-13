@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "na-regression-ios-e1-evidence-20261213",
+  "trackingId": "NA-REGRESSION",
+  "status": "In Progress",
+  "acceptance": "NOT_RUN",
+  "implementationComplete": false,
+  "summary": "N04 passed in the isolated iOS Flutter integration driver. This records one scenario on its observed build while broader candidate regression remains open.",
+  "blocker": "Broader candidate regression remains incomplete. Android E.1 evidence remains blocked.",
+  "evidence": [
+    "Owner 9DV4sd: N04 PASS using Flutter integration-generated input on the installed isolated iOS app. The acceptance report records application and binary identities.",
+    "iOS N13–N18 have qualifying PASS evidence. Android E.1 implementation and independent execution remain outstanding."
+  ],
+  "checklist": [
+    {
+      "id": "NA-REGRESSION-N04",
+      "text": "Record isolated N04 integration verdict and build identity",
+      "verdict": "PASS"
+    }
+  ]
+}

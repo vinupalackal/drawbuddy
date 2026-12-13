@@ -33,14 +33,10 @@ Future<void> editProject(
       return;
     }
     final row = source.value!;
-    if (row.recovered || fallback) {
+    if (fallback && !row.recovered) {
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: Text(
-            row.recovered
-                ? 'Recovered the previous revision. Export it or save a separate copy from My Projects.'
-                : 'Another tab owns this project. Opened read only.',
-          ),
+          content: Text('Another tab owns this project. Opened read only.'),
         ),
       );
     }
@@ -48,6 +44,7 @@ Future<void> editProject(
       context,
       MaterialPageRoute(
         builder: (_) => Studio(
+          recovered: row.recovered,
           controller: StudioController(
             document: row.project.document,
             project: row.project,

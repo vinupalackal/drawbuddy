@@ -27,6 +27,13 @@ Automation SHALL preserve stable N01–N26 identifiers, verify logical state and
 - **WHEN** an owned test app is terminated and relaunched after a confirmed commit
 - **THEN** the recorded project identity, committed revision and restored logical document match
 
+#### Scenario: Verify standalone iOS pan with operator-assisted native simulator input
+
+- **WHEN** the operator moves two actual simultaneous contacts on the isolated iOS simulator app using supported input forwarding
+- **THEN** the runner validates identity-bound contact delivery, equal-direction translation, preserved spacing and scale, complete release, unchanged committed artwork, and correctly mapped subsequent drawing and durable readback
+- **AND** the runner calculates its own verdict and labels the input operator-assisted native simulator touch, independently of scripted XCTest, Flutter-generated events, trackpad interaction and physical touch
+- **AND** unavailable contact delivery retains a blocker and does not relax Android or other acceptance requirements
+
 ### Requirement: Reproducible native acceptance reports
 
 The runner SHALL write local Markdown, JSON and JUnit reports with build and device identity, input provenance, and per-scenario verdict and diagnostics. Failed and blocked required scenarios SHALL make the aggregate unsuccessful while independent work may continue.

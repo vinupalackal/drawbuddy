@@ -7,6 +7,7 @@ import {join,relative} from 'node:path';
 import {parseArgs,usage,chooseDevice,testIdentity,makeShadow,scenarioIds,flutterCases,nativeCases,interpretFlutter,unsuccessful,junit,markdownReport,layoutScreenshot,scenarioImplementation,acceptanceSummary} from './native_acceptance_core.mjs';
 
 import {executeNative} from './native_drivers.mjs';
+import {repeatN15} from './n15_repeatability.mjs';
 
 const repo=fileURLToPath(new URL('../../',import.meta.url));
 let options;
@@ -22,20 +23,50 @@ const root=join(repo,'app','results');
 await mkdir(root,{recursive:true});
 const output=await mkdtemp(join(root,'native-acceptance-'));
 const platforms=options.platform==='all'?['ios','android']:[options.platform];
-const report={schemaVersion:1,createdAt:new Date().toISOString(),options,environment:{},results:[]};
+const operatorAbort=options.operatorPan?new AbortController():null;
+const cancelOperator=()=>operatorAbort.abort();
+if (operatorAbort) process.on('SIGINT',cancelOperator);
+const report={schemaVersion:1,createdAt:new Date().toISOString(),options,environment:{},results:[],
+  ...(options.repeat?{evidenceKind:'SUPPLEMENTARY_SAME_BINARY_REPEATABILITY'}:{}),
+  ...(options.operatorPan?{evidenceKind:'OPERATOR_ASSISTED_NATIVE_SIMULATOR_TOUCH'}:{})};
 
-async function command(exe,args,{cwd=repo,limit=30000,env=process.env,binary=false}={}) {
+async function command(exe,args,{cwd=repo,limit=30000,env=process.env,binary=false,input,abort,onOutput=false}={}) {
   return new Promise(resolveCommand=>{
-    const child=spawn(exe,args,{cwd,env,stdio:['ignore','pipe','pipe']});
-    let stdout='',stderr='',timedOut=false;
+    const started=performance.now();
+    const child=spawn(exe,args,{cwd,env,stdio:[input===undefined?'ignore':'pipe','pipe','pipe']});
+    let stdout='',stderr='',timedOut=false,pendingOutput='';
+    let cancelTimer;
+    const cancel=()=>{
+      child.kill('SIGTERM');
+      cancelTimer=setTimeout(()=>child.kill('SIGKILL'),5000);
+    };
+    abort?.addEventListener('abort',cancel,{once:true});
+    if (abort?.aborted) cancel();
+    if (input!==undefined) {
+      child.stdin.on('error',error=>{stderr+=error.message;});
+      child.stdin.end(input);
+    }
     const chunks=[];
     const timer=setTimeout(()=>{timedOut=true;child.kill('SIGKILL');},limit);
-    child.stdout.on('data',data=>{if (binary) chunks.push(data); else stdout+=data;});
+    child.stdout.on('data',data=>{
+      if (binary) chunks.push(data);
+      else stdout+=data;
+      if (onOutput) {
+        const lines=(pendingOutput+data).split('\n');
+        pendingOutput=lines.pop();
+        for (const line of lines) {
+          const mark=line.indexOf('N07_PAN_READY ');
+          if (mark>=0) console.log(line.slice(mark));
+        }
+      }
+    });
     child.stderr.on('data',data=>{stderr+=data;});
     child.on('error',error=>{stderr+=error.message;});
-    child.on('close',code=>{
+    child.on('close',(code,signal)=>{
       clearTimeout(timer);
-      resolveCommand({code:code??1,stdout:binary?Buffer.concat(chunks):stdout,stderr,timedOut});
+      clearTimeout(cancelTimer);
+      abort?.removeEventListener('abort',cancel);
+      resolveCommand({code:code??1,stdout:binary?Buffer.concat(chunks):stdout,stderr,timedOut,signal,durationMs:Math.round(performance.now()-started)});
     });
   });
 }
@@ -213,11 +244,23 @@ else for (const platform of platforms) {
     for (const row of eligible) {
       if (nativeCases.has(row.id)) {
         const prefix=`${platform}-${row.id}`;
-        const verdict=await executeNative({platform,app,device,identity,id:row.id,command,
-          writeLog:(label,value)=>writeFile(join(output,`${prefix}-${label}.log`),value),
-          resultBundle:join(output,`${prefix}.xcresult`)});
-        Object.assign(row,verdict,{buildFiles:await buildIdentity(app,platform,true),applicationIdentity:identity,harness:'Native driver',target:platform==='ios'?'Native simulator':'Native emulator',
-          input:'OS-injected input'});
+        const scenario=(tag,settings={})=>executeNative({platform,app,device,identity,id:row.id,command,
+          writeLog:(label,value)=>writeFile(join(output,`${tag}-${label}.log`),value),
+          resultBundle:join(output,`${tag}.xcresult`),...settings});
+        if (options.operatorPan) console.log('Keep the authorized Device Hub simulator in view. Wait for N07_PAN_READY before touching it. Ctrl-C cancels capture.');
+        const verdict=options.repeat
+          ? await repeatN15({app,device,identity,command,
+              writeLog:(label,value)=>writeFile(join(output,`${prefix}-${label}.log`),value),
+              runCase:(cycle,settings)=>scenario(`${prefix}-repeat-${cycle}`,settings),
+              readProject:async cycle=>{
+                const tag=`${prefix}-repeat-${cycle}`;
+                const [checkpoints,container]=await Promise.all(['lifecycle-checkpoints','lifecycle-container']
+                  .map(label=>readFile(join(output,`${tag}-${label}.log`),'utf8')));
+                return {project:JSON.parse(checkpoints).records[0].project,container:container.trim()};
+              }})
+          : await scenario(prefix,{operatorPan:!!options.operatorPan,abort:operatorAbort?.signal});
+        Object.assign(row,verdict,{...(options.repeat?{supplementary:true}:{}),buildFiles:await buildIdentity(app,platform,true),applicationIdentity:identity,harness:options.operatorPan?'Operator-assisted native driver':'Native driver',target:platform==='ios'?'Native simulator':'Native emulator',
+          input:options.operatorPan?'operator-assisted native simulator touch':'OS-injected input'});
         if (!verdict.timedOut) continue;
         for (const later of eligible.filter(item=>item.status==='NOT_RUN')) {
           Object.assign(later,{status:'BLOCKED_ENVIRONMENT',reason:'Prior owned test timed out. Device state is not reusable.'});
@@ -255,7 +298,7 @@ else for (const platform of platforms) {
       Object.assign(row,{status:'BLOCKED_ENVIRONMENT',reason:error.message});
     }
   } finally {
-    if (device && identity && /^app\.drawbuddy\.acceptance\.r[a-f0-9]{12}$/.test(identity)) {
+    if (!options.repeat && !options.operatorPan && device && identity && /^app\.drawbuddy\.acceptance\.r[a-f0-9]{12}$/.test(identity)) {
       const sdk=process.env.ANDROID_HOME??process.env.ANDROID_SDK_ROOT;
       const adb=sdk?join(sdk,'platform-tools','adb'):'adb';
       env.cleanup=platform==='ios'
@@ -271,6 +314,8 @@ report.exitCode=unsuccessful(report.results,options.preflight)?1:0;
 await writeFile(join(output,'report.json'),JSON.stringify(report,null,2)+'\n');
 await writeFile(join(output,'environment.json'),JSON.stringify(report.environment,null,2)+'\n');
 await writeFile(join(output,'junit.xml'),junit(report.results));
-await writeFile(join(output,'report.md'),markdownReport(report.results,report.environment));
+await writeFile(join(output,'report.md'),
+  (options.repeat?'# Supplementary N15 same-binary repeatability\n\n':'')+markdownReport(report.results,report.environment));
+if (operatorAbort) process.removeListener('SIGINT',cancelOperator);
 console.log(output);
 process.exitCode=report.exitCode;

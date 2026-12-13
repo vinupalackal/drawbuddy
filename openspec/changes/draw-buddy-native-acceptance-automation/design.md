@@ -43,3 +43,14 @@ OS chooser UIs and app semantics vary by OS, locale and target. Use known local 
 1. Approve this change, SDK test dependency and staged XCUITest/UI Automator approach. Approve exact new Android pins only after compatibility checks. Patrol/Appium would require separate review.
 2. Approve dedicated test app identifiers, disposable destinations, permitted simulator/emulator and physical devices, and any physical signing changes. Agree on handling portrait usability thresholds if new numeric limits become necessary.
 3. Approve operator access before physical runs and separately approve any self-hosted workflow enablement. Keep evidence local unless separately authorized.
+
+### D.1 operator-assisted iOS pan decision
+
+On 2026-12-13 the owner approved operator-assisted OS-delivered iOS
+simulator touch for standalone two-finger N07 pan with automated capture
+and verdict. This exception changes the input delivery mechanism only.
+Use a dedicated isolated app and project. Bind the contact and viewport
+evidence to the selected device, session, source and build. Leave the
+scripted XCTest pan limitation in its own record. Flutter-generated,
+trackpad, Android and physical input remain independently classified.
+This decision authorizes no private API, dependency, purchase or signing.

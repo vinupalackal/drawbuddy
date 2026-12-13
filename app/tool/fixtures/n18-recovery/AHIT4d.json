@@ -1,0 +1,75 @@
+{
+  "source": "AHIT4d",
+  "nodes": [
+    {
+      "type": "StaticText",
+      "identifier": "studio.recovery-notice",
+      "label": "Recovered the previous revision. Export it or save a separate copy from My Projects."
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "More"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Apple Inc"
+    },
+    {
+      "type": "Cell",
+      "identifier": "actionGroupCell",
+      "label": "Copy"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Copy"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Apple Inc"
+    },
+    {
+      "type": "Cell",
+      "identifier": "actionGroupCell",
+      "label": "Acceptance local receiver"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Acceptance local receiver"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Apple Inc"
+    },
+    {
+      "type": "Cell",
+      "identifier": "actionGroupCell",
+      "label": "Save to Files"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Save to Files"
+    },
+    {
+      "type": "StaticText",
+      "identifier": "cellTitleLabel",
+      "label": "Apple Inc"
+    }
+  ],
+  "containerChanged": true,
+  "target": [
+    "58bb2dd19e70132047e797a75f247d6672eaf293372f56ff1e175c55a047597d",
+    "58bb2dd19e70132047e797a75f247d6672eaf293372f56ff1e175c55a047597d"
+  ],
+  "neighbor": [
+    "900a472190885fb91fbe42f49363131fce5829903b2fed182239141ea8b7b7b7",
+    "900a472190885fb91fbe42f49363131fce5829903b2fed182239141ea8b7b7b7"
+  ],
+  "firstError": "Isolated receiver missing from native share sheet"
+}

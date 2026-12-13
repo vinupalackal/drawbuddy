@@ -153,3 +153,7 @@ DB-D19 records the six approved raster rules as `rp-v1`, a compatible measuremen
 The owner directs macOS Chrome/Safari first, followed by native iPhone and Android. DB-D03/DB-D06 amendment and the DB-D05/DB-D07/DB-D19 sequencing exception are recorded in the [cross-platform proposal](../../openspec/changes/draw-buddy-cross-platform-mvp/proposal.md). Flutter is proposed provisionally based on cross-target code sharing. Explicit approval gates Phase A. Definitive framework and renderer selection and Phase 0 acceptance remain open. Prior approvals and evidence retain their historical scope.
 
 The owner's subsequent **opsx:apply draw-buddy-cross-platform-mvp** invocation authorizes proceeding under the reviewed scope and provisional Flutter direction. DB-D03/DB-D06 govern web-first and native delivery, while DB-D05/DB-D07/DB-D19 retain the definitive selection and comparison gates. The architecture benchmark remains deferred for scoped application development. [Apply record](../../openspec/changes/draw-buddy-cross-platform-mvp/apply-evidence.md)
+
+## AI engine architecture direction
+
+The owner approved AI-D01–AI-D10 as planning constraints and authorized exploration. The proposal and production implementation gates remain open. [AI engine owner approval](ai-engine-owner-approval.md)

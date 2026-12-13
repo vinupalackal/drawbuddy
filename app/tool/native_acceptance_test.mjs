@@ -5,7 +5,9 @@ import {spawnSync} from 'node:child_process';
 import {mkdtemp,readFile,rm,mkdir,writeFile} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
-import {parseArgs,chooseDevice,testIdentity,makeShadow,interpretFlutter,unsuccessful,junit,executionFailure,markdownReport,layoutScreenshot,corruptFixtureHead} from './native_acceptance_core.mjs';
+import {parseArgs,chooseDevice,testIdentity,makeShadow,interpretFlutter,unsuccessful,junit,executionFailure,markdownReport,layoutScreenshot,corruptFixtureHead,validateLifecycleCheckpoints,summarizeSemanticsProbe} from './native_acceptance_core.mjs';
+import {iosSemanticsBuildSettings,collectSemanticsProbe} from "./native_drivers.mjs";
+
 
 test('CLI expands only supported focus scopes and rejects ambiguous arguments',()=>{
   assert.deepEqual(parseArgs(['--platform','all','--scenario','layout']).selected,['N08','N09','N10','N11']);
@@ -126,4 +128,124 @@ test('native recovery fault mutates only the verified isolated head checksum',()
   assert.deepEqual(damaged,original);
   assert.throws(()=>corruptFixtureHead(JSON.stringify(original),{...identity,project:'cd'.repeat(16)},crc32),/identity/);
   assert.throws(()=>corruptFixtureHead(JSON.stringify(original),{...identity,predecessor:'ffffffff'},crc32),/checksum/);
+});
+
+test('lifecycle evidence rejects reused counters and separates N15 from N16 edits',()=>{
+  const project='a'.repeat(32);
+  const observation=(stage,revision=1,pauses=0,resumes=0,checksum='abcd1234',ink=1)=>
+    ({stage,project,revision,pauses,resumes,checksum,ink,hash:revision*10,saved:1});
+  const baseline=observation('baseline');
+  const first=observation('resumed-1',1,1,1);
+  const second=observation('resumed-2',1,2,2);
+  assert.equal(validateLifecycleCheckpoints('N15',[baseline,first,second]).last.revision,1);
+  assert.throws(()=>validateLifecycleCheckpoints('N15',[baseline,first,{...second,pauses:1,resumes:1}]),/transition counters/);
+  assert.throws(()=>validateLifecycleCheckpoints('N15',[baseline,first,{...second,project:'b'.repeat(32)}]),/single isolated project/);
+  assert.throws(()=>validateLifecycleCheckpoints('N15',[baseline,first,{...second,checksum:'deadbeef'}]),/committed drawing/);
+  const edited=observation('edited',2,1,1,'badccafe',2);
+  assert.equal(validateLifecycleCheckpoints('N16',[baseline,first,edited]).last.revision,2);
+  assert.throws(()=>validateLifecycleCheckpoints('N16',[baseline,first,{...edited,revision:1}]),/new committed revision/);
+  assert.throws(()=>validateLifecycleCheckpoints('N15',[baseline,first,edited]),/sequence/);
+});
+
+test('XCTest explicit foreground failure is an assertion, not an infrastructure failure',()=>{
+  const log=[
+    "Test Case '-[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery]' started.",
+    'NATIVE_ACCEPTANCE_INTERACTION background and foreground cycle 2',
+    '/tmp/NativeAcceptanceUITests.swift:136: error: -[NativeAcceptanceUITests.NativeAcceptanceUITests testBackgroundRecovery] : failed - Foreground Studio canvas missing',
+  ].join('\n');
+  const verdict=executionFailure(log,{driver:'XCUITest',stage:'XCTest execution',evidenceFile:'xctest.log',exitCode:65});
+  assert.equal(verdict.status,'FAIL');
+  assert.equal(verdict.diagnostic.classification,'test assertion');
+  assert.equal(verdict.diagnostic.interactionReached,true);
+});
+
+test('semantics probe distinguishes Flutter canvas publication from missing foreground frames',()=>{
+  const identity='app.drawbuddy.acceptance.r123456789abc';
+  const record=(stage,semanticsEnabled=true,canvas=true)=>
+    ({identity,stage,semanticsEnabled,platformSemanticsEnabled:false,canvas,home:false});
+  const parse=rows=>summarizeSemanticsProbe(rows.map(row=>JSON.stringify(row)).join('\n'),identity);
+  assert.equal(parse([record('retained'),record('resumed:before-frame'),record('resumed:after-frame')]).foreground[0],
+    'FLUTTER_CANVAS_PRESENT');
+  assert.equal(parse([record('retained'),record('resumed:before-frame')]).foreground[0],
+    'NO_POST_RESUME_FRAME_OBSERVED');
+  assert.equal(parse([record('retained'),record('resumed:before-frame'),record('resumed:after-frame',true,false)]).foreground[0],
+    'FLUTTER_CANVAS_ABSENT');
+  assert.throws(()=>parse([{...record('retained'),identity:'app.drawbuddy.drawBuddy'}]),/identity/);
+});
+
+test('native container sample separates absent root, absent canvas, and truncated traversal',()=>{
+  const identity='app.drawbuddy.acceptance.r123456789abc';
+  const frame={identity,semanticsEnabled:true,platformSemanticsEnabled:true,canvas:true,home:false};
+  const parse=nativeAX=>summarizeSemanticsProbe([
+    {...frame,stage:'resumed:before-frame'},
+    {...frame,stage:'resumed:after-frame',nativeAX},
+  ].map(JSON.stringify).join('\n'),identity).nativeForeground;
+  assert.deepEqual(parse(undefined),undefined);
+  assert.deepEqual(parse('ROOT_ABSENT'),['ROOT_ABSENT']);
+  assert.deepEqual(parse('CANVAS_ABSENT'),['CANVAS_ABSENT']);
+  assert.deepEqual(parse('CANVAS_PRESENT'),['CANVAS_PRESENT']);
+  assert.deepEqual(parse('TRAVERSAL_LIMIT'),['TRAVERSAL_LIMIT']);
+  assert.throws(()=>parse('PASS'),/Invalid semantics probe/);
+});
+
+test('only isolated iOS lifecycle builds explicitly compile the Swift semantics recorder',()=>{
+  const enabled=['SWIFT_ACTIVE_COMPILATION_CONDITIONS=$(inherited) DRAW_BUDDY_ACCEPTANCE_PROBE'];
+  assert.deepEqual(iosSemanticsBuildSettings('N15'),[enabled[0]+' DRAW_BUDDY_N15_LOOKUP']);
+  assert.deepEqual(iosSemanticsBuildSettings('N16'),enabled);
+  for (const id of ['N13','N14','N17','N18','N26']) assert.deepEqual(iosSemanticsBuildSettings(id),[]);
+});
+
+test('isolated probe can be collected after failed XCTest and identifies a missing artifact stage',async()=>{
+  const identity='app.drawbuddy.acceptance.r123456789abc';
+  const args={id:'N15',identity,device:'owned-simulator',
+    run:async (_label,_exe,command)=>{
+      assert.equal(command.at(-2),identity);
+      return {code:0,stdout:'/isolated-container\n'};
+    },
+    stat:async path=>{
+      assert.match(path,/^\/isolated-container\/Library\/Application Support\/acceptance-semantics.ndjson$/);
+      return {size:100,isFile:()=>true};
+    },
+    read:async()=>JSON.stringify({identity,stage:'retained',semanticsEnabled:true,
+      platformSemanticsEnabled:false,canvas:false,home:false}),
+    writeLog:async label=>assert.equal(label,'semantics-probe'),
+  };
+  const failure=executionFailure("Test Case '-[Suite testBackgroundRecovery]' started.\n/tmp/test.swift:136: error: -[Suite testBackgroundRecovery] : failed - Foreground Studio canvas missing",
+    {driver:'XCTest',stage:'test',evidenceFile:'test.log',exitCode:65});
+  const combined={...failure,semanticsProbe:await collectSemanticsProbe(args)};
+  assert.equal(combined.status,'FAIL');
+  assert.equal(combined.semanticsProbe.retentionObserved,true);
+  assert.deepEqual(await collectSemanticsProbe({...args,stat:async()=>{throw Object.assign(Error('missing'),{code:'ENOENT'});}}),
+    {stage:'read-artifact',error:'ENOENT'});
+});
+
+test('failed N15 preserves identity-bound lease observations separately from acceptance',async()=>{
+  const {collectFailedN15Lease}=await import('./native_drivers.mjs');
+  const identity='app.drawbuddy.acceptance.r123456789abc', project='a'.repeat(32);
+  const record={identity,project,before:{project},after:{project}};
+  const log='NATIVE_ACCEPTANCE_LIFECYCLE '+JSON.stringify({stage:'baseline',project});
+  const args={identity,device:'owned-simulator',log,
+    run:async (_label,_exe,command)=>{
+      assert.equal(command.at(-2),identity);
+      return {code:0,stdout:'/isolated-container\n'};
+    },
+    stat:async()=>({isFile:()=>true,size:100}),
+    read:async path=>{
+      assert.match(path,/^\/isolated-container\/Library\/Application Support\/acceptance-lease.ndjson$/);
+      return JSON.stringify(record);
+    },
+    writeLog:async (label,raw)=>{
+      assert.equal(label,'failed-lifecycle-lease');
+      assert.deepEqual(JSON.parse(raw),record);
+    },
+  };
+  const partialLease=await collectFailedN15Lease(args);
+  assert.deepEqual(partialLease,{kind:'partial-diagnostic',project,eventCount:1,artifact:'ios-N15-failed-lifecycle-lease.log'});
+  const report=markdownReport([{platform:'ios',id:'N15',status:'FAIL',reason:'Canvas missing',partialLease}],{});
+  assert.match(report,/N15 FAIL/);
+  assert.match(report,/ios-N15-failed-lifecycle-lease\.log/);
+  assert.equal((await collectFailedN15Lease({...args,log:''})).stage,'identify-baseline');
+  assert.equal((await collectFailedN15Lease({...args,read:async()=>JSON.stringify({...record,project:'b'.repeat(32)})})).stage,'validate-artifact');
+  assert.equal((await collectFailedN15Lease({...args,stat:async()=>({isFile:()=>true,size:256001})})).stage,'read-artifact');
+  assert.equal((await collectFailedN15Lease({...args,stat:async()=>{throw Object.assign(Error(),{code:'ENOENT'});}})).error,'ENOENT');
 });

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "na-n07-operator-timeout-evidence-20261213",
+  "trackingId": "NA-N07",
+  "status": "In Progress",
+  "acceptance": "BLOCKED",
+  "implementationComplete": false,
+  "summary": "Owner jnBpWl verified the pinned toolchain, scripted XCTest PASS and capture readiness. The operator capture timed out; the old harness retained no partial trace, so contact delivery is unknown. The revised probe flushes timed-out evidence before scoped cleanup.",
+  "blocker": "Owner must verify delivery using a supported touch surface and revised capture, which distinguishes an empty observation from incomplete or missing contact evidence. Android remains outstanding.",
+  "evidence": [
+    "Owner qBLajj: two-contact iOS pinch out/in and two unfinished-ink cancellations preserved the existing stroke. It did not prove a saved baseline, focal observations, actual clamp limits or pure pan.",
+    "Recorded replay, Node gesture validation, coordinate math and Flutter pointer lifecycle tests map to D.1, DB-AS-043 and DB-AS-045. Product gesture and persistence logic did not change.",
+    "Three focused Node and recorded-replay checks, 103 Node regressions, 15 Dart domain checks, Dart analysis, Swift source and strict OpenSpec 13/13 passed. Local widget assertions and native execution were blocked before launch.",
+    "Owner focused Flutter gesture 1/1 PASS. Owner iB1nwF: XCTest 1/1 PASS, eight native pinch checkpoints, six cancellations, both clamps, preserved ink and correct subsequent single-stroke coordinates. Aggregate BLOCKED_UNSUPPORTED solely for standalone iOS pan.",
+    "Recorded gesture replay and focal negative control passed. Node focused 4/4 and full 104/104; strict OpenSpec 13/13. No production or harness changes.",
+    "Owner approval recorded on 2026-12-13 without altering product thresholds or Android coverage.",
+    "Operator capture verification: 7/7 focused operator tests, 4/4 scripted replay tests, Node 111/111, domain 15/15, Dart analysis, Swift type checking and strict OpenSpec 13/13 passed. Local owner-style preflight msnXiU was blocked; no native pan verdict.",
+    "Owner jnBpWl: XCTest 1/1, saved pan baseline at revision 2 checksum 02d24a82 and zoom 0.625, 60-second operator timeout, no raw contact trace, cleanup PASS. Operator pan remains unaccepted.",
+    "Historical timeout replay and zero, one and two partial-contact controls passed. Focused 13/13, Node 113/113, Swift type checks and strict OpenSpec 13/13 passed. Local CoreSimulator preflight blocked the revised capture."
+  ],
+  "checklist": [
+    {
+      "id": "N07-TRACE",
+      "text": "Validate recorded native trace and focused geometry and evidence controls offline",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N07-IOS-RUNTIME",
+      "text": "Run revised native focal, clamp, cancellation, integrity and transformed drawing assertions",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N07-PAN",
+      "text": "Collect actual independent two-finger pan evidence and account for platform limitations",
+      "verdict": "BLOCKED"
+    },
+    {
+      "id": "N07-OPERATOR-HARNESS",
+      "text": "Verify passive native capture, same-build validation, durable post-pan coordinates and scoped cleanup offline",
+      "verdict": "PASS"
+    },
+    {
+      "id": "N07-TIMEOUT-TRACE",
+      "text": "Verify timeout does not discard available partial contact evidence or promote missing input to zero contacts",
+      "verdict": "PASS"
+    }
+  ]
+}

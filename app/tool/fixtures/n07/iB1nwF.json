@@ -1,0 +1,352 @@
+{
+  "source": "iB1nwF",
+  "sourceSha256": "1bea7ab23c34bc8bed375ecde4fa93ea211db93096a0666e6224a95b3cd81d93",
+  "buildFiles": {
+    "Runner": "0b801422651c76e02d86fc36fde46b42c2c201fb4e107f13d793aadb5cef00fc",
+    "Frameworks/App.framework/App": "0d06c88155bd35289f630c4c7017dde32fb84c2f666810fe82d7fc4ed0aaa4a7"
+  },
+  "expectedStatus": "BLOCKED_UNSUPPORTED",
+  "observations": [
+    [
+      "baseline",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 1,
+        "scale": 0.1845703125,
+        "originX": 0,
+        "originY": 39.66666666666666,
+        "panX": 0,
+        "panY": 0,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 1,
+        "cancels": 0,
+        "activeTouches": 0,
+        "gestures": 0,
+        "saved": 1,
+        "revision": 1,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "pinch-out",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 3.7596318251491585,
+        "scale": 0.6939164208527255,
+        "originX": -521.570414953191,
+        "originY": -481.90374828652426,
+        "panX": 0,
+        "panY": 7.862030372761559e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 1,
+        "activeTouches": 0,
+        "gestures": 1,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666663,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666663,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "pinch-in",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 2.4803537981538097,
+        "scale": 0.4577996756358106,
+        "originX": -279.78686785107004,
+        "originY": -240.12020118440333,
+        "panX": 0,
+        "panY": 5.122593924218721e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 2,
+        "activeTouches": 0,
+        "gestures": 2,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "max",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 4,
+        "scale": 0.73828125,
+        "originX": -567,
+        "originY": -527.3333333333333,
+        "panX": 0,
+        "panY": 1.0008660566995786e-13,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 3,
+        "activeTouches": 0,
+        "gestures": 3,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666663,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666663,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "min-1",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 2.5987541798745055,
+        "scale": 0.47965287109011867,
+        "originX": -302.1645399962815,
+        "originY": -262.49787332961483,
+        "panX": 0,
+        "panY": 6.505583644580147e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 4,
+        "activeTouches": 0,
+        "gestures": 4,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "min-2",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 1.7144843166296175,
+        "scale": 0.31644290609667747,
+        "originX": -135.03753584299773,
+        "originY": -95.37086917633103,
+        "panX": 0,
+        "panY": 4.237480503187408e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 5,
+        "activeTouches": 0,
+        "gestures": 5,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "min-3",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 1.1311021622333186,
+        "scale": 0.20876787955282933,
+        "originX": -24.77830866209723,
+        "originY": 14.888358004569453,
+        "panX": 0,
+        "panY": 2.7106598519083944e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 6,
+        "activeTouches": 0,
+        "gestures": 6,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "min-4",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 0.7462256078982124,
+        "scale": 0.13773109364527553,
+        "originX": 47.96336010723786,
+        "originY": 87.63002677390453,
+        "panX": 0,
+        "panY": 1.8919299374544307e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 6,
+        "activeTouches": 0,
+        "gestures": 7,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "min",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "a4861fbd",
+        "zoom": 0.5,
+        "scale": 0.09228515625,
+        "originX": 94.5,
+        "originY": 134.16666666666666,
+        "panX": 0,
+        "panY": 1.199040866595169e-14,
+        "ink": 1,
+        "hash": 54723242,
+        "contacts": 2,
+        "cancels": 6,
+        "activeTouches": 0,
+        "gestures": 8,
+        "saved": 1,
+        "revision": 1,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 485470188,
+        "lastX": 1024,
+        "lastY": 1023.9999999999999,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1"
+        ]
+      }
+    ],
+    [
+      "drawn",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "c955aaf1",
+        "zoom": 0.5,
+        "scale": 0.09228515625,
+        "originX": 94.5,
+        "originY": 134.16666666666666,
+        "panX": 0,
+        "panY": 1.199040866595169e-14,
+        "ink": 2,
+        "hash": 170724575,
+        "contacts": 2,
+        "cancels": 6,
+        "activeTouches": 0,
+        "gestures": 8,
+        "saved": 1,
+        "revision": 2,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 54723242,
+        "lastX": 1024,
+        "lastY": 1023.9999999999997,
+        "pointX": 189,
+        "pointY": 228.66666666666669,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1",
+          "ae75a6fb9e9c7c79af84b02e5b34d41e"
+        ]
+      }
+    ],
+    [
+      "control-zoom",
+      {
+        "project": "7fe568d1648f763a2fcdd122abd91160",
+        "checksum": "c955aaf1",
+        "zoom": 0.625,
+        "scale": 0.1153564453125,
+        "originX": 70.875,
+        "originY": 110.54166666666667,
+        "panX": 0,
+        "panY": 1.199040866595169e-14,
+        "ink": 2,
+        "hash": 170724575,
+        "contacts": 2,
+        "cancels": 6,
+        "activeTouches": 0,
+        "gestures": 8,
+        "saved": 1,
+        "revision": 2,
+        "firstFocalX": 189,
+        "firstFocalY": 228.66666666666666,
+        "lastFocalX": 189,
+        "lastFocalY": 228.66666666666666,
+        "priorHash": 54723242,
+        "lastX": 1024,
+        "lastY": 1023.9999999999997,
+        "strokeIDs": [
+          "22713af1e5e91e62e22cab985c913ec1",
+          "ae75a6fb9e9c7c79af84b02e5b34d41e"
+        ]
+      }
+    ]
+  ]
+}

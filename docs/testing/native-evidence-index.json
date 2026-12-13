@@ -1,0 +1,381 @@
+[
+  {
+    "run": "qBLajj",
+    "scenario": "N07",
+    "status": "BLOCKED_UNSUPPORTED",
+    "platform": "ios",
+    "blockerKind": "IMPLEMENTATION_INCOMPLETE",
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "1bea7ab23c34bc8bed375ecde4fa93ea211db93096a0666e6224a95b3cd81d93",
+    "exitCode": 1,
+    "run": "iB1nwF",
+    "scenario": "N07",
+    "status": "BLOCKED_UNSUPPORTED",
+    "platform": "ios",
+    "blockerKind": "PLATFORM_CAPABILITY",
+    "buildFiles": {
+      "Runner": "0b801422651c76e02d86fc36fde46b42c2c201fb4e107f13d793aadb5cef00fc",
+      "Frameworks/App.framework/App": "0d06c88155bd35289f630c4c7017dde32fb84c2f666810fe82d7fc4ed0aaa4a7"
+    },
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "bedf7389d915385236a8cc283fa1a2252dce50a9dce522c003f5468fd1d99ccd",
+    "exitCode": 1,
+    "evidenceKind": "OPERATOR_ASSISTED_NATIVE_SIMULATOR_TOUCH",
+    "run": "jnBpWl",
+    "scenario": "N07",
+    "status": "BLOCKED_UNAVAILABLE",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "ebe94bafbbc91b78ea014c28de5eec82de581e079fc8eafb2254a736c9b210af",
+      "Frameworks/App.framework/App": "31b954ad41b7b49aed07e232bac959abb3131e91ed9984e46436856666b7d2b9"
+    },
+    "input": "operator-assisted native simulator touch",
+    "scripted": {
+      "status": "BLOCKED_UNSUPPORTED",
+      "blockerKind": "PLATFORM_CAPABILITY"
+    },
+    "operatorCapture": {
+      "outcome": "timeout",
+      "rawContactTraceAvailable": false,
+      "cleanup": "PASS"
+    }
+  },
+  {
+    "sourceSha256": "1bfe1f6029dad01625e3eeb7ba56a1cb577444b0663619535f94a4a5edf924ab",
+    "exitCode": 0,
+    "run": "hw6FkT",
+    "scenario": "N15",
+    "status": "PASS",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "0f5d3e19819cdada1a2554d980599dd47f8794015f28b28534f94f81267570e2",
+      "Frameworks/App.framework/App": "7ae3c3e4227187360df717df03e312cc12df99180b29788ecc080169f527373f"
+    },
+    "xctest": "PASS",
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "11fb1544512171c2f5b742afc5e4e5f8d293079c84aaf48986393af8c824b748",
+    "exitCode": 0,
+    "evidenceKind": "SUPPLEMENTARY_SAME_BINARY_REPEATABILITY",
+    "run": "i7B4f5",
+    "scenario": "N15",
+    "status": "PASS",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "6474d2864dc6083a7733024ceaa194dd8677a3e168d96780ec685b82fc2233e6",
+      "Frameworks/App.framework/App": "de3459d38c3534091744aef62447c349395bda385acf0dc698022529aa49b8a0"
+    },
+    "input": "OS-injected input",
+    "supplementary": true,
+    "repeatability": {
+      "expected": {
+        "app": {
+          "Runner": "6474d2864dc6083a7733024ceaa194dd8677a3e168d96780ec685b82fc2233e6",
+          "Frameworks/App.framework/App": "de3459d38c3534091744aef62447c349395bda385acf0dc698022529aa49b8a0"
+        },
+        "xctest": {
+          "NativeAcceptanceUITests-Runner": "38f2a29fa135a0f589f9fdcbc05c3ceedd752f25eba2180f04ecab6ef172d5df",
+          "PlugIns/NativeAcceptanceUITests.xctest/NativeAcceptanceUITests": "47dda4bc22246ff129f04d804e00ae54159a3a8f819e2014d0b17c98f77af0b5"
+        }
+      },
+      "buildExecution": {
+        "exitCode": 0,
+        "timedOut": false,
+        "signal": null,
+        "durationMs": 19032,
+        "limitMs": 1200000
+      },
+      "runs": [
+        {
+          "cycle": 1,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": "PASS"
+        },
+        {
+          "cycle": 2,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": "PASS"
+        },
+        {
+          "cycle": 3,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": "PASS"
+        }
+      ]
+    }
+  },
+  {
+    "sourceSha256": "11fb1544512171c2f5b742afc5e4e5f8d293079c84aaf48986393af8c824b748",
+    "exitCode": 0,
+    "evidenceKind": "SUPPLEMENTARY_SAME_BINARY_REPEATABILITY",
+    "run": "twaMq5",
+    "scenario": "N15",
+    "status": "PASS",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "93cbf564cdb41e0aa89447e6a00b3a0f8d4cdec75aa23d582d970a33a2bbb249",
+      "Frameworks/App.framework/App": "c4b8f2b496f24ba6559188d05f8e31ad26f8087e7f4f5d1dff6943995aa3e30f"
+    },
+    "input": "OS-injected input",
+    "supplementary": true,
+    "repeatability": {
+      "expected": {
+        "app": {
+          "Runner": "93cbf564cdb41e0aa89447e6a00b3a0f8d4cdec75aa23d582d970a33a2bbb249",
+          "Frameworks/App.framework/App": "c4b8f2b496f24ba6559188d05f8e31ad26f8087e7f4f5d1dff6943995aa3e30f"
+        },
+        "xctest": {
+          "NativeAcceptanceUITests-Runner": "a179914ef7a794fe12c49e1eb28e73a14a2f4fd3c103e42d62d0557fa4d89730",
+          "PlugIns/NativeAcceptanceUITests.xctest/NativeAcceptanceUITests": "7721eaa1f5a55a8b14b7bf3e8cb87e277c0ccf0b2dd0cf4fe5bd8f3088c75cef"
+        }
+      },
+      "buildExecution": {
+        "exitCode": 0,
+        "timedOut": false,
+        "signal": null,
+        "durationMs": 18208,
+        "limitMs": 1200000
+      },
+      "runs": [
+        {
+          "cycle": 1,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": "PASS"
+        },
+        {
+          "cycle": 2,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": "PASS"
+        },
+        {
+          "cycle": 3,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": "PASS"
+        }
+      ]
+    }
+  },
+  {
+    "sourceSha256": "1596a1f8e68d79833bfeaa790aa8c5457147d912df54d1412a3f52f932dec0b1",
+    "exitCode": 0,
+    "run": "4uWEv4",
+    "scenario": "N16",
+    "status": "PASS",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "034010524db5bc74cfa492ea579d01696052313b083eef18d405a04d8feb7b22",
+      "Frameworks/App.framework/App": "394cd6718fecb974322ad48bc6f6b107efb0d40fcd5a29c83503ac57c5941fe7"
+    },
+    "xctest": "PASS",
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "1bfe1f6029dad01625e3eeb7ba56a1cb577444b0663619535f94a4a5edf924ab",
+    "exitCode": 0,
+    "run": "OXx00N",
+    "scenario": "N16",
+    "status": "PASS",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "5050c3fc9e53a80698131335c4b73b62e0083b5be719a2667cf8a43b4304c182",
+      "Frameworks/App.framework/App": "2a0eb2ad4b973c6197404b5832c89224aea45988b97248515204ee5014a6f7bf"
+    },
+    "xctest": "PASS",
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "1bfe1f6029dad01625e3eeb7ba56a1cb577444b0663619535f94a4a5edf924ab",
+    "exitCode": 0,
+    "run": "9DV4sd",
+    "scenario": "N04",
+    "status": "PASS",
+    "platform": "ios",
+    "binarySha256": "0688e5193331089bbd5e360fa92c8822ddbfda8864ea3c508942b89f95d623d6",
+    "buildFiles": {
+      "Runner": "0688e5193331089bbd5e360fa92c8822ddbfda8864ea3c508942b89f95d623d6",
+      "Frameworks/App.framework/App": "7d273746e6d1e36028f6749026cb265332eecda7adc33d4a387f84875bcee43c"
+    },
+    "input": "Flutter integration-generated input"
+  },
+  {
+    "run": "BzuCOj",
+    "scenario": "N13",
+    "status": "PASS",
+    "platform": "ios",
+    "binarySha256": "f2c7e0621aa5a785689ca14cb2c8a7439c799db032fa2619cc598b69d65292b4",
+    "input": "Flutter integration-generated input"
+  },
+  {
+    "run": "SpXaqX",
+    "scenario": "N14",
+    "status": "PASS",
+    "platform": "ios",
+    "binarySha256": "f4e65b383f69dd785005637697d1e80515ffa1ffc224f064320d1c4e2d008054",
+    "input": "Flutter integration-generated input"
+  },
+  {
+    "run": "Q3ZR98",
+    "scenario": "N17",
+    "status": "PASS",
+    "platform": "ios",
+    "binarySha256": "8a531083d3fc83a80ad4dcf078a42cf6d449b931497b1d282315d3540fcf3fb8",
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "c0e09671f1d4e70632e5827453270b06082b432e57f9dd51b59f172265fbe41c",
+    "run": "w5DdKh",
+    "scenario": "N18",
+    "status": "BLOCKED_ENVIRONMENT",
+    "platform": "ios"
+  },
+  {
+    "sourceSha256": "fbf1e0981f6ccd4d88c1df05ca97ab60a7d5ab1905c36fdc70c6705b2bcf0c67",
+    "exitCode": 1,
+    "run": "85xyoY",
+    "scenario": "N18",
+    "status": "FAIL",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "b7f4a7f6c6f766091620c52c40a69373fca2520d8502a2fa52447eca0d03317d",
+      "Frameworks/App.framework/App": "3994cc1d822043eb919cbb2041bd5b7a02c23a54f3ccda2e11e19b7282ccdff7"
+    },
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "9ef3b5782aff95a2accb335340b82bf3ea3c42f27f6ccd042c0e74e7ba2e2db3",
+    "exitCode": 1,
+    "run": "AHIT4d",
+    "scenario": "N18",
+    "status": "FAIL",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "9332d50df4f473c07b8a595f4b2a7f9e41bac35115b256cb4ed1d23ad1c5ad41",
+      "Frameworks/App.framework/App": "64814f5e82952f78bbfad4e8ba3dc61f4ef86c667e837efeed66bd2f0f3c4a9e"
+    },
+    "input": "OS-injected input"
+  },
+  {
+    "sourceSha256": "78164bcd93d5998f9389b3a2526c69054b661dbe6e695d26e390d67199706a94",
+    "exitCode": 0,
+    "run": "iEIYO3",
+    "scenario": "N18",
+    "status": "PASS",
+    "platform": "ios",
+    "binarySha256": "9cb8572eaf1d78c07ee000cfb0e864eea1410948381b5ca193080b862ae695b9",
+    "buildFiles": {
+      "Runner": "9cb8572eaf1d78c07ee000cfb0e864eea1410948381b5ca193080b862ae695b9",
+      "Frameworks/App.framework/App": "67fa180c92de52c9e012c60ffd206d262fae7debb914d335fb71397a4d9fcab8"
+    },
+    "input": "OS-injected input",
+    "readback": {
+      "predecessor": "a11127b8",
+      "artifactSha256": "fb50ca5adc1831a5b0bd9d4515a5a503b65b4f84c888cd66278f91161fbf7cc8",
+      "finalHeadSha256": "a000507d93944181799679e91b265f68eac129729bd5f64d80c9c81f593107ca",
+      "predecessorSha256": "fb50ca5adc1831a5b0bd9d4515a5a503b65b4f84c888cd66278f91161fbf7cc8",
+      "neighborSha256": "e64f0cc5f9720a3466bb4d058d7c3fa14c12837add65f7e3bea5c0d0ad6397ec",
+      "lease": "existing-owner-protected"
+    }
+  },
+  {
+    "sourceSha256": "e0d8a1c565880d081c2e9d5c0924ded75cb695d82cd2b281479aed6c6905560f",
+    "exitCode": 1,
+    "evidenceKind": "SUPPLEMENTARY_SAME_BINARY_REPEATABILITY",
+    "run": "hKbeWg",
+    "scenario": "N15",
+    "status": "FAIL",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "93d63c30c79031bc0d8faa7bccf9d0cf940c1520dfbff64c642781ec75b81ee6",
+      "Frameworks/App.framework/App": "246c3a3c3409eb3234aaa7d9d6329a5454eeb8714a449a1f7a5978773586df85"
+    },
+    "input": "OS-injected input",
+    "supplementary": true,
+    "repeatability": {
+      "expected": {
+        "app": {
+          "Runner": "93d63c30c79031bc0d8faa7bccf9d0cf940c1520dfbff64c642781ec75b81ee6",
+          "Frameworks/App.framework/App": "246c3a3c3409eb3234aaa7d9d6329a5454eeb8714a449a1f7a5978773586df85"
+        },
+        "xctest": {
+          "NativeAcceptanceUITests-Runner.app/NativeAcceptanceUITests-Runner": "bc855fd6096d2e88228a0ff622103c72efa8a0d33f0f4eb87cf5518a5b0e1a9f",
+          "NativeAcceptanceUITests-Runner.app/PlugIns/NativeAcceptanceUITests.xctest/NativeAcceptanceUITests": "eeeae1efe51eb841062ae752493dd5693de380e0b0d6f9f2e404caf9fb43efe0"
+        }
+      },
+      "runs": [
+        {
+          "cycle": 1,
+          "status": "BLOCKED_ENVIRONMENT",
+          "nativeVerdict": "PASS",
+          "cleanup": null
+        }
+      ]
+    }
+  },
+  {
+    "sourceSha256": "877d5849148af0f0526d27130ff79f9badf382a6324ebaf90bc9791461b07e94",
+    "exitCode": 1,
+    "evidenceKind": "SUPPLEMENTARY_SAME_BINARY_REPEATABILITY",
+    "run": "phGzAZ",
+    "scenario": "N15",
+    "status": "FAIL",
+    "platform": "ios",
+    "buildFiles": {
+      "Runner": "f476ccc21922e6c98cccdaae2895c92a4c95343e0e3fd94eb2557e0f1a1aea2d",
+      "Frameworks/App.framework/App": "4007265894c6203e81537ad0cfcd1dc80e7b8f7c13ad89dc5239daa279cadabe"
+    },
+    "input": "OS-injected input",
+    "supplementary": true,
+    "repeatability": {
+      "expected": {
+        "app": {
+          "Runner": "f476ccc21922e6c98cccdaae2895c92a4c95343e0e3fd94eb2557e0f1a1aea2d",
+          "Frameworks/App.framework/App": "4007265894c6203e81537ad0cfcd1dc80e7b8f7c13ad89dc5239daa279cadabe"
+        },
+        "xctest": {
+          "NativeAcceptanceUITests-Runner.app/NativeAcceptanceUITests-Runner": "21de827bca46e9a645c72b0cca252efb60963c72aa5f2191cb57e65e92508a80",
+          "NativeAcceptanceUITests-Runner.app/PlugIns/NativeAcceptanceUITests.xctest/NativeAcceptanceUITests": "5f76bc22f5a0c26b10b92377bf96bcec5da15c4989d42746403a1211072f941b"
+        }
+      },
+      "runs": [
+        {
+          "cycle": 1,
+          "status": "PASS",
+          "nativeVerdict": "PASS",
+          "cleanup": null
+        },
+        {
+          "cycle": 2,
+          "status": "BLOCKED_ENVIRONMENT",
+          "nativeVerdict": null,
+          "cleanup": null
+        }
+      ]
+    }
+  },
+  {
+    "sourceSha256": "33794989863862df967ffc040ee65a3123c4abcc6425a4978bb1c26538e9e0a5",
+    "exitCode": 1,
+    "evidenceKind": "SUPPLEMENTARY_SAME_BINARY_REPEATABILITY",
+    "run": "Z1Cp6E",
+    "scenario": "N15",
+    "status": "BLOCKED_ENVIRONMENT",
+    "platform": "ios",
+    "buildFiles": {},
+    "input": "OS-injected input",
+    "supplementary": true,
+    "repeatability": {
+      "runs": []
+    }
+  }
+]

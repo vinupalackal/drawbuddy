@@ -28,13 +28,18 @@ rules:
   design:
     - Say which processing runs on-device vs. in the cloud, and why
     - Note any difference in behavior between phone, tablet and web
+    - Map each applicable approved requirement and acceptance criterion to test cases, fixtures, target environments, expected failures and regression coverage before implementation.
   tasks:
     - Break tasks into chunks of max 2 hours
-    - Every user-facing feature task has a matching test task
+    - Include automated test development, focused execution, applicable integration and end-to-end coverage, regression execution, and evidence in the same work package as each implementation or defect task.
+    - Plan a failing reproducer for confirmed defects where feasible and identify runtime acceptance environments.
+    - Map each work package to its GitHub issue, OpenSpec task and acceptance evidence. Plan remote status checkpoints and parent progress where applicable.
 
 operations:
   apply:
     guidance:
+      - Synchronize the targeted GitHub issue and Project status at start, review, blocker, and accepted completion. Verify the actual remote result or record durable pending mutations and keep remote synchronization unverified.
+      - Execute tests during implementation and before acceptance. Report additions, changes, outcomes, platforms, source or build identity, evidence, blocked and unexecuted checks. Preserve open acceptance and issue status when required execution is missing.
       - Test each child-facing screen with read-aloud on and large text on
       - Test each child-facing screen on a phone, a tablet and a desktop browser
   archive:
